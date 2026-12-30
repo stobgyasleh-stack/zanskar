@@ -1,0 +1,2 @@
+-- AlterTable
+ALTER TABLE `destination` ADD COLUMN `region` ENUM('LADAKH', 'KASHMIR') NOT NULL DEFAULT 'LADAKH';

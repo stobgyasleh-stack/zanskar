@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #14263d;
+  --color-mountain: #426b88;
+  --color-mist: #f3f6f8;
+  --color-stone: #a89c8b;
+  --color-charcoal: #252d35;
+  --color-night: #0c1828;
+  --color-accent: #f6a02d;
+  /* The accent for text on a light background */
+  --color-accent-deep: #a85a07;
+  --color-royal: #0b2f5e;
+  --color-azure: #1b5fa9;
+  --color-cream: #fdf4e8;
+  /* Tints of the palette above, for borders and secondary text */
+  --color-line: #dce3e9;
+  --color-soft: #56626e;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-montserrat), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-source-serif), Georgia, serif;
+  --font-script: var(--font-kaushan), cursive;
+
+  --radius-control: 0.5rem;
+  --radius-card: 1rem;
+  --radius-panel: 1.5rem;
+  --shadow-card: 0 1px 2px rgb(20 38 61 / 0.05), 0 12px 28px -18px rgb(20 38 61 / 0.28);
+  --shadow-menu: 0 18px 44px -14px rgb(20 38 61 / 0.32);
+}
+
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 6rem; -webkit-text-size-adjust: 100%; }
+  body { @apply bg-white font-sans text-charcoal antialiased; }
+  h1, h2, h3 { @apply font-display font-bold tracking-tight text-navy; text-wrap: balance; }
+  button, summary, [type="submit"] { cursor: pointer; }
+  :focus-visible { outline: 2px solid var(--color-mountain); outline-offset: 3px; border-radius: 4px; }
+  .on-dark :focus-visible { outline-color: #fff; }
+  ::selection { background: var(--color-mountain); color: #fff; }
+}
+
+@utility wrap { @apply mx-auto w-full max-w-[1240px] px-5 sm:px-8; }
+@utility section { @apply py-11 md:py-14; }
+@utility h-page { @apply text-[2.125rem] leading-[1.12] sm:text-[2.75rem] lg:text-5xl; }
+@utility h-section { @apply text-[1.75rem] leading-[1.18] sm:text-4xl; }
+@utility h-item { @apply text-lg leading-snug sm:text-xl; }
+@utility lede { @apply text-lg leading-relaxed text-soft; }
+@utility text-link { @apply font-medium text-mountain underline decoration-mountain/35 underline-offset-4 transition-colors hover:text-navy hover:decoration-navy; }
+
+/* The tapered window frame of Ladakhi houses, used for one photograph per page at most */
+@utility window-frame { clip-path: polygon(5% 0, 95% 0, 100% 100%, 0 100%); }
+
+.field { @apply block w-full rounded-control border border-[#b9c5cf] bg-white px-3.5 py-2.5 text-base text-charcoal transition-colors placeholder:text-soft/70 hover:border-mountain focus:border-mountain focus:outline-2 focus:outline-offset-0 focus:outline-mountain/40; }
+.field[aria-invalid="true"] { border-color: #9b2c2c; }
+
+html:has(dialog[open]) { overflow: hidden; }
+
+.prose-site { @apply max-w-[68ch] leading-[1.75] text-charcoal; }
+.on-dark .prose-site { color: rgb(255 255 255 / 0.85); }
+.prose-site > * + * { margin-top: 1.1em; }
+.prose-site h2 { @apply text-2xl leading-snug sm:text-[1.75rem]; }
+.prose-site h3 { @apply text-xl leading-snug; }
+.prose-site > * + h2 { margin-top: 1.9em; }
+.prose-site > * + h3 { margin-top: 1.5em; }
+.prose-site ul { list-style: disc; padding-left: 1.3em; }
+.prose-site ol { list-style: decimal; padding-left: 1.4em; }
+.prose-site li + li { margin-top: 0.4em; }
+.prose-site li::marker { color: var(--color-mountain); }
+.prose-site blockquote { @apply border-l-2 border-stone pl-5 font-display text-xl leading-relaxed text-navy; }
+
+/* Accordions open smoothly where the browser supports it */
+details { interpolate-size: allow-keywords; }
+details::details-content { height: 0; overflow: clip; transition: height 0.28s ease, content-visibility 0.28s allow-discrete; }
+details[open]::details-content { height: auto; }
+summary::-webkit-details-marker { display: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, ::before, ::after, details::details-content { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+}

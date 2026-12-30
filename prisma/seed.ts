@@ -1,0 +1,226 @@
+// Creates starting content. Safe to run again: rows that already exist are left alone.
+import "dotenv/config";
+import { db } from "../src/lib/db";
+import { PAGE_DEFAULTS } from "../src/lib/page-defaults";
+import { fillDestinations } from "./destination-content";
+
+// Short descriptions. The full page text is in destination-content.ts.
+const destinations: [string, string, string, string][] = [
+  ["Zanskar Valley", "zanskar-valley", "High villages, monasteries and long walking routes",
+    "A remote high-altitude valley of villages, monasteries and walking routes, and the heart of what we do."],
+  ["Suru Valley", "suru-valley", "Green fields beneath great mountains",
+    "A broad river valley of farming villages and mountain views, on the way between Kargil and Zanskar."],
+  ["Leh Ladakh", "leh-ladakh", "Old town, monasteries and the start of most journeys",
+    "Ladakh's main town, with its old quarter, palace, markets and nearby monasteries. Our office is here."],
+  ["Nubra Valley", "nubra-valley", "Dunes, orchards and wide river plains",
+    "A wide valley north of Leh, known for its sand dunes, orchards and hillside monasteries."],
+  ["Pangong Lake", "pangong-lake", "A long blue lake in a high desert",
+    "A long, high-altitude lake known for water that changes colour with the light."],
+  ["Hanle", "hanle", "Quiet plains and very dark skies",
+    "A quiet village on the high plains of Changthang, known for its observatory, monastery and dark night skies."],
+  ["Tso Moriri Lake", "tso-moriri-lake", "Open water, high pasture and few people",
+    "A high lake in Changthang, set among open hills and pastureland, with the village of Korzok on its shore."],
+];
+
+// Kashmir. Durations, itineraries, prices and inclusions are left empty until supplied.
+const G = "/images/gallery/kashmir-";
+const kashmir = [
+  { name: "Srinagar", slug: "srinagar", tagline: "Dal Lake, gardens and the old city", image: `${G}hazratbal-winter.jpg`, imageAlt: "The white dome and minaret of Hazratbal beside Dal Lake in snow", status: "PUBLISHED",
+    shortDescription: "Kashmir's largest city, on the shores of Dal Lake, known for its Mughal gardens, spring tulips and old city.",
+    gallery: [{ src: `${G}srinagar-tulip-garden.jpg`, alt: "Rows of pink, yellow and white tulips below the mountains in Srinagar" }, { src: `${G}dal-lake-winter.jpg`, alt: "Dal Lake and the snow-covered city of Srinagar, with Hari Parbat fort on its hill" }, { src: `${G}tulip-fields.jpg`, alt: "Tulip fields under a wide blue sky" }] },
+  { name: "Gulmarg", slug: "gulmarg", tagline: "Meadows in summer, deep snow in winter", image: `${G}cottages-in-snow.jpg`, imageAlt: "Green-roofed cottages among snow-covered conifers", status: "PUBLISHED",
+    shortDescription: "A high meadow ringed by conifer forest, known for its snow in winter and its flowers in summer.",
+    gallery: [{ src: `${G}winter-window-view.jpg`, alt: "A cup of tea held at a window above a snow-covered meadow" }] },
+  { name: "Sonamarg", slug: "sonamarg", tagline: "Mountain meadows on the road to Ladakh", image: `${G}sonamarg-winter.jpg`, imageAlt: "Snow-covered peaks and forest above a mountain road", status: "PUBLISHED",
+    shortDescription: "A mountain valley of meadows, forest and glacier-fed water, on the road between Srinagar and Ladakh.",
+    gallery: [{ src: `${G}sonamarg-road.jpg`, alt: "A cleared road between banks of snow below forested peaks" }, { src: `${G}riverside-camp.jpg`, alt: "Colourful tents on a green riverbank" }] },
+  // Draft until a photograph of Pahalgam is available.
+  { name: "Pahalgam", slug: "pahalgam", tagline: "Forests and meadows beside the Lidder", image: null, imageAlt: null, status: "DRAFT",
+    shortDescription: "A valley town on the Lidder river, surrounded by pine forest and meadows.", gallery: [] },
+] as const;
+
+const packages = [
+  ["Kashmir Valley Tour", "kashmir-valley-tour", "srinagar", "village-in-blossom", "Houses among spring blossom below snow-covered mountains", "Srinagar, Gulmarg and Sonamarg in one journey, planned around your dates.",
+    "See the lakes and gardens of Srinagar, the meadows and forest of Gulmarg, and the mountain valley of Sonamarg in one trip. Tell us how many days you have, and we will plan the route and pace with you."],
+  ["Gulmarg Tour", "gulmarg-tour", "gulmarg", "winter-window-view", "A cup of tea held at a window above a snow-covered meadow", "Time in Gulmarg's meadows and forest, or in its winter snow.",
+    "Visit Gulmarg on its own or together with Srinagar. The place changes completely between summer and winter, so tell us when you would like to travel and we will plan around the season."],
+  ["Sonamarg Tour", "sonamarg-tour", "sonamarg", "sonamarg-road", "A cleared road between banks of snow below forested peaks", "A journey into the mountain valley of Sonamarg.",
+    "Travel into the mountains to Sonamarg, as a trip from Srinagar or as a stop on the way to Ladakh. Road conditions depend on the season, so we confirm the plan with you before you travel."],
+  ["Srinagar and Gardens Tour", "srinagar-and-gardens-tour", "srinagar", "srinagar-tulip-garden", "Rows of pink, yellow and white tulips below the mountains in Srinagar", "Dal Lake, the gardens and the old city, at an easy pace.",
+    "Spend your time in and around Srinagar, with Dal Lake, the gardens and the old city. If you hope to see the tulips, ask us about dates, because they flower for only a short time in spring."],
+] as const;
+
+// Outlines without prices, days or itineraries. Those are added in the admin panel.
+const ladakhPackages = [
+  ["Zanskar Valley Tour", "zanskar-valley-tour", "zanskar-valley", "Villages, monasteries and mountain roads in the valley we are named after.",
+    "Travel through Zanskar by road, on foot, or with a mix of both. Tell us how many days you have, and we will plan the route and the stops with you."],
+  ["Leh Ladakh Tour", "leh-ladakh-tour", "leh-ladakh", "The old town, palace, markets and monasteries around Leh.",
+    "Stay in Leh and see the old town and nearby monasteries at an easy pace. Leh is high, so we leave time to get used to the altitude before you travel further."],
+  ["Nubra Valley Tour", "nubra-valley-tour", "nubra-valley", "Sand dunes, orchards and hillside monasteries north of Leh.",
+    "Visit Nubra from Leh, on its own or together with other parts of Ladakh. Tell us your dates and interests, and we will plan the days around them."],
+  ["Pangong Lake Tour", "pangong-lake-tour", "pangong-lake", "A journey to the long, high lake known for its changing colours.",
+    "Travel from Leh to Pangong Lake, and add other places along the way if you have time. Tell us your dates, and we will plan the route with you."],
+] as const;
+
+// [file, title, description, published]
+const gallery: [string, string, string, boolean][] = [
+  ["dal-lake-winter", "Srinagar and Dal Lake in snow", "Dal Lake and the snow-covered city of Srinagar, with Hari Parbat fort on its hill", true],
+  ["srinagar-tulip-garden", "Tulips in Srinagar", "Rows of pink, yellow and white tulips below the mountains in Srinagar", true],
+  ["alpine-lakes", "High lakes of Kashmir", "Two blue mountain lakes below rocky peaks, with a line of pack horses on the trail", true],
+  ["horse-on-meadow", "Horse on a green ridge", "A horse grazing beside a lone tree above a misty valley", true],
+  ["village-in-blossom", "Village in blossom", "Houses among spring blossom below snow-covered mountains", true],
+  ["hazratbal-winter", "Hazratbal in winter", "The white dome and minaret of Hazratbal beside Dal Lake in snow", true],
+  ["terraced-village", "Terraced fields", "Wooden houses and terraced fields in drifting mist", true],
+  ["meadow-reflection", "Mountain reflected in water", "A snow-streaked mountain reflected in still water beside a green meadow", true],
+  ["riverside-camp", "Camp by the river", "Colourful tents on a green riverbank", true],
+  ["sonamarg-winter", "Winter in the mountains", "Snow-covered peaks and forest above a mountain road", true],
+  ["cottages-in-snow", "Cottages in snow", "Green-roofed cottages among snow-covered conifers", true],
+  ["horses-below-peak", "Horses below a snow peak", "Horses walking across a green meadow in front of a snow-covered mountain", true],
+  ["winter-window-view", "Tea with a view", "A cup of tea held at a window above a snow-covered meadow", true],
+  ["snowy-mountain-road", "Road through the snow", "A snow-covered road curving around a rocky mountainside", true],
+  ["snow-covered-park", "Park after snowfall", "A cleared path through a snow-covered park below a forested hill", true],
+  ["sonamarg-road", "Cleared road", "A cleared road between banks of snow below forested peaks", true],
+  ["tulip-fields", "Tulip fields", "Tulip fields under a wide blue sky", true],
+  // Drafts. The first carries another photographer's name; the other two show the
+  // same clock tower with different storeys and need checking before use.
+  ["mughal-garden", "Mughal garden", "Families around the water channel of a Mughal garden", false],
+  ["clock-tower-snow-1", "Clock tower in snow", "A clock tower in a snow-covered square", false],
+  ["clock-tower-snow-2", "Clock tower in snow, wider view", "A tall clock tower in a snow-covered square", false],
+];
+
+const activities = [
+  ["Sightseeing Tours", "sightseeing-tours", "SIGHTSEEING", "Valleys, lakes, passes and monasteries, at a pace that leaves time to stop and look.",
+    "See Ladakh by road, with a route built around the places that interest you most. Tell us how many days you have, and we will suggest what fits comfortably."],
+  ["Cultural Tours", "cultural-tours", "CULTURAL", "Time in monasteries, old towns and villages, and with the traditions that shape them.",
+    "Cultural tours focus on monasteries, villages and everyday life in Zanskar and Ladakh. We can plan a full journey around culture, or add it to a sightseeing or trekking trip."],
+  ["Photography Tours", "photography-tours", "PHOTOGRAPHY", "Journeys planned around light, landscape and unhurried time in one place.",
+    "Photography needs time. We plan these journeys with fewer moves and longer stops, around the subjects you want to photograph, whether landscapes, people or night skies."],
+  ["Trekking and Hiking", "trekking-and-hiking", "TREKKING", "Day hikes and longer treks through high valleys and between mountain villages.",
+    "Walking is one of the best ways to understand Zanskar and Ladakh. Tell us about your experience and the time you have, and we will suggest hikes or treks to match."],
+  ["Customized Tours", "customized-tours", "CUSTOMIZED", "Your own itinerary, planned with you from the first idea.",
+    "Start with a place, a date or just an idea. We plan the route with you and adjust it until it fits your group, your interests and your time."],
+  ["Customized Trekking", "customized-trekking", "CUSTOMIZED", "A trek shaped around your group, your experience and the days you have.",
+    "If a fixed route does not suit you, we can plan a trek around your group. Share your walking experience, preferred season and number of days to begin."],
+] as const;
+
+const transfers = [
+  ["Airport pickup and drop", "AIRPORT", "Transfers between Leh airport and your accommodation, arranged around your flight."],
+  ["Private cab services", "PRIVATE_CAB", "A private vehicle and driver for sightseeing or travel between destinations."],
+  ["Hotel transfers", "HOTEL", "Transport between your accommodation and the next stop on your journey."],
+  ["Luxury vehicle transfers", "LUXURY", "A more comfortable vehicle for special trips, families or longer drives. Ask us which vehicles are available on your dates."],
+  ["One-way transfers", "ONE_WAY", "A single journey between two places in Ladakh."],
+  ["Round-trip transfers", "ROUND_TRIP", "Travel out and back with the same arrangement, on one day or several."],
+  ["Local transportation", "LOCAL", "Transport for short trips in and around Leh."],
+] as const;
+
+const faqs = [
+  ["Can you plan a customized Ladakh or Kashmir itinerary?", "Yes. Customized tours and customized treks are the main part of our work. Tell us your dates, interests and group size, and we will plan a route with you."],
+  ["Which destinations do you cover?", "We plan journeys to Zanskar Valley, Suru Valley, Leh, Nubra Valley, Pangong Lake, Hanle and Tso Moriri Lake in Ladakh, and to Srinagar, Gulmarg and Sonamarg in Kashmir. You can combine several in one trip."],
+  ["Do you arrange trekking in Zanskar?", "Yes. We plan hikes and treks in Zanskar, other parts of Ladakh and Kashmir to suit your experience and the time you have."],
+  ["Can you arrange airport pickup and local transport?", "Yes. We offer transfer services, including airport pickup and drop, private cabs and travel between destinations."],
+  ["What should I include in my enquiry?", "Your approximate travel dates, the number of travellers, the places you would like to see and anything you especially enjoy, such as walking or photography. If you are unsure, send what you have."],
+  ["Why are prices not listed on the website?", "Most journeys are planned individually, so the cost depends on your route, dates and group. Send an enquiry and we will discuss it with you."],
+  ["Where is your office?", "Our office is at Hemis Complex, Upper Tukcha Road, Leh, UT Ladakh, India."],
+];
+
+const seo: [string, string, string][] = [
+  ["/about", "About Zanskar Thema Tour | Travel Agency in Leh, Ladakh", "Zanskar Thema Tour is a Leh-based travel and trekking agency planning customized tours and treks in Zanskar, Ladakh and Kashmir."],
+  ["/packages", "Ladakh and Kashmir Tour Packages | Zanskar Thema Tour", "Browse tour packages for Ladakh, Zanskar and Kashmir, or ask us to plan a customized journey around your dates and interests."],
+  ["/offers", "Ladakh and Kashmir Tour Offers | Zanskar Thema Tour", "Current offers on tours in Ladakh, Zanskar and Kashmir from a Leh-based travel agency."],
+  ["/destinations", "Ladakh and Kashmir Destinations | Zanskar Thema Tour", "Explore Zanskar, Leh, Nubra, Pangong, Srinagar, Gulmarg and Sonamarg, and plan a customized Ladakh or Kashmir journey."],
+  ["/activities", "Things to Do in Ladakh and Kashmir | Zanskar Thema Tour", "Sightseeing, cultural and photography tours, trekking and hiking in Ladakh, Zanskar and Kashmir, planned around your interests."],
+  ["/trekking", "Trekking in Zanskar, Ladakh and Kashmir | Zanskar Thema Tour", "Plan a trek in Zanskar, Ladakh or Kashmir around your experience, your group and your time, with a Leh-based trekking agency."],
+  ["/transfers", "Leh Airport Transfers and Private Cabs in Ladakh", "Airport pickup and drop, private cabs, one-way and round-trip transfers in Leh and Ladakh from Zanskar Thema Tour."],
+  ["/gallery", "Ladakh and Kashmir Photo Gallery | Zanskar Thema Tour", "Photographs of the valleys, lakes, mountains and villages of Ladakh and Kashmir."],
+  ["/blog", "Ladakh Travel Blog | Zanskar Thema Tour", "Articles and practical reading to help you plan a journey to Ladakh and Kashmir."],
+  ["/contact", "Plan a Ladakh Trip | Contact Zanskar Thema Tour in Leh", "Send your dates and ideas to Zanskar Thema Tour in Leh, and plan a customized Ladakh tour or Zanskar trek."],
+  ["/faq", "Ladakh Travel FAQ | Zanskar Thema Tour", "Answers to common questions about customized tours, trekking, transfers and planning a Ladakh trip."],
+];
+
+// Offered services from the project proposal. Wording stays general on purpose.
+const moreActivities = [
+  ["Adventure Activities", "adventure-activities", "ADVENTURE", "Active days in the mountains, chosen to suit the season and your group.", "Tell us what you would like to try and when you are travelling. We will suggest activities that suit the season, the place and the people in your group.", "snowy-mountain-road", "A snow-covered road curving around a rocky mountainside"],
+  ["Camping", "camping", "CAMPING", "Nights under canvas beside rivers and in high meadows.", "Add a night or more of camping to your tour or trek. Tell us your dates and group size, and we will suggest a suitable place.", "riverside-camp", "Colourful tents on a green riverbank"],
+  ["City Tours", "city-tours", "CITY_TOUR", "Old towns, markets, gardens and places of worship, at a walking pace.", "Spend a day or longer in Leh or Srinagar, with time for the old streets, markets and landmarks. We plan the day around what interests you.", "dal-lake-winter", "Dal Lake and the snow-covered city of Srinagar, with Hari Parbat fort on its hill"],
+  ["Water Sports", "water-sports", "WATER_SPORTS", "Time on the water, where the season and conditions allow.", "What is possible depends on the place, the season and the water level. Tell us when you are travelling, and we will let you know the options.", "meadow-reflection", "A snow-streaked mountain reflected in still water beside a green meadow"],
+] as const;
+
+// Photos for places that have none yet. A photo chosen in the admin panel is never replaced.
+const activityPhotos: Record<string, [string, string]> = {
+  "sightseeing-tours": ["srinagar-tulip-garden", "Rows of tulips below the mountains in Srinagar"],
+  "cultural-tours": ["terraced-village", "Wooden houses and terraced fields in drifting mist"],
+  "photography-tours": ["horse-on-meadow", "A horse grazing beside a lone tree above a misty valley"],
+  "trekking-and-hiking": ["alpine-lakes", "Two blue mountain lakes below rocky peaks, with a line of pack horses on the trail"],
+  "customized-tours": ["winter-window-view", "A cup of tea held at a window above a snow-covered meadow"],
+  "customized-trekking": ["horses-below-peak", "Horses walking across a green meadow in front of a snow-covered mountain"],
+};
+const pagePhotos: Record<string, [string, string]> = {
+  home: ["horse-on-meadow", "A horse grazing on a green hill in front of misty mountains"],
+  "home-experiences": ["alpine-lakes", "Two blue mountain lakes below rocky peaks in Kashmir"],
+  "home-cta": ["sonamarg-winter", "Snow-covered peaks and forest above a mountain road"],
+  about: ["horse-on-meadow", "A horse grazing beside a lone tree above a misty valley"],
+};
+
+async function main() {
+  await db.websiteSetting.upsert({
+    where: { id: 1 },
+    update: {},
+    create: {
+      id: 1,
+      companyName: "Zanskar Thema Tour",
+      phones: ["+91 94697 27778", "+91 96229 60346"],
+      whatsappNumber: "+91 94697 27778",
+      emails: ["ustobchazar@yahoo.co.in", "tsetan_tsezar@yahoo.com"],
+      address: "Hemis Complex, Upper Tukcha Road, Leh, UT Ladakh, India",
+      footerText: "Customized tours, cultural journeys and treks in Zanskar, Ladakh and Kashmir, planned from our office in Leh.",
+      defaultSeoTitle: "Zanskar Thema Tour | Ladakh and Kashmir Tours, Zanskar Treks",
+      defaultSeoDescription: "Leh-based travel agency for customized Ladakh and Kashmir tours, cultural journeys and trekking, from Zanskar and Pangong to Srinagar and Gulmarg.",
+    },
+  });
+  for (const { ...p } of PAGE_DEFAULTS)
+    await db.websitePage.upsert({ where: { slug: p.slug }, update: {}, create: { ...p, status: "PUBLISHED" } });
+  for (const [i, [name, slug, tagline, shortDescription]] of destinations.entries())
+    await db.destination.upsert({
+      where: { slug },
+      update: {},
+      create: { name, slug, tagline, shortDescription, gallery: [], highlights: [], experiences: [], sortOrder: i + 1, status: "PUBLISHED" },
+    });
+  const all = await db.destination.findMany({ select: { id: true } });
+  for (const [i, [name, slug, category, shortDescription, overview]] of activities.entries())
+    await db.activity.upsert({
+      where: { slug },
+      update: {},
+      create: { name, slug, category, shortDescription, overview, gallery: [], highlights: [], featured: i < 4, sortOrder: i + 1, status: "PUBLISHED", destinations: { connect: all } },
+    });
+  // Kashmir is added once. After that, anything deleted in the admin panel stays deleted.
+  if ((await db.destination.count({ where: { region: "KASHMIR" } })) === 0) {
+    for (const [i, { gallery: photos, ...d }] of kashmir.entries())
+      await db.destination.create({ data: { ...d, region: "KASHMIR", gallery: photos.map((p) => ({ ...p })), highlights: [], experiences: [], sortOrder: 20 + i,
+        activities: { connect: (await db.activity.findMany({ where: { category: { not: "CULTURAL" } }, select: { id: true } })) } } });
+    const idOf = async (slug: string) => (await db.destination.findUniqueOrThrow({ where: { slug } })).id;
+    for (const [i, [name, slug, place, file, imageAlt, shortDescription, overview]] of packages.entries())
+      await db.package.create({ data: { name, slug, destinationId: await idOf(place), image: `${G}${file}.jpg`, imageAlt, shortDescription, overview, gallery: [], highlights: [], itinerary: [], inclusions: [], exclusions: [], featured: i < 3, sortOrder: i + 1, status: "PUBLISHED" } });
+    await db.trek.create({ data: { name: "Kashmir Great Lakes Trek", slug: "kashmir-great-lakes-trek", destinationId: await idOf("sonamarg"), location: "Kashmir", image: `${G}alpine-lakes.jpg`, imageAlt: "Two blue mountain lakes below rocky peaks, with a line of pack horses on the trail",
+      shortDescription: "A trek between the high mountain lakes of Kashmir.", overview: "Walk between high lakes, meadows and mountain passes in Kashmir. Tell us about your walking experience, your group and your dates, and we will plan the trek with you.", gallery: [], highlights: [], itinerary: [], sortOrder: 1, status: "PUBLISHED" } });
+    await db.galleryImage.createMany({ data: gallery.map(([file, title, alt, live], i) => ({ image: `${G}${file}.jpg`, title, alt, category: "Kashmir", featured: i < 9, sortOrder: i + 1, status: live ? "PUBLISHED" as const : "DRAFT" as const })) });
+  }
+  if (!(await db.package.count({ where: { destination: { region: "LADAKH" } } })))
+    for (const [i, [name, slug, place, shortDescription, overview]] of ladakhPackages.entries())
+      await db.package.create({ data: { name, slug, destination: { connect: { slug: place } }, shortDescription, overview, gallery: [], highlights: [], itinerary: [], inclusions: [], exclusions: [], sortOrder: 10 + i, status: "PUBLISHED" } });
+  const everywhere = await db.destination.findMany({ select: { id: true } });
+  for (const [i, [name, slug, category, shortDescription, overview, file, imageAlt]] of moreActivities.entries())
+    await db.activity.upsert({ where: { slug }, update: {}, create: { name, slug, category, shortDescription, overview, image: `${G}${file}.jpg`, imageAlt, gallery: [], highlights: [], sortOrder: 10 + i, status: "PUBLISHED", destinations: { connect: category === "CITY_TOUR" ? await db.destination.findMany({ where: { slug: { in: ["leh-ladakh", "srinagar"] } }, select: { id: true } }) : everywhere } } });
+  for (const [slug, [file, imageAlt]] of Object.entries(activityPhotos))
+    await db.activity.updateMany({ where: { slug, image: null }, data: { image: `${G}${file}.jpg`, imageAlt } });
+  for (const [slug, [file, imageAlt]] of Object.entries(pagePhotos))
+    await db.websitePage.updateMany({ where: { slug, image: null }, data: { image: `${G}${file}.jpg`, imageAlt } });
+  if ((await db.transfer.count()) === 0)
+    await db.transfer.createMany({ data: transfers.map(([name, type, description], i) => ({ name, type, description, vehicles: [], sortOrder: i + 1, status: "PUBLISHED" as const })) });
+  if ((await db.fAQ.count()) === 0)
+    await db.fAQ.createMany({ data: faqs.map(([question, answer], i) => ({ question, answer, sortOrder: i + 1, status: "PUBLISHED" as const })) });
+  await fillDestinations();
+  for (const [path, title, description] of seo) await db.sEOSetting.upsert({ where: { path }, update: {}, create: { path, title, description } });
+  console.log("Starting content is in place.");
+}
+
+main().then(() => db.$disconnect()).catch(async (e) => { console.error(e); await db.$disconnect(); process.exit(1); });

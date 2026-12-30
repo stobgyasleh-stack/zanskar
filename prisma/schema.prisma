@@ -1,0 +1,471 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "mysql"
+}
+
+enum PublishStatus {
+  DRAFT
+  PUBLISHED
+}
+
+enum Region {
+  LADAKH
+  KASHMIR
+}
+
+enum AdminRole {
+  ADMIN
+  EDITOR
+}
+
+enum ActivityCategory {
+  SIGHTSEEING
+  CULTURAL
+  PHOTOGRAPHY
+  ADVENTURE
+  HIKING
+  TREKKING
+  CAMPING
+  CITY_TOUR
+  WATER_SPORTS
+  CUSTOMIZED
+}
+
+enum TrekDifficulty {
+  EASY
+  MODERATE
+  CHALLENGING
+  STRENUOUS
+}
+
+enum TransferType {
+  AIRPORT
+  PRIVATE_CAB
+  HOTEL
+  LUXURY
+  ONE_WAY
+  ROUND_TRIP
+  LOCAL
+}
+
+enum EnquiryKind {
+  ENQUIRY
+  BOOKING
+}
+
+enum EnquiryStatus {
+  NEW
+  CONTACTED
+  IN_PROGRESS
+  CONVERTED
+  CLOSED
+}
+
+/// SYSTEM pages have their own designed route, SECTION rows are homepage
+/// blocks, CUSTOM pages are served at /{slug}.
+enum PageKind {
+  SYSTEM
+  SECTION
+  CUSTOM
+}
+
+model AdminUser {
+  id           Int            @id @default(autoincrement())
+  name         String         @db.VarChar(120)
+  email        String         @unique @db.VarChar(190)
+  passwordHash String         @db.VarChar(255)
+  role         AdminRole      @default(EDITOR)
+  active       Boolean        @default(true)
+  lastLoginAt  DateTime?
+  createdAt    DateTime       @default(now())
+  updatedAt    DateTime       @updatedAt
+  sessions     AdminSession[]
+  notes        EnquiryNote[]
+}
+
+model AdminSession {
+  /// SHA-256 of the cookie token. The raw token is never stored.
+  tokenHash String    @id @db.Char(64)
+  userId    Int
+  user      AdminUser @relation(fields: [userId], references: [id], onDelete: Cascade)
+  expiresAt DateTime
+  createdAt DateTime  @default(now())
+
+  @@index([userId])
+  @@index([expiresAt])
+}
+
+model RateLimit {
+  key     String   @id @db.VarChar(120)
+  count   Int
+  resetAt DateTime
+
+  @@index([resetAt])
+}
+
+model Destination {
+  id               Int           @id @default(autoincrement())
+  name             String        @db.VarChar(160)
+  slug             String        @unique @db.VarChar(160)
+  region           Region        @default(LADAKH)
+  tagline          String?       @db.VarChar(255)
+  shortDescription String        @db.VarChar(400)
+  overview         String?       @db.Text
+  image            String?       @db.VarChar(500)
+  imageAlt         String?       @db.VarChar(255)
+  /// [{ src, alt }]
+  gallery          Json
+  /// string[]
+  highlights       Json
+  /// [{ title, text }]
+  experiences      Json
+  /// [{ title, text }] shown as quick facts, null until first saved
+  facts            Json?
+  bestTime         String?       @db.Text
+  travelInfo       String?       @db.Text
+  sortOrder        Int           @default(0)
+  status           PublishStatus @default(DRAFT)
+  seoTitle         String?       @db.VarChar(255)
+  seoDescription   String?       @db.VarChar(500)
+  canonicalUrl     String?       @db.VarChar(500)
+  createdAt        DateTime      @default(now())
+  updatedAt        DateTime      @updatedAt
+  packages         Package[]
+  treks            Trek[]
+  activities       Activity[]
+  faqs             FAQ[]
+
+  @@index([status, sortOrder])
+}
+
+model Package {
+  id               Int           @id @default(autoincrement())
+  name             String        @db.VarChar(200)
+  slug             String        @unique @db.VarChar(160)
+  destinationId    Int?
+  destination      Destination?  @relation(fields: [destinationId], references: [id], onDelete: SetNull)
+  duration         String?       @db.VarChar(120)
+  shortDescription String        @db.VarChar(400)
+  overview         String?       @db.Text
+  image            String?       @db.VarChar(500)
+  imageAlt         String?       @db.VarChar(255)
+  gallery          Json
+  highlights       Json
+  /// [{ title, text }], one entry per day
+  itinerary        Json
+  inclusions       Json
+  exclusions       Json
+  travelInfo       String?       @db.Text
+  price            String?       @db.VarChar(120)
+  /// Price before a discount, shown crossed out beside the price
+  oldPrice         String?       @db.VarChar(120)
+  /// Prices stay hidden on the public site unless this is switched on.
+  showPrice        Boolean       @default(false)
+  featured         Boolean       @default(false)
+  sortOrder        Int           @default(0)
+  status           PublishStatus @default(DRAFT)
+  seoTitle         String?       @db.VarChar(255)
+  seoDescription   String?       @db.VarChar(500)
+  canonicalUrl     String?       @db.VarChar(500)
+  createdAt        DateTime      @default(now())
+  updatedAt        DateTime      @updatedAt
+  faqs             FAQ[]
+  offers           Offer[]
+
+  @@index([status, sortOrder])
+  @@index([destinationId])
+}
+
+model Activity {
+  id               Int              @id @default(autoincrement())
+  name             String           @db.VarChar(160)
+  slug             String           @unique @db.VarChar(160)
+  category         ActivityCategory
+  shortDescription String           @db.VarChar(400)
+  overview         String?          @db.Text
+  image            String?          @db.VarChar(500)
+  imageAlt         String?          @db.VarChar(255)
+  gallery          Json
+  highlights       Json
+  travelInfo       String?          @db.Text
+  featured         Boolean          @default(false)
+  sortOrder        Int              @default(0)
+  status           PublishStatus    @default(DRAFT)
+  seoTitle         String?          @db.VarChar(255)
+  seoDescription   String?          @db.VarChar(500)
+  canonicalUrl     String?          @db.VarChar(500)
+  createdAt        DateTime         @default(now())
+  updatedAt        DateTime         @updatedAt
+  destinations     Destination[]
+
+  @@index([status, sortOrder])
+  @@index([category])
+}
+
+model Trek {
+  id               Int             @id @default(autoincrement())
+  name             String          @db.VarChar(200)
+  slug             String          @unique @db.VarChar(160)
+  destinationId    Int?
+  destination      Destination?    @relation(fields: [destinationId], references: [id], onDelete: SetNull)
+  location         String?         @db.VarChar(200)
+  difficulty       TrekDifficulty?
+  duration         String?         @db.VarChar(120)
+  distance         String?         @db.VarChar(120)
+  bestSeason       String?         @db.VarChar(200)
+  shortDescription String          @db.VarChar(400)
+  overview         String?         @db.Text
+  image            String?         @db.VarChar(500)
+  imageAlt         String?         @db.VarChar(255)
+  gallery          Json
+  highlights       Json
+  itinerary        Json
+  sortOrder        Int             @default(0)
+  status           PublishStatus   @default(DRAFT)
+  seoTitle         String?         @db.VarChar(255)
+  seoDescription   String?         @db.VarChar(500)
+  canonicalUrl     String?         @db.VarChar(500)
+  createdAt        DateTime        @default(now())
+  updatedAt        DateTime        @updatedAt
+
+  @@index([status, sortOrder])
+  @@index([destinationId])
+}
+
+model Transfer {
+  id          Int           @id @default(autoincrement())
+  name        String        @db.VarChar(160)
+  type        TransferType
+  description String        @db.Text
+  image       String?       @db.VarChar(500)
+  imageAlt    String?       @db.VarChar(255)
+  /// [{ title, text }], for example vehicle name and seating details
+  vehicles    Json
+  sortOrder   Int           @default(0)
+  status      PublishStatus @default(DRAFT)
+  createdAt   DateTime      @default(now())
+  updatedAt   DateTime      @updatedAt
+
+  @@index([status, sortOrder])
+}
+
+model BlogCategory {
+  id        Int      @id @default(autoincrement())
+  name      String   @db.VarChar(120)
+  slug      String   @unique @db.VarChar(160)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  posts     Blog[]
+}
+
+model Blog {
+  id             Int           @id @default(autoincrement())
+  title          String        @db.VarChar(200)
+  slug           String        @unique @db.VarChar(160)
+  excerpt        String        @db.VarChar(400)
+  content        String        @db.MediumText
+  image          String?       @db.VarChar(500)
+  imageAlt       String?       @db.VarChar(255)
+  author         String        @db.VarChar(120)
+  categoryId     Int?
+  category       BlogCategory? @relation(fields: [categoryId], references: [id], onDelete: SetNull)
+  /// string[]
+  tags           Json
+  publishedAt    DateTime?
+  status         PublishStatus @default(DRAFT)
+  seoTitle       String?       @db.VarChar(255)
+  seoDescription String?       @db.VarChar(500)
+  canonicalUrl   String?       @db.VarChar(500)
+  createdAt      DateTime      @default(now())
+  updatedAt      DateTime      @updatedAt
+
+  @@index([status, publishedAt])
+  @@index([categoryId])
+}
+
+model GalleryImage {
+  id        Int           @id @default(autoincrement())
+  title     String        @db.VarChar(200)
+  image     String        @db.VarChar(500)
+  /// Optional video. The image is then its cover.
+  video     String?       @db.VarChar(500)
+  alt       String        @db.VarChar(255)
+  category  String?       @db.VarChar(80)
+  featured  Boolean       @default(false)
+  sortOrder Int           @default(0)
+  status    PublishStatus @default(PUBLISHED)
+  createdAt DateTime      @default(now())
+  updatedAt DateTime      @updatedAt
+
+  @@index([status, sortOrder])
+  @@index([category])
+}
+
+model Enquiry {
+  id          Int           @id @default(autoincrement())
+  kind        EnquiryKind   @default(ENQUIRY)
+  name        String        @db.VarChar(120)
+  phone       String        @db.VarChar(40)
+  email       String        @db.VarChar(190)
+  destination String?       @db.VarChar(160)
+  serviceType String?       @db.VarChar(120)
+  travelDate  DateTime?     @db.Date
+  travellers  Int?
+  message     String        @db.Text
+  /// Page or package the enquiry was sent from
+  source      String?       @db.VarChar(255)
+  status      EnquiryStatus @default(NEW)
+  createdAt   DateTime      @default(now())
+  updatedAt   DateTime      @updatedAt
+  notes       EnquiryNote[]
+
+  @@index([status, createdAt])
+  @@index([createdAt])
+}
+
+model EnquiryNote {
+  id        Int        @id @default(autoincrement())
+  enquiryId Int
+  enquiry   Enquiry    @relation(fields: [enquiryId], references: [id], onDelete: Cascade)
+  authorId  Int?
+  author    AdminUser? @relation(fields: [authorId], references: [id], onDelete: SetNull)
+  text      String     @db.Text
+  createdAt DateTime   @default(now())
+
+  @@index([enquiryId])
+  @@index([authorId])
+}
+
+model Offer {
+  id          Int           @id @default(autoincrement())
+  title       String        @db.VarChar(160)
+  /// Short label, for example "10% off"
+  badge       String?       @db.VarChar(40)
+  description String        @db.VarChar(600)
+  packageId   Int?
+  package     Package?      @relation(fields: [packageId], references: [id], onDelete: SetNull)
+  image       String?       @db.VarChar(500)
+  imageAlt    String?       @db.VarChar(255)
+  /// The offer leaves the website after this moment
+  validUntil  DateTime?
+  sortOrder   Int           @default(0)
+  status      PublishStatus @default(DRAFT)
+  createdAt   DateTime      @default(now())
+  updatedAt   DateTime      @updatedAt
+
+  @@index([status, sortOrder])
+  @@index([packageId])
+}
+
+model NewsletterSubscriber {
+  id        Int      @id @default(autoincrement())
+  email     String   @unique @db.VarChar(190)
+  createdAt DateTime @default(now())
+
+  @@index([createdAt])
+}
+
+model Testimonial {
+  id         Int           @id @default(autoincrement())
+  name       String        @db.VarChar(120)
+  location   String?       @db.VarChar(120)
+  trip       String?       @db.VarChar(200)
+  quote      String        @db.Text
+  /// Stars out of 5, as given by the guest
+  rating     Int?
+  fromGoogle Boolean       @default(false)
+  sortOrder  Int           @default(0)
+  status     PublishStatus @default(DRAFT)
+  createdAt  DateTime      @default(now())
+  updatedAt  DateTime      @updatedAt
+
+  @@index([status, sortOrder])
+}
+
+/// General FAQs have no parent. Destination and package FAQs belong to one row.
+model FAQ {
+  id            Int           @id @default(autoincrement())
+  question      String        @db.VarChar(300)
+  answer        String        @db.Text
+  destinationId Int?
+  destination   Destination?  @relation(fields: [destinationId], references: [id], onDelete: Cascade)
+  packageId     Int?
+  package       Package?      @relation(fields: [packageId], references: [id], onDelete: Cascade)
+  sortOrder     Int           @default(0)
+  status        PublishStatus @default(DRAFT)
+  createdAt     DateTime      @default(now())
+  updatedAt     DateTime      @updatedAt
+
+  @@index([destinationId])
+  @@index([packageId])
+  @@index([status, sortOrder])
+}
+
+model WebsitePage {
+  id        Int           @id @default(autoincrement())
+  label     String        @db.VarChar(160)
+  slug      String        @unique @db.VarChar(160)
+  kind      PageKind      @default(CUSTOM)
+  heading   String        @db.VarChar(200)
+  intro     String?       @db.Text
+  body      String?       @db.MediumText
+  /// [{ title, text }]
+  blocks    Json
+  image     String?       @db.VarChar(500)
+  imageAlt  String?       @db.VarChar(255)
+  status    PublishStatus @default(DRAFT)
+  createdAt DateTime      @default(now())
+  updatedAt DateTime      @updatedAt
+
+  @@index([kind])
+}
+
+/// Single row, id = 1
+model WebsiteSetting {
+  id                    Int      @id @default(1)
+  companyName           String   @db.VarChar(160)
+  phones                Json
+  emails                Json
+  address               String   @db.VarChar(300)
+  logo                  String?  @db.VarChar(500)
+  whatsappNumber        String?  @db.VarChar(40)
+  notificationEmail     String?  @db.VarChar(190)
+  facebookUrl           String?  @db.VarChar(300)
+  instagramUrl          String?  @db.VarChar(300)
+  youtubeUrl            String?  @db.VarChar(300)
+  tripadvisorUrl        String?  @db.VarChar(300)
+  footerText            String   @db.Text
+  defaultSeoTitle       String   @db.VarChar(255)
+  defaultSeoDescription String   @db.VarChar(500)
+  defaultOgImage        String?  @db.VarChar(500)
+  googleAnalyticsId     String?  @db.VarChar(40)
+  googleVerification    String?  @db.VarChar(120)
+  googleReviewsUrl      String?  @db.VarChar(500)
+  createdAt             DateTime @default(now())
+  updatedAt             DateTime @updatedAt
+}
+
+/// SEO overrides for pages that are not database entities, keyed by path
+model SEOSetting {
+  id           Int      @id @default(autoincrement())
+  path         String   @unique @db.VarChar(190)
+  title        String?  @db.VarChar(255)
+  description  String?  @db.VarChar(500)
+  canonicalUrl String?  @db.VarChar(500)
+  ogImage      String?  @db.VarChar(500)
+  noindex      Boolean  @default(false)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model Redirect {
+  id        Int      @id @default(autoincrement())
+  fromPath  String   @unique @db.VarChar(190)
+  toPath    String   @db.VarChar(500)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}

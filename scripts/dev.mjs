@@ -7,7 +7,7 @@ import path from "node:path";
 
 const root = path.resolve(import.meta.dirname, "..");
 const url = process.env.DATABASE_URL;
-const ownDatabase = !url || /@(127\.0\.0\.1|localhost):3307\//.test(url);
+const ownDatabase = !!url && /@(127\.0\.0\.1|localhost):3307\//.test(url);
 
 const isOpen = (port) =>
   new Promise((resolve) => {

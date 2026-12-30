@@ -17,6 +17,8 @@ npm run admin:create  # asks for your name, email and password
 npm run dev           # http://localhost:3000
 ```
 
+`npm run db:dev` only writes a `.env` file if there is none.
+
 After this first setup, `npm run dev` is enough: it starts the database too. If a page says "pool failed to retrieve a connection", the database is not running. Stop the site and run `npm run dev` again.
 
 `npm run db:dev` starts a private MySQL server on port 3307 with its data in `.dev-mysql/`, and writes a `.env` file if there is none. It does not touch a MySQL service you already have. To use your own server instead, skip it, copy `.env.example` to `.env`, and create the database:
@@ -64,6 +66,20 @@ Use landscape photos at least 2000 px wide for heroes. Until a photo exists, a n
 - **Photo rights:** confirm you may use every photo before launch.
 - **WhatsApp:** buttons appear only after you set the number in Website Settings.
 - **Privacy policy and terms:** starting drafts. Have them reviewed before launch.
+
+## Run without a database (Vercel)
+
+Leave `DATABASE_URL` empty and the site shows the content saved in `src/lib/content-snapshot.json`. The admin panel and the newsletter form are off. Set three environment variables **before** building, because the forms check them during the build:
+
+| Name | Value |
+| --- | --- |
+| `SMTP_USER` | The Gmail address that sends the emails |
+| `SMTP_PASSWORD` | Its 16-letter Google app password |
+| `ENQUIRY_TO` | The address that receives enquiries |
+
+Without them the forms open WhatsApp with the visitor's details. After changing a value, redeploy. When the site has its own domain, also set `NEXT_PUBLIC_SITE_URL`.
+
+To change the content: put a `DATABASE_URL` back in `.env` (the earlier one is kept in `.dev-mysql/env-backup.txt`), run `npm run dev`, edit in the admin panel, run `npm run content:export`, then commit the changed files.
 
 ## Deploy to a server (VPS)
 

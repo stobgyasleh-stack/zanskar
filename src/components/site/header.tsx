@@ -80,7 +80,7 @@ export function Header({ logo, logoLight, destinations }: { logo: React.ReactNod
   const active = (href: string) => (href === "/" ? path === "/" : path === href || path.startsWith(`${href}/`));
   const link = (i: Item) => (
     <Link key={i.href} href={i.href} aria-current={active(i.href) ? "page" : undefined}
-      className={`border-b-2 py-1.5 text-[0.9375rem] whitespace-nowrap transition-colors ${clear ? `text-white ${active(i.href) ? "border-accent" : "border-transparent hover:text-accent"}` : active(i.href) ? "border-accent text-navy" : "border-transparent text-charcoal hover:text-mountain"}`}>
+      className={`border-b-2 py-1.5 text-[0.875rem] whitespace-nowrap transition-colors ${clear ? `text-white ${active(i.href) ? "border-accent" : "border-transparent hover:text-accent"}` : active(i.href) ? "border-accent text-navy" : "border-transparent text-charcoal hover:text-mountain"}`}>
       {i.label}
     </Link>
   );
@@ -95,7 +95,7 @@ export function Header({ logo, logoLight, destinations }: { logo: React.ReactNod
       <header className={`sticky top-0 z-40 border-b transition-[background-color,box-shadow] ${clear ? "on-dark" : "bg-white"} ${scrolled || open ? "border-line shadow-[0_6px_24px_-16px_rgb(20_38_61/0.4)]" : "border-transparent"}`}>
         <div className="wrap flex h-[4.5rem] items-center justify-between gap-5">
           <Link href="/" className="shrink-0">{clear ? logoLight : logo}</Link>
-          <nav aria-label="Main" className="hidden items-center gap-5 xl:flex 2xl:gap-6">
+          <nav aria-label="Main" className="hidden items-center gap-4 xl:flex">
             {BEFORE.map(link)}
             <div ref={drop} className="relative flex items-center gap-1" onPointerEnter={(e) => e.pointerType === "mouse" && setDropdown(true)} onPointerLeave={(e) => e.pointerType === "mouse" && setDropdown(false)}>
               {link({ href: "/destinations", label: "Destinations" })}

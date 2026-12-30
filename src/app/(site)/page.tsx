@@ -42,9 +42,9 @@ export default async function HomePage() {
       {/* Hero. The header is transparent on top of it. */}
       <section className="on-dark relative isolate -mt-[calc(4.5rem+1px)] overflow-hidden bg-night text-white">
         <div className={`absolute inset-y-0 right-0 -z-10 w-full ${wide ? "" : "lg:w-[66%]"}`}>
-          <SmartImage src={hero.image} slot="hero/home" alt={heroFile ? hero.imageAlt || "Mountain landscape" : ""} sizes={wide ? "100vw" : "(min-width: 1024px) 66vw, 100vw"} className="absolute inset-0" imageClassName="object-[60%_62%]" dark priority />
+          <SmartImage src={hero.image} slot="hero/home" alt={heroFile ? hero.imageAlt || "Mountain landscape" : ""} sizes={wide ? "100vw" : "(min-width: 1024px) 66vw, 100vw"} className="absolute inset-0" imageClassName={wide ? "object-[84%_100%] lg:object-[50%_100%]" : "object-[60%_62%]"} dark priority />
           <div className="absolute inset-0 bg-linear-to-r from-night via-night/30 to-transparent to-60% max-lg:hidden" />
-          <div className="absolute inset-0 bg-linear-to-b from-night/75 via-night/35 to-night/95 lg:from-night/45 lg:via-transparent lg:via-30% lg:to-night/70" />
+          <div className="absolute inset-0 bg-linear-to-b from-night/75 via-night/55 to-night/95 lg:from-night/45 lg:via-transparent lg:via-30% lg:to-night/70" />
         </div>
         <div className="wrap flex min-h-[32rem] flex-col justify-end pt-26 pb-9 lg:min-h-[max(36rem,min(80svh,40rem))]">
           <div className="my-auto">

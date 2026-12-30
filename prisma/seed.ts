@@ -155,7 +155,7 @@ const activityPhotos: Record<string, [string, string]> = {
   "customized-trekking": ["horses-below-peak", "Horses walking across a green meadow in front of a snow-covered mountain"],
 };
 const pagePhotos: Record<string, [string, string]> = {
-  home: ["horse-on-meadow", "A horse grazing on a green hill in front of misty mountains"],
+  home: ["/images/hero/home.jpg", "A decorated shikara on a calm lake at sunrise, with houseboats, snowy mountains and pink blossom"],
   "home-experiences": ["alpine-lakes", "Two blue mountain lakes below rocky peaks in Kashmir"],
   "home-cta": ["sonamarg-winter", "Snow-covered peaks and forest above a mountain road"],
   about: ["horse-on-meadow", "A horse grazing beside a lone tree above a misty valley"],
@@ -170,7 +170,7 @@ async function main() {
       companyName: "Zanskar Thema Tour",
       phones: ["+91 94697 27778", "+91 96229 60346"],
       whatsappNumber: "+91 94697 27778",
-      emails: ["ustobchazar@yahoo.co.in", "tsetan_tsezar@yahoo.com"],
+      emails: ["ustobchazar@yahoo.co.in", "tsetan_tsezar@yahoo.com", "stobgyasleh@gmail.com"],
       address: "Hemis Complex, Upper Tukcha Road, Leh, UT Ladakh, India",
       footerText: "Customized tours, cultural journeys and treks in Zanskar, Ladakh and Kashmir, planned from our office in Leh.",
       defaultSeoTitle: "Zanskar Thema Tour | Ladakh and Kashmir Tours, Zanskar Treks",
@@ -213,7 +213,7 @@ async function main() {
   for (const [slug, [file, imageAlt]] of Object.entries(activityPhotos))
     await db.activity.updateMany({ where: { slug, image: null }, data: { image: `${G}${file}.jpg`, imageAlt } });
   for (const [slug, [file, imageAlt]] of Object.entries(pagePhotos))
-    await db.websitePage.updateMany({ where: { slug, image: null }, data: { image: `${G}${file}.jpg`, imageAlt } });
+    await db.websitePage.updateMany({ where: { slug, image: null }, data: { image: file.startsWith("/") ? file : `${G}${file}.jpg`, imageAlt } });
   if ((await db.transfer.count()) === 0)
     await db.transfer.createMany({ data: transfers.map(([name, type, description], i) => ({ name, type, description, vehicles: [], sortOrder: i + 1, status: "PUBLISHED" as const })) });
   if ((await db.fAQ.count()) === 0)

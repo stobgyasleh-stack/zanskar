@@ -62,9 +62,10 @@ export function Footer({ settings: s, destinations, services, legal }: { setting
         </div>
       </div>
       <div className="border-t border-white/15">
-        <div className="wrap flex flex-col gap-3 py-6 text-sm sm:flex-row sm:items-center sm:justify-between">
-          <p>© {new Date().getFullYear()} {s.companyName}</p>
-          <ul className="flex flex-wrap gap-x-6 gap-y-1">{legal.map((i) => <li key={i.href}><Link href={i.href} className="inline-block py-1 hover:text-white">{i.label}</Link></li>)}</ul>
+        <div className="wrap flex flex-col gap-3 py-6 text-sm items-center text-center md:grid md:grid-cols-[1fr_auto_1fr] md:gap-6">
+          <p className="md:justify-self-start">© {new Date().getFullYear()} {s.companyName}</p>
+          <p>Created by <a href="https://deenxconsultancy.com" target="_blank" rel="noopener" className="inline-block py-1 font-medium text-white underline decoration-white/35 underline-offset-4 hover:decoration-white">deenxconsultancy.com</a></p>
+          <ul className="flex flex-wrap justify-center gap-x-6 gap-y-1 md:justify-self-end">{legal.map((i) => <li key={i.href}><Link href={i.href} className="inline-block py-1 hover:text-white">{i.label}</Link></li>)}</ul>
         </div>
       </div>
     </footer>

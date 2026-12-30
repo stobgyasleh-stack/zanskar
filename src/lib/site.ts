@@ -1,4 +1,6 @@
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000").replace(/\/$/, "");
+// Vercel gives its own address, used until NEXT_PUBLIC_SITE_URL is set to the real domain.
+const VERCEL_HOST = process.env.NEXT_PUBLIC_VERCEL_PROJECT_PRODUCTION_URL;
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || (VERCEL_HOST ? `https://${VERCEL_HOST}` : "http://localhost:3000")).replace(/\/$/, "");
 
 export const absoluteUrl = (path: string) =>
   /^https?:\/\//.test(path) ? path : `${SITE_URL}${path === "/" ? "" : path}`;

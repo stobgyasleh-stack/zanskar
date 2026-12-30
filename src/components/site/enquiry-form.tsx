@@ -19,18 +19,21 @@ type Props = {
   booking?: boolean;
   /** The short popup form: name, phone, destination and an optional message, without its own card. */
   quick?: boolean;
+  /** False when the site can neither store nor email an enquiry. The form then opens WhatsApp with the details. */
+  online?: boolean;
   /** Keeps field ids unique when two forms are on one page. */
   idPrefix?: string;
 };
 
 const EMPTY: EnquiryInput = { name: "", phone: "", email: "", destination: "", serviceType: "", travelDate: "", travellers: "", message: "" };
 
-export function EnquiryForm({ destinations, whatsapp, defaults, source, booking = false, quick = false, idPrefix = "" }: Props) {
+export function EnquiryForm({ destinations, whatsapp, defaults, source, booking = false, quick = false, online = true, idPrefix = "" }: Props) {
   const { register, handleSubmit, reset, setError, getValues, formState: { errors, isSubmitting } } = useForm<EnquiryInput>({
     resolver: zodResolver(booking ? bookingSchema : quick ? quickSchema : enquirySchema),
     defaultValues: { ...EMPTY, ...defaults },
   });
   const [sent, setSent] = useState(false);
+  const [chatLink, setChatLink] = useState<string | null>(null);
   const [failure, setFailure] = useState<string | null>(null);
   const opened = useRef(0);
   const trap = useRef<HTMLInputElement>(null);
@@ -38,8 +41,19 @@ export function EnquiryForm({ destinations, whatsapp, defaults, source, booking 
   useEffect(() => { opened.current = Date.now(); }, []);
   useEffect(() => { if (sent) done.current?.focus(); }, [sent]);
 
+  const viaWhatsApp = !online && !!whatsapp;
+  const chat = (v: EnquiryInput) => {
+    const rows = [["Name", v.name], ...(online ? [] : [["Phone", v.phone], ["Email", v.email]]), ["Destination", v.destination], ["Service", v.serviceType], ["Travel date", v.travelDate], ["Travellers", v.travellers]].filter(([, x]) => x);
+    return whatsappHref(whatsapp!, [booking ? "Hello, I would like to request a booking." : "Hello, I would like to plan a trip.", ...rows.map(([k, x]) => `${k}: ${x}`), ...(online ? [] : [source]), v.message].filter(Boolean).join("\n"));
+  };
+
   const send = async (values: EnquiryInput) => {
     setFailure(null);
+    if (viaWhatsApp) {
+      setChatLink(chat(values));
+      window.open(chat(values), "_blank", "noopener");
+      return;
+    }
     try {
       const res = await submitEnquiry(values, { source, website: trap.current?.value ?? "", elapsed: Date.now() - opened.current, booking, quick });
       if (res.ok) { reset({ ...EMPTY, ...defaults }); setSent(true); return; }
@@ -50,12 +64,19 @@ export function EnquiryForm({ destinations, whatsapp, defaults, source, booking 
     }
   };
 
-  const openWhatsApp = () => {
-    const v = getValues();
-    const rows = [["Name", v.name], ["Destination", v.destination], ["Service", v.serviceType], ["Travel date", v.travelDate], ["Travellers", v.travellers]].filter(([, x]) => x);
-    const text = ["Hello, I would like to plan a trip.", ...rows.map(([k, x]) => `${k}: ${x}`), v.message].filter(Boolean).join("\n");
-    window.open(whatsappHref(whatsapp!, text), "_blank", "noopener");
-  };
+  const openWhatsApp = () => window.open(chat(getValues()), "_blank", "noopener");
+
+  if (chatLink)
+    return (
+      <div role="status" className="rounded-panel border border-line bg-mist p-8 sm:p-10">
+        <h3 className="text-2xl">Send it on WhatsApp</h3>
+        <p className="mt-3 leading-relaxed text-soft">Your details are ready in a WhatsApp message to us. Press send there, and we will reply to you.</p>
+        <div className="mt-6 flex flex-wrap gap-3">
+          <a href={chatLink} target="_blank" rel="noopener" className={buttonClass("primary")}>Open WhatsApp</a>
+          <button type="button" onClick={() => setChatLink(null)} className={buttonClass("secondary")}>Change details</button>
+        </div>
+      </div>
+    );
 
   if (sent)
     return (
@@ -95,8 +116,8 @@ export function EnquiryForm({ destinations, whatsapp, defaults, source, booking 
       </div>
       <div role="alert">{failure && <p className="mt-5 rounded-control border border-[#9b2c2c]/40 px-4 py-3 text-[#7d2323]">{failure}</p>}</div>
       <div className="mt-6 flex flex-col gap-3 sm:flex-row">
-        <button type="submit" disabled={isSubmitting} className={buttonClass("primary")}>{isSubmitting ? "Sending" : booking ? "Send booking request" : "Send enquiry"}</button>
-        {whatsapp && <button type="button" onClick={openWhatsApp} className={buttonClass("secondary")}>Continue on WhatsApp</button>}
+        <button type="submit" disabled={isSubmitting} className={buttonClass("primary")}>{viaWhatsApp ? "Send on WhatsApp" : isSubmitting ? "Sending" : booking ? "Send booking request" : "Send enquiry"}</button>
+        {whatsapp && online && <button type="button" onClick={openWhatsApp} className={buttonClass("secondary")}>Continue on WhatsApp</button>}
       </div>
       <p className="mt-5 text-sm leading-relaxed text-soft">We use your details only to reply to your enquiry. See our <Link href="/privacy-policy" className="text-link">privacy policy</Link>.</p>
     </form>

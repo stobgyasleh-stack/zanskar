@@ -6,6 +6,7 @@ import { Logo } from "@/components/site/logo";
 import { PlanDialog } from "@/components/site/plan-dialog";
 import { QuickContact } from "@/components/site/quick-contact";
 import { JsonLd } from "@/components/ui/json-ld";
+import { canReceive } from "@/lib/delivery";
 import { resolveImage } from "@/lib/images";
 import { getActivities, getCustomPages, getDestinations, getSettings } from "@/lib/queries";
 import { organizationLd } from "@/lib/seo";
@@ -36,7 +37,7 @@ export default async function SiteLayout({ children }: { children: React.ReactNo
         legal={custom.map((p) => ({ href: `/${p.slug}`, label: p.heading }))}
       />
       <QuickContact settings={settings} />
-      <PlanDialog destinations={destinations.map((d) => d.name)} whatsapp={settings.whatsappNumber} />
+      <PlanDialog destinations={destinations.map((d) => d.name)} whatsapp={settings.whatsappNumber} online={canReceive()} />
       {settings.googleAnalyticsId && (
         <>
           <Script src={`https://www.googletagmanager.com/gtag/js?id=${settings.googleAnalyticsId}`} />

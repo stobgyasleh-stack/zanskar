@@ -1,10 +1,13 @@
 import { PrismaMariaDb } from "@prisma/adapter-mariadb";
 import { $Enums, Prisma, PrismaClient } from "@/generated/prisma/client";
+import { snapshotDb } from "./snapshot-db";
+
+/** Without a database the site shows the saved content, and the admin panel is off. */
+export const hasDatabase = !!process.env.DATABASE_URL;
 
 function createClient() {
-  const raw = process.env.DATABASE_URL;
-  if (!raw) throw new Error("DATABASE_URL is not set. Copy .env.example to .env and fill it in.");
-  const url = new URL(raw);
+  if (!hasDatabase) return snapshotDb();
+  const url = new URL(process.env.DATABASE_URL!);
   const local = ["localhost", "127.0.0.1", "[::1]"].includes(url.hostname);
   return new PrismaClient({
     adapter: new PrismaMariaDb({

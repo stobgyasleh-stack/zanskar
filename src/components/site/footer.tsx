@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { hasDatabase } from "@/lib/db";
 import { resolveImage } from "@/lib/images";
 import type { Settings } from "@/lib/queries";
 import { telHref, whatsappHref } from "@/lib/site";
@@ -31,12 +32,12 @@ export function Footer({ settings: s, destinations, services, legal }: { setting
   const social = [["Facebook", s.facebookUrl], ["Instagram", s.instagramUrl], ["YouTube", s.youtubeUrl], ["Tripadvisor", s.tripadvisorUrl]].filter((x): x is [string, string] => !!x[1]);
   return (
     <footer className="on-dark bg-navy text-[0.9375rem] text-white/75 max-md:pb-16">
-      <div className="bg-mountain text-white">
+      {hasDatabase && <div className="bg-mountain text-white">
         <div className="wrap flex flex-col gap-5 py-9 lg:flex-row lg:items-center lg:justify-between">
           <div><h2 className="text-2xl text-white">Travel news from the mountains</h2><p className="mt-2 max-w-[52ch] leading-relaxed">New trips, offers and planning notes for Ladakh and Kashmir, by email.</p></div>
           <NewsletterForm />
         </div>
-      </div>
+      </div>}
       <div className="wrap grid gap-x-8 gap-y-9 pt-12 pb-10 sm:grid-cols-2 lg:grid-cols-[1.5fr_0.8fr_1fr_1fr_1.35fr]">
         <div className="sm:col-span-2 lg:col-span-1">
           <Link href="/" className="inline-block"><Logo name={s.companyName} src={resolveImage(s.logo)} light large /></Link>

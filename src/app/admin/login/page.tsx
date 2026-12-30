@@ -3,6 +3,7 @@ import { redirect } from "next/navigation";
 import { Emblem } from "@/components/site/logo";
 import { LoginForm } from "@/components/admin/auth-forms";
 import { getUser } from "@/lib/auth";
+import { hasDatabase } from "@/lib/db";
 
 export const metadata = { title: "Sign in" };
 
@@ -15,7 +16,7 @@ export default async function LoginPage() {
           <Emblem size={104} className="mb-5" />
           <p className="font-display text-lg text-mountain">Zanskar Thema Tour</p>
           <h1 className="mt-1 mb-7 text-3xl">Sign in</h1>
-          <LoginForm />
+          {hasDatabase ? <LoginForm /> : <p className="leading-relaxed text-soft">The admin panel is off because this site runs without a database. Connect a database to turn it on.</p>}
         </div>
         <p className="mt-5 text-center"><Link href="/" className="text-link">Go to the website</Link></p>
       </div>

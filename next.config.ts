@@ -18,6 +18,8 @@ const csp = [
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
+  // Pages check which photos exist when they refresh, so a serverless host needs the files too.
+  outputFileTracingIncludes: { "/**/*": ["./public/images/**/*"] },
   images: {
     formats: ["image/avif", "image/webp"],
     localPatterns: [

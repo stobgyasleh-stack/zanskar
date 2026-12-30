@@ -9,7 +9,7 @@ import { EnquiryForm } from "./enquiry-form";
  * Opens the trip form over the page when a link marked `data-plan` is clicked.
  * Those links still point to /contact, so they work in a new tab or without JavaScript.
  */
-export function PlanDialog({ destinations, whatsapp }: { destinations: string[]; whatsapp: string | null }) {
+export function PlanDialog({ destinations, whatsapp, online }: { destinations: string[]; whatsapp: string | null; online: boolean }) {
   const path = usePathname();
   const dialog = useRef<HTMLDialogElement>(null);
   const [used, setUsed] = useState(false);
@@ -42,7 +42,7 @@ export function PlanDialog({ destinations, whatsapp }: { destinations: string[];
           </div>
           <button type="button" aria-label="Close" onClick={() => dialog.current?.close()} className="-mt-1 -mr-1 grid size-11 shrink-0 place-items-center rounded-full bg-mist text-navy hover:bg-line"><X size={22} aria-hidden="true" /></button>
         </div>
-        {used && <EnquiryForm key={round} quick idPrefix="plan-" destinations={destinations} whatsapp={whatsapp} source={`Plan your trip form on ${path}`} />}
+        {used && <EnquiryForm key={round} quick online={online} idPrefix="plan-" destinations={destinations} whatsapp={whatsapp} source={`Plan your trip form on ${path}`} />}
       </div>
     </dialog>
   );

@@ -1,7 +1,9 @@
 "use server";
 
 import { after } from "next/server";
-import { db } from "@/lib/db";
+import type { Enquiry } from "@/generated/prisma/client";
+import { db, hasDatabase } from "@/lib/db";
+import { canReceive } from "@/lib/delivery";
 import { bookingSchema, enquirySchema, quickSchema, type EnquiryInput } from "@/lib/enquiry-schema";
 import { sendEnquiryEmail } from "@/lib/mail";
 import { getSettings } from "@/lib/queries";
@@ -26,26 +28,42 @@ export async function submitEnquiry(input: EnquiryInput, meta: { source: string;
     return { ok: false, error: "You have sent several enquiries in the last hour. Please try later, or call us." };
 
   const v = parsed.data;
-  const enquiry = await db.enquiry.create({
-    data: {
-      kind: meta.booking === true ? "BOOKING" : "ENQUIRY",
-      name: v.name,
-      phone: v.phone,
-      email: v.email,
-      message: v.message,
-      destination: v.destination || null,
-      serviceType: v.serviceType || null,
-      travelDate: v.travelDate ? new Date(`${v.travelDate}T00:00:00Z`) : null,
-      travellers: v.travellers ? Number(v.travellers) : null,
-      source: String(meta.source ?? "").slice(0, 255) || null,
-    },
-  });
+  const data = {
+    kind: meta.booking === true ? "BOOKING" as const : "ENQUIRY" as const,
+    name: v.name,
+    phone: v.phone,
+    email: v.email,
+    message: v.message,
+    destination: v.destination || null,
+    serviceType: v.serviceType || null,
+    travelDate: v.travelDate ? new Date(`${v.travelDate}T00:00:00Z`) : null,
+    travellers: v.travellers ? Number(v.travellers) : null,
+    source: String(meta.source ?? "").slice(0, 255) || null,
+  };
+  const email = async (enquiry: Enquiry) => {
+    const s = await getSettings();
+    await sendEnquiryEmail(enquiry, process.env.ENQUIRY_TO ? [process.env.ENQUIRY_TO] : s.notificationEmail ? [s.notificationEmail] : s.emails);
+  };
+
+  // Without a database the email is the only copy, so the visitor must know if it fails.
+  if (!hasDatabase) {
+    try {
+      if (!canReceive()) throw new Error("There is no database and SMTP is not configured.");
+      const now = new Date();
+      await email({ id: 0, status: "NEW", createdAt: now, updatedAt: now, ...data });
+      return { ok: true };
+    } catch (e) {
+      console.error("Enquiry could not be delivered:", e);
+      return { ok: false, error: "Your enquiry could not be sent. Please call us or use WhatsApp." };
+    }
+  }
+
+  const enquiry = await db.enquiry.create({ data });
 
   // The enquiry is safe in the database, so a mail problem must not fail the request.
   after(async () => {
     try {
-      const s = await getSettings();
-      await sendEnquiryEmail(enquiry, s.notificationEmail ? [s.notificationEmail] : s.emails);
+      await email(enquiry);
     } catch (e) {
       console.error(`Email for enquiry ${enquiry.id} failed:`, e);
     }

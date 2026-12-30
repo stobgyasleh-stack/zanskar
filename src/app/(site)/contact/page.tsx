@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { EnquiryForm } from "@/components/site/enquiry-form";
 import { PageHero } from "@/components/site/page-hero";
+import { canReceive } from "@/lib/delivery";
 import { getDestinations, getPage, getSettings } from "@/lib/queries";
 import { buildMetadata } from "@/lib/seo";
 import { SERVICES, telHref, whatsappHref } from "@/lib/site";
@@ -25,7 +26,7 @@ export default async function ContactPage({ searchParams }: PageProps<"/contact"
       <section className="section wrap grid gap-12 lg:grid-cols-[1.35fr_0.65fr] lg:gap-16">
         <div>
           <h2 className="h-section mb-7">Send an enquiry</h2>
-          <EnquiryForm destinations={destinations.map((d) => d.name)} whatsapp={s.whatsappNumber} source="Contact page" defaults={defaults} />
+          <EnquiryForm destinations={destinations.map((d) => d.name)} whatsapp={s.whatsappNumber} source="Contact page" defaults={defaults} online={canReceive()} />
         </div>
         <div>
           <h2 className="h-section mb-7">Contact us</h2>

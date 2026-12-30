@@ -19,6 +19,8 @@ type Props = {
   booking?: boolean;
   /** The short popup form: name, phone, destination and an optional message, without its own card. */
   quick?: boolean;
+  /** The homepage hero form: name, phone, travellers and destination in one row. */
+  bar?: boolean;
   /** False when the site can neither store nor email an enquiry. The form then opens WhatsApp with the details. */
   online?: boolean;
   /** Keeps field ids unique when two forms are on one page. */
@@ -27,7 +29,8 @@ type Props = {
 
 const EMPTY: EnquiryInput = { name: "", phone: "", email: "", destination: "", serviceType: "", travelDate: "", travellers: "", message: "" };
 
-export function EnquiryForm({ destinations, whatsapp, defaults, source, booking = false, quick = false, online = true, idPrefix = "" }: Props) {
+export function EnquiryForm({ destinations, whatsapp, defaults, source, booking = false, quick: popup = false, bar = false, online = true, idPrefix = "" }: Props) {
+  const quick = popup || bar; // Both need only a name and a phone number
   const { register, handleSubmit, reset, setError, getValues, formState: { errors, isSubmitting } } = useForm<EnquiryInput>({
     resolver: zodResolver(booking ? bookingSchema : quick ? quickSchema : enquirySchema),
     defaultValues: { ...EMPTY, ...defaults },
@@ -66,9 +69,11 @@ export function EnquiryForm({ destinations, whatsapp, defaults, source, booking 
 
   const openWhatsApp = () => window.open(chat(getValues()), "_blank", "noopener");
 
+  const panel = bar ? "rounded-card bg-white p-5 text-charcoal shadow-menu [&_h3]:text-navy" : "rounded-panel border border-line bg-mist p-8 sm:p-10";
+
   if (chatLink)
     return (
-      <div role="status" className="rounded-panel border border-line bg-mist p-8 sm:p-10">
+      <div role="status" className={panel}>
         <h3 className="text-2xl">Send it on WhatsApp</h3>
         <p className="mt-3 leading-relaxed text-soft">Your details are ready in a WhatsApp message to us. Press send there, and we will reply to you.</p>
         <div className="mt-6 flex flex-wrap gap-3">
@@ -80,7 +85,7 @@ export function EnquiryForm({ destinations, whatsapp, defaults, source, booking 
 
   if (sent)
     return (
-      <div ref={done} tabIndex={-1} role="status" className="rounded-panel border border-line bg-mist p-8 outline-none sm:p-10">
+      <div ref={done} tabIndex={-1} role="status" className={`${panel} outline-none`}>
         <h3 className="text-2xl">{booking ? "Your booking request has been sent" : "Your enquiry has been sent"}</h3>
         <p className="mt-3 leading-relaxed text-soft">Thank you. {booking && "This is a request, not a confirmed booking. "}We have your details and will reply using the {quick ? "phone number" : "phone number or email address"} you gave us.</p>
         <button type="button" onClick={() => { opened.current = Date.now(); setSent(false); }} className={buttonClass("secondary", "mt-6")}>Send another enquiry</button>
@@ -99,6 +104,30 @@ export function EnquiryForm({ destinations, whatsapp, defaults, source, booking 
     );
   };
 
+  const trapField = (
+    <div aria-hidden="true" className="absolute -left-[9999px] size-px overflow-hidden">
+      <label>Website<input ref={trap} type="text" name="website" tabIndex={-1} autoComplete="off" /></label>
+    </div>
+  );
+  const alert = <div role="alert">{failure && <p className="mt-5 rounded-control border border-[#9b2c2c]/40 px-4 py-3 text-[#7d2323]">{failure}</p>}</div>;
+  const submitLabel = viaWhatsApp ? "Send on WhatsApp" : isSubmitting ? "Sending" : booking ? "Send booking request" : "Send enquiry";
+
+  if (bar)
+    return (
+      <form aria-label="Quick enquiry" onSubmit={(e) => handleSubmit(send)(e)} noValidate className="relative rounded-card bg-white p-4 text-charcoal shadow-menu sm:p-5">
+        <div className="grid grid-cols-2 items-start gap-3 md:grid-cols-4 lg:grid-cols-[1fr_1.15fr_0.8fr_1.1fr_auto] [&_.field]:px-3">
+          {field("name", "Name", (p) => <input {...p} type="text" autoComplete="name" placeholder="Your name" />)}
+          {field("phone", "Phone number", (p) => <input {...p} type="tel" autoComplete="tel" placeholder="Your number" />)}
+          {field("travellers", "Travellers", (p) => <input {...p} type="text" inputMode="numeric" placeholder="How many" />)}
+          {field("destination", "Destination", (p) => <select {...p}><option value="">Not sure yet</option>{destinations.map((d) => <option key={d}>{d}</option>)}</select>)}
+          {/* The top margin is the height of a label, so the button lines up with the inputs. */}
+          <button type="submit" disabled={isSubmitting} className={buttonClass("primary", "col-span-full whitespace-nowrap max-lg:mt-1 lg:col-span-1 lg:mt-[1.8rem]")}>{submitLabel}</button>
+        </div>
+        {trapField}
+        {alert}
+      </form>
+    );
+
   return (
     <form onSubmit={(e) => handleSubmit(send)(e)} noValidate className={`relative ${quick ? "" : "rounded-panel border border-line bg-white p-6 shadow-card sm:p-9"}`}>
       <div className={`grid sm:grid-cols-2 ${quick ? "gap-4" : "gap-5"}`}>
@@ -111,12 +140,10 @@ export function EnquiryForm({ destinations, whatsapp, defaults, source, booking 
         {!quick && field("travellers", "Number of travellers", (p) => <input {...p} type="text" inputMode="numeric" />, { optional: !booking })}
         {field("message", "Message", (p) => <textarea {...p} rows={quick ? 2 : 5} placeholder={quick ? "Dates, number of people or any question" : "Places you would like to see, how many days you have, anything we should know"} />, { wide: true, optional: quick })}
       </div>
-      <div aria-hidden="true" className="absolute -left-[9999px] size-px overflow-hidden">
-        <label>Website<input ref={trap} type="text" name="website" tabIndex={-1} autoComplete="off" /></label>
-      </div>
-      <div role="alert">{failure && <p className="mt-5 rounded-control border border-[#9b2c2c]/40 px-4 py-3 text-[#7d2323]">{failure}</p>}</div>
+      {trapField}
+      {alert}
       <div className="mt-6 flex flex-col gap-3 sm:flex-row">
-        <button type="submit" disabled={isSubmitting} className={buttonClass("primary")}>{viaWhatsApp ? "Send on WhatsApp" : isSubmitting ? "Sending" : booking ? "Send booking request" : "Send enquiry"}</button>
+        <button type="submit" disabled={isSubmitting} className={buttonClass("primary")}>{submitLabel}</button>
         {whatsapp && online && <button type="button" onClick={openWhatsApp} className={buttonClass("secondary")}>Continue on WhatsApp</button>}
       </div>
       <p className="mt-5 text-sm leading-relaxed text-soft">We use your details only to reply to your enquiry. See our <Link href="/privacy-policy" className="text-link">privacy policy</Link>.</p>

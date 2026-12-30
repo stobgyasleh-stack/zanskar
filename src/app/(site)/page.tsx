@@ -4,6 +4,7 @@ import Link from "next/link";
 import { Fragment } from "react";
 import { DestinationPanel } from "@/components/site/cards";
 import { DestinationFinder } from "@/components/site/destination-finder";
+import { EnquiryForm } from "@/components/site/enquiry-form";
 import { ExperienceBanner } from "@/components/site/experience-banner";
 import { GoogleReviews } from "@/components/site/google-reviews";
 import { OfferCard } from "@/components/site/offer-card";
@@ -11,6 +12,7 @@ import { PackageShowcase } from "@/components/site/package-showcase";
 import { FaqList, SectionHead } from "@/components/site/sections";
 import { ButtonLink } from "@/components/ui/button";
 import { SmartImage } from "@/components/ui/smart-image";
+import { canReceive } from "@/lib/delivery";
 import { isLarge, resolveImage } from "@/lib/images";
 import { getActivities, getDestinations, getGeneralFaqs, getOffers, getPackages, getPage, getSection, getSettings, getTestimonials } from "@/lib/queries";
 import { buildMetadata } from "@/lib/seo";
@@ -55,9 +57,10 @@ export default async function HomePage() {
               <ButtonLink href="/contact" className="min-h-13 px-7">Plan Your Journey <ArrowRight size={18} aria-hidden="true" /></ButtonLink>
             </div>
           </div>
-          <div className="mt-6 flex justify-end max-lg:hidden">
+          <div className="mt-9 grid items-end gap-6 lg:mt-6 xl:grid-cols-[1fr_20rem]">
+            <EnquiryForm bar online={canReceive()} idPrefix="hero-" destinations={destinations.map((d) => d.name)} whatsapp={s.whatsappNumber} source="Homepage quick form" />
             {pick && (
-              <Link href={`/packages/${pick.slug}`} className="group flex w-full max-w-88 shrink-0 items-center gap-4 rounded-card bg-white p-2.5 text-navy shadow-menu">
+              <Link href={`/packages/${pick.slug}`} className="group flex items-center max-xl:hidden gap-4 rounded-card bg-white p-2.5 text-navy shadow-menu">
                 <SmartImage src={pick.image} slot={`packages/${pick.slug}`} alt="" sizes="112px" className="h-24 w-28 shrink-0 rounded-control" />
                 <span className="min-w-0 flex-1"><span className="block leading-snug font-semibold">{pick.name}</span><span className="mt-1 block text-sm text-soft">{pick.showPrice && pick.price ? pick.price : pick.duration || "Planned around your dates"}</span></span>
                 <span className="mr-1 grid size-9 shrink-0 place-items-center rounded-full bg-accent"><ArrowRight size={17} aria-hidden="true" /></span>

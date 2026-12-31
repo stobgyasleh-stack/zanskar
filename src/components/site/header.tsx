@@ -6,6 +6,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { buttonClass } from "../ui/button";
+import { LanguageMenu } from "./language";
 
 type Item = { href: string; label: string };
 const BEFORE: Item[] = [{ href: "/", label: "Home" }, { href: "/about", label: "About Us" }];
@@ -35,6 +36,26 @@ export function Header({ logo, logoLight, destinations }: { logo: React.ReactNod
   const [dropdown, setDropdown] = useState(false);
   const drop = useRef<HTMLDivElement>(null);
   const toggle = useRef<HTMLButtonElement>(null);
+
+  // In some languages the menu is too long for the screen. It then moves behind the menu button, as on a phone.
+  const bar = useRef<HTMLDivElement>(null);
+  const [narrow, setNarrow] = useState(false);
+  useEffect(() => {
+    const el = bar.current;
+    if (!el) return;
+    const nav = el.querySelector("nav")!;
+    let needed = 0;
+    const check = () => {
+      if (nav.offsetWidth) {
+        const over = el.lastElementChild!.getBoundingClientRect().right - (el.getBoundingClientRect().right - parseFloat(getComputedStyle(el).paddingRight));
+        if (over > 1) needed = window.innerWidth + over;
+      }
+      setNarrow(window.innerWidth < needed);
+    };
+    const size = new ResizeObserver(check);
+    for (const part of [el, ...el.children]) size.observe(part);
+    return () => size.disconnect();
+  }, []);
 
   const [lastPath, setLastPath] = useState(path);
   if (path !== lastPath) {
@@ -93,9 +114,9 @@ export function Header({ logo, logoLight, destinations }: { logo: React.ReactNod
   return (
     <LazyMotion features={domAnimation} strict>
       <header className={`sticky top-0 z-40 border-b transition-[background-color,box-shadow] ${clear ? "on-dark" : "bg-white"} ${scrolled || open ? "border-line shadow-[0_6px_24px_-16px_rgb(20_38_61/0.4)]" : "border-transparent"}`}>
-        <div className="wrap flex h-[4.5rem] items-center justify-between gap-5">
+        <div ref={bar} className="wrap flex h-[4.5rem] items-center justify-between gap-5 max-sm:gap-2">
           <Link href="/" className="shrink-0">{clear ? logoLight : logo}</Link>
-          <nav aria-label="Main" className="hidden items-center gap-4 xl:flex">
+          <nav aria-label="Main" className={`hidden items-center gap-4 ${narrow ? "" : "xl:flex"}`}>
             {BEFORE.map(link)}
             <div ref={drop} className="relative flex items-center gap-1" onPointerEnter={(e) => e.pointerType === "mouse" && setDropdown(true)} onPointerLeave={(e) => e.pointerType === "mouse" && setDropdown(false)}>
               {link({ href: "/destinations", label: "Destinations" })}
@@ -119,15 +140,18 @@ export function Header({ logo, logoLight, destinations }: { logo: React.ReactNod
             </div>
             {AFTER.map(link)}
           </nav>
-          <Link href="/contact" data-plan className={buttonClass("primary", "shrink-0 whitespace-nowrap max-xl:hidden!")}>Plan Your Trip</Link>
-          <button ref={toggle} type="button" aria-label={open ? "Close menu" : "Open menu"} aria-expanded={open} aria-controls="mobile-menu" onClick={() => setOpen(!open)} className={`-mr-2.5 grid size-11 place-items-center xl:hidden ${clear ? "text-white max-md:mr-0 max-md:rounded-full max-md:border max-md:border-white/40 max-md:bg-white/20 max-md:backdrop-blur-md" : "text-navy"}`}>
+          <div className="flex shrink-0 items-center gap-2 max-[379px]:gap-1 xl:gap-3">
+            <LanguageMenu light={clear} onOpen={() => { setOpen(false); setDropdown(false); }} />
+            <Link href="/contact" data-plan className={buttonClass("primary", "shrink-0 whitespace-nowrap max-xl:hidden!")}>Plan Your Trip</Link>
+          <button ref={toggle} type="button" aria-label={open ? "Close menu" : "Open menu"} aria-expanded={open} aria-controls="mobile-menu" onClick={() => setOpen(!open)} className={`-mr-2.5 grid size-11 shrink-0 place-items-center ${narrow ? "" : "xl:hidden"} ${clear ? "text-white max-md:mr-0 max-md:rounded-full max-md:border max-md:border-white/40 max-md:bg-white/20 max-md:backdrop-blur-md" : "text-navy"}`}>
             {open ? <X size={26} /> : <Menu size={26} />}
           </button>
+          </div>
         </div>
         <AnimatePresence>
           {open && (
             <m.div id="mobile-menu" initial={still ? false : { opacity: 0, y: -10 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -6 }} transition={{ duration: 0.2 }}
-              className="absolute inset-x-0 top-full h-[calc(100dvh-4.5rem)] overflow-y-auto overscroll-contain border-t border-line bg-white xl:hidden">
+              className={`absolute inset-x-0 top-full h-[calc(100dvh-4.5rem)] overflow-y-auto overscroll-contain border-t border-line bg-white ${narrow ? "" : "xl:hidden"}`}>
               <nav aria-label="Mobile" className="mx-auto flex min-h-full w-full max-w-xl flex-col gap-1 px-3 pt-3 sm:px-5">
                 {BEFORE.map(mobileLink)}
                 <details open={active("/destinations")} className="group">

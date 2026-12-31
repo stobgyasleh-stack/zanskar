@@ -49,6 +49,8 @@ export default async function PackagePage({ params }: PageProps<"/packages/[slug
   const [d, all] = await Promise.all([
     p.destination?.status === "PUBLISHED" ? getDestination(p.destination.slug) : null, getPackages(),
   ]);
+  // A package with its own travel notes, such as a winter tour, does not borrow that guide.
+  const guide = p.travelInfo ? null : d;
   const days = asPairs(p.itinerary);
   // Until a fixed duration is entered, the plan is a suggestion and the page says so.
   const fixed = !!p.duration;
@@ -57,11 +59,11 @@ export default async function PackagePage({ params }: PageProps<"/packages/[slug
   const exclusions = asStrings(p.exclusions);
   const ownHighlights = asStrings(p.highlights);
   const photos = resolveGallery(asImages(p.gallery));
-  const heroImage = d?.image ?? p.image;
-  const experiences = asPairs(d?.experiences);
-  const seasons = splitTopics(d?.bestTime ?? null);
-  const advice = splitTopics(p.travelInfo || d?.travelInfo || null);
-  const faqs = [...p.faqs, ...(d?.faqs ?? [])];
+  const heroImage = guide?.image ?? p.image;
+  const experiences = asPairs(guide?.experiences);
+  const seasons = splitTopics(guide?.bestTime ?? null);
+  const advice = splitTopics(p.travelInfo || guide?.travelInfo || null);
+  const faqs = [...p.faqs, ...(guide?.faqs ?? [])];
   const price = p.showPrice ? p.price : null;
   const region = d ? REGIONS[d.region] : null;
   const related = all.filter((x) => x.id !== p.id && (!d || x.destination?.region === d.region)).slice(0, 6);
@@ -91,7 +93,7 @@ export default async function PackagePage({ params }: PageProps<"/packages/[slug
       <JsonLd data={breadcrumbLd(crumbs)} />
       <BookingBar price={price} oldPrice={price ? p.oldPrice : null} length={length} message={`Hello, I would like to book: ${p.name}.`} />
       <section className="on-dark relative isolate overflow-hidden bg-night text-white">
-        <SmartImage src={heroImage} slot={`packages/${slug}`} alt={d?.imageAlt || p.imageAlt || p.name} sizes="100vw" className="absolute inset-0 -z-10" imageClassName="object-[50%_35%]" dark priority />
+        <SmartImage src={heroImage} slot={`packages/${slug}`} alt={guide?.imageAlt || p.imageAlt || p.name} sizes="100vw" className="absolute inset-0 -z-10" imageClassName="object-[50%_35%]" dark priority />
         <div className="absolute inset-0 -z-10 bg-linear-to-r from-night/90 via-night/60 to-night/25" />
         <div className="wrap pt-3 pb-14 sm:pt-6 sm:pb-20 lg:min-h-[25rem]">
           <nav aria-label="Breadcrumb" className="text-xs text-white/85 sm:text-sm">
@@ -115,12 +117,12 @@ export default async function PackagePage({ params }: PageProps<"/packages/[slug
           <Block id="overview" title="Tour" end="Overview">
             <ReadMore>
               <Markdown text={p.overview || p.shortDescription} className="text-lg" />
-              {d?.overview && <Markdown text={d.overview} className="mt-4" />}
+              {guide?.overview && <Markdown text={guide.overview} className="mt-4" />}
             </ReadMore>
             <dl className="mt-4 sm:mt-7 grid grid-cols-2 gap-px overflow-hidden rounded-card border border-line bg-line xl:grid-cols-4">
               {facts.map(([Icon, k, v]) => <div key={k} className="flex flex-col gap-2 bg-[#f7fafd] p-4 sm:flex-row sm:gap-3"><Icon size={22} aria-hidden="true" className="shrink-0 text-azure" /><div><dt className="text-sm text-soft">{k}</dt><dd className="mt-0.5 leading-snug font-semibold text-navy">{v}</dd></div></div>)}
             </dl>
-            <Highlights items={ownHighlights.length ? ownHighlights : asStrings(d?.highlights)} />
+            <Highlights items={ownHighlights.length ? ownHighlights : asStrings(guide?.highlights)} />
           </Block>
 
           {days.length > 0 && (

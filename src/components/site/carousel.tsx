@@ -52,7 +52,7 @@ export function Carousel({ label, children, auto = false, two = false }: { label
       {auto && pages > 1 && (
         <div className={`flex items-center gap-3 ${two ? "justify-center lg:justify-start" : "justify-center"}`}>
           <button type="button" aria-label="Previous" onClick={() => step(-1)} className={round}><ChevronLeft size={21} aria-hidden="true" /></button>
-          <p className="min-w-16 text-center text-sm font-semibold tabular-nums">{page + 1} / {pages}</p>
+          <p translate="no" className="notranslate min-w-16 text-center text-sm font-semibold tabular-nums">{page + 1} / {pages}</p>
           <button type="button" aria-label="Next" onClick={() => step(1)} className={round}><ChevronRight size={21} aria-hidden="true" /></button>
           <button type="button" aria-label={playing ? "Pause" : "Play"} onClick={() => setPlaying(!playing)} className={`${round} motion-reduce:hidden`}>{playing ? <Pause size={18} aria-hidden="true" /> : <Play size={18} aria-hidden="true" />}</button>
         </div>

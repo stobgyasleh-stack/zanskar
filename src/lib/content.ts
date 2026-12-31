@@ -14,3 +14,6 @@ export const asImages = (v: unknown): Img[] =>
   Array.isArray(v)
     ? v.flatMap((x) => (x && typeof x === "object" && typeof x.src === "string" ? [{ src: x.src, alt: String(x.alt ?? "") }] : []))
     : [];
+
+/** Wildlife tours have their own place on the homepage. */
+export const isWildlife = (p: { name: string }) => /wildlife|snow leopard/i.test(p.name);

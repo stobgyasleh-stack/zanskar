@@ -136,7 +136,7 @@ export function EnquiryForm({ destinations, whatsapp, defaults, source, booking 
           {field("name", "Name", (p) => <input {...p} type="text" autoComplete="name" placeholder="Your name" />)}
           {field("phone", "Phone number", (p) => <input {...p} type="tel" autoComplete="tel" placeholder="Your number" />)}
           {field("travellers", "Travellers", (p) => <input {...p} type="text" inputMode="numeric" placeholder="How many" />)}
-          {field("destination", "Destination", (p) => <select {...p}><option value="">Not sure yet</option>{destinations.map((d) => <option key={d}>{d}</option>)}</select>)}
+          {field("destination", "Destination", (p) => <select {...p}><option value="">Not sure yet</option>{destinations.map((d) => <option key={d} value={d}>{d}</option>)}</select>)}
           {/* The top margin is the height of a label, so the button lines up with the inputs. */}
           <button type="submit" disabled={isSubmitting} className={buttonClass("primary", "col-span-full whitespace-nowrap max-lg:mt-1 lg:col-span-1 lg:mt-[1.8rem]")}>{submitLabel}</button>
         </div>
@@ -151,8 +151,8 @@ export function EnquiryForm({ destinations, whatsapp, defaults, source, booking 
         {field("name", "Full name", (p) => <input {...p} type="text" autoComplete="name" />)}
         {field("phone", "Phone number", (p) => <input {...p} type="tel" autoComplete="tel" placeholder="With country code" />)}
         {!quick && field("email", "Email", (p) => <input {...p} type="email" autoComplete="email" />, { wide: true })}
-        {field("destination", "Destination", (p) => <select {...p}><option value="">Not sure yet</option>{destinations.map((d) => <option key={d}>{d}</option>)}</select>, { wide: quick })}
-        {!quick && field("serviceType", "Service", (p) => <select {...p}><option value="">Not sure yet</option>{SERVICES.map((d) => <option key={d}>{d}</option>)}</select>)}
+        {field("destination", "Destination", (p) => <select {...p}><option value="">Not sure yet</option>{destinations.map((d) => <option key={d} value={d}>{d}</option>)}</select>, { wide: quick })}
+        {!quick && field("serviceType", "Service", (p) => <select {...p}><option value="">Not sure yet</option>{SERVICES.map((d) => <option key={d} value={d}>{d}</option>)}</select>)}
         {!quick && field("travelDate", "Travel date", (p) => <input {...p} type="date" />, { optional: !booking })}
         {!quick && field("travellers", "Number of travellers", (p) => <input {...p} type="text" inputMode="numeric" />, { optional: !booking })}
         {field("message", "Message", (p) => <textarea {...p} rows={quick ? 2 : 5} placeholder={quick ? "Dates, number of people or any question" : "Places you would like to see, how many days you have, anything we should know"} />, { wide: true, optional: quick })}

@@ -30,7 +30,7 @@ const kashmir = [
   { name: "Srinagar", slug: "srinagar", tagline: "Dal Lake, gardens and the old city", image: `${G}hazratbal-winter.jpg`, imageAlt: "The white dome and minaret of Hazratbal beside Dal Lake in snow", status: "PUBLISHED",
     shortDescription: "Kashmir's largest city, on the shores of Dal Lake, known for its Mughal gardens, spring tulips and old city.",
     gallery: [{ src: `${G}srinagar-tulip-garden.jpg`, alt: "Rows of pink, yellow and white tulips below the mountains in Srinagar" }, { src: `${G}dal-lake-winter.jpg`, alt: "Dal Lake and the snow-covered city of Srinagar, with Hari Parbat fort on its hill" }, { src: `${G}tulip-fields.jpg`, alt: "Tulip fields under a wide blue sky" }] },
-  { name: "Gulmarg", slug: "gulmarg", tagline: "Meadows in summer, deep snow in winter", image: `${G}cottages-in-snow.jpg`, imageAlt: "Green-roofed cottages among snow-covered conifers", status: "PUBLISHED",
+  { name: "Gulmarg", slug: "gulmarg", tagline: "Meadows in summer, deep snow in winter", image: `${G}cottages-in-snow.jpg`, imageAlt: "Green-roofed cottages among snow-covered conifers", status: "DRAFT",
     shortDescription: "A high meadow ringed by conifer forest, known for its snow in winter and its flowers in summer.",
     gallery: [{ src: `${G}winter-window-view.jpg`, alt: "A cup of tea held at a window above a snow-covered meadow" }] },
   { name: "Sonamarg", slug: "sonamarg", tagline: "Mountain meadows on the road to Ladakh", image: `${G}sonamarg-winter.jpg`, imageAlt: "Snow-covered peaks and forest above a mountain road", status: "PUBLISHED",
@@ -42,10 +42,6 @@ const kashmir = [
 ] as const;
 
 const packages = [
-  ["Kashmir Valley Tour Package", "kashmir-valley-tour-package", "srinagar", "village-in-blossom", "Houses among spring blossom below snow-covered mountains", "Srinagar, Gulmarg and Sonamarg in one journey, planned around your dates.",
-    "See the lakes and gardens of Srinagar, the meadows and forest of Gulmarg, and the mountain valley of Sonamarg in one trip. Tell us how many days you have, and we will plan the route and pace with you."],
-  ["Gulmarg Tour Package", "gulmarg-tour-package", "gulmarg", "winter-window-view", "A cup of tea held at a window above a snow-covered meadow", "Time in Gulmarg's meadows and forest, or in its winter snow.",
-    "Visit Gulmarg on its own or together with Srinagar. The place changes completely between summer and winter, so tell us when you would like to travel and we will plan around the season."],
   ["Sonamarg Tour Package", "sonamarg-tour-package", "sonamarg", "sonamarg-road", "A cleared road between banks of snow below forested peaks", "A journey into the mountain valley of Sonamarg.",
     "Travel into the mountains to Sonamarg, as a trip from Srinagar or as a stop on the way to Ladakh. Road conditions depend on the season, so we confirm the plan with you before you travel."],
   ["Srinagar and Gardens Tour Package", "srinagar-and-gardens-tour-package", "srinagar", "srinagar-tulip-garden", "Rows of pink, yellow and white tulips below the mountains in Srinagar", "Dal Lake, the gardens and the old city, at an easy pace.",
@@ -68,6 +64,10 @@ const ladakhPackages = [
     "Travel to Hanle for the open plains, the monastery and the night sky. Hanle is high and remote, so tell us your dates, and we will plan the route and time to get used to the altitude with you."],
   ["Tso Moriri Lake Tour Package", "tso-moriri-lake-tour-package", "tso-moriri-lake", "A high lake among open hills and pasture, with Korzok village on its shore.",
     "Travel to Tso Moriri on its own, or together with other parts of Ladakh. Tell us your dates, and we will plan the route and pace with you."],
+  ["Snow Leopard Tour Package", "snow-leopard-tour-package", "leh-ladakh", "Winter days in the valleys of Hemis National Park, looking for the snow leopard.",
+    "Snow leopards live in the high valleys around Leh all year, but winter is the best time to look for them. Snow brings the blue sheep and ibex lower, and the cats follow. This trip gives you several days in and around Hemis National Park, with nights in a village homestay.\n\nSnow leopards are wild, shy and very well hidden. Nobody can promise a sighting. More days in the field give you a better chance, so tell us how much time you have and we will plan around it."],
+  ["Wildlife of Ladakh Tour Package", "wildlife-of-ladakh-tour-package", "tso-moriri-lake", "Kiang, marmots, black-necked cranes and mountain birds on the high plains of Changthang.",
+    "The high plains and lakes of Changthang are home to animals that few travellers see. Kiang, the Tibetan wild ass, graze on the open ground. Marmots sit by the road, and black-necked cranes and bar-headed geese come to the wetlands in the warmer months.\n\nThis trip joins Tso Moriri and Tso Kar with time in the Indus valley. We travel slowly, stop often and keep a respectful distance. Sightings depend on the season and on luck."],
 ] as const;
 
 // [file, title, description, published]
@@ -123,7 +123,7 @@ const transfers = [
 
 const faqs = [
   ["Can you plan a customized Ladakh or Kashmir itinerary?", "Yes. Customized tours and customized treks are the main part of our work. Tell us your dates, interests and group size, and we will plan a route with you."],
-  ["Which destinations do you cover?", "We plan journeys to Zanskar Valley, Suru Valley, Leh, Nubra Valley, Pangong Lake, Hanle and Tso Moriri Lake in Ladakh, and to Srinagar, Gulmarg and Sonamarg in Kashmir. You can combine several in one trip."],
+  ["Which destinations do you cover?", "We plan journeys to Zanskar Valley, Suru Valley, Leh, Nubra Valley, Pangong Lake, Hanle and Tso Moriri Lake in Ladakh, and to Srinagar and Sonamarg in Kashmir. You can combine several in one trip."],
   ["Do you arrange trekking in Zanskar?", "Yes. We plan hikes and treks in Zanskar, other parts of Ladakh and Kashmir to suit your experience and the time you have."],
   ["Can you arrange airport pickup and local transport?", "Yes. We offer transfer services, including airport pickup and drop, private cabs and travel between destinations."],
   ["What should I include in my enquiry?", "Your approximate travel dates, the number of travellers, the places you would like to see and anything you especially enjoy, such as walking or photography. If you are unsure, send what you have."],
@@ -131,11 +131,42 @@ const faqs = [
   ["Where is your office?", "Our office is at Hemis Complex, Upper Tukcha Road, Leh, UT Ladakh, India."],
 ];
 
+const packageFaqs: Record<string, [string, string][]> = {
+  "snow-leopard-tour-package": [
+    [
+      "Will I definitely see a snow leopard?",
+      "No one can promise that. They are wild and hard to spot. Winter dates and more days in the field improve your chance."
+    ],
+    [
+      "When should I come?",
+      "January to March is the usual season for looking for snow leopards near Leh."
+    ],
+    [
+      "How fit do I need to be?",
+      "You should be able to walk uphill slowly for a few hours in the cold and at altitude. Tell us about your walking experience and we will adjust the plan."
+    ]
+  ],
+  "wildlife-of-ladakh-tour-package": [
+    [
+      "Which animals might I see?",
+      "Kiang and marmots are often seen in summer. Black-necked cranes, bar-headed geese and urial are possible. Sightings are never certain."
+    ],
+    [
+      "Is this the trip for snow leopards?",
+      "No. Snow leopards are best looked for in winter, on our Snow Leopard Tour."
+    ],
+    [
+      "Do I need my own binoculars?",
+      "Bring a pair if you can. Tell us if you need one and we will see what we can arrange."
+    ]
+  ]
+};
+
 const seo: [string, string, string][] = [
   ["/about", "About Zanskar Thema Tour | Travel Agency in Leh, Ladakh", "Zanskar Thema Tour is a Leh-based travel and trekking agency planning customized tours and treks in Zanskar, Ladakh and Kashmir."],
   ["/packages", "Ladakh and Kashmir Tour Packages | Zanskar Thema Tour", "Browse tour packages for Ladakh, Zanskar and Kashmir, or ask us to plan a customized journey around your dates and interests."],
   ["/offers", "Ladakh and Kashmir Tour Offers | Zanskar Thema Tour", "Current offers on tours in Ladakh, Zanskar and Kashmir from a Leh-based travel agency."],
-  ["/destinations", "Ladakh and Kashmir Destinations | Zanskar Thema Tour", "Explore Zanskar, Leh, Nubra, Pangong, Srinagar, Gulmarg and Sonamarg, and plan a customized Ladakh or Kashmir journey."],
+  ["/destinations", "Ladakh and Kashmir Destinations | Zanskar Thema Tour", "Explore Zanskar, Leh, Nubra, Pangong, Srinagar and Sonamarg, and plan a customized Ladakh or Kashmir journey."],
   ["/activities", "Things to Do in Ladakh and Kashmir | Zanskar Thema Tour", "Sightseeing, cultural and photography tours, trekking and hiking in Ladakh, Zanskar and Kashmir, planned around your interests."],
   ["/trekking", "Trekking in Zanskar, Ladakh and Kashmir | Zanskar Thema Tour", "Plan a trek in Zanskar, Ladakh or Kashmir around your experience, your group and your time, with a Leh-based trekking agency."],
   ["/transfers", "Leh Airport Transfers and Private Cabs in Ladakh", "Airport pickup and drop, private cabs, one-way and round-trip transfers in Leh and Ladakh from Zanskar Thema Tour."],
@@ -225,7 +256,7 @@ async function main() {
   }
   if (!(await db.package.count({ where: { destination: { region: "LADAKH" } } })))
     for (const [i, [name, slug, place, shortDescription, overview]] of ladakhPackages.entries())
-      await db.package.create({ data: { name, slug, destination: { connect: { slug: place } }, shortDescription, overview, gallery: [], highlights: [], itinerary: [], inclusions: [], exclusions: [], featured: true, sortOrder: i + 1, status: "PUBLISHED" } });
+      await db.package.create({ data: { name, slug, destination: { connect: { slug: place } }, shortDescription, overview, gallery: [], highlights: [], itinerary: [], inclusions: [], exclusions: [], featured: i < 7, sortOrder: i + 1, status: "PUBLISHED" } });
   const everywhere = await db.destination.findMany({ select: { id: true } });
   for (const [i, [name, slug, category, shortDescription, overview, file, imageAlt]] of moreActivities.entries())
     await db.activity.upsert({ where: { slug }, update: {}, create: { name, slug, category, shortDescription, overview, image: `${G}${file}.jpg`, imageAlt, gallery: [], highlights: [], sortOrder: 10 + i, status: "PUBLISHED", destinations: { connect: category === "CITY_TOUR" ? await db.destination.findMany({ where: { slug: { in: ["leh-ladakh", "srinagar"] } }, select: { id: true } }) : everywhere } } });
@@ -234,7 +265,6 @@ async function main() {
     const row = await db.package.findUnique({ where: { slug }, select: { itinerary: true } });
     if (row && Array.isArray(row.itinerary) && row.itinerary.length === 0) await db.package.update({ where: { slug }, data: plan });
   }
-  await db.package.updateMany({ where: { slug: "kashmir-valley-tour-package" }, data: { highlights: ["Shikara ride on Dal Lake", "Shalimar and Nishat gardens", "Gondola ride towards Apharwat in Gulmarg", "Meadow and pine forest walks in Gulmarg", "Thajiwas glacier near Sonamarg", "Meadows beside the Sindh river"] } });
   for (const [slug, imageAlt] of Object.entries(ladakhPhotos)) {
     await db.destination.updateMany({ where: { slug, image: null }, data: { image: `/images/destinations/${slug}.jpg`, imageAlt } });
     await db.package.updateMany({ where: { slug: { in: [`${slug}-tour`, `${slug}-tour-package`] }, image: null }, data: { image: `/images/packages/${slug}-tour.jpg` } });
@@ -247,6 +277,10 @@ async function main() {
     await db.transfer.createMany({ data: transfers.map(([name, type, description], i) => ({ name, type, description, vehicles: [], sortOrder: i + 1, status: "PUBLISHED" as const })) });
   if ((await db.fAQ.count()) === 0)
     await db.fAQ.createMany({ data: faqs.map(([question, answer], i) => ({ question, answer, sortOrder: i + 1, status: "PUBLISHED" as const })) });
+  for (const [slug, list] of Object.entries(packageFaqs)) {
+    const row = await db.package.findUnique({ where: { slug }, select: { id: true, faqs: { select: { id: true } } } });
+    if (row && !row.faqs.length) await db.fAQ.createMany({ data: list.map(([question, answer], i) => ({ question, answer, packageId: row.id, sortOrder: i + 1, status: "PUBLISHED" as const })) });
+  }
   if ((await db.testimonial.count()) === 0)
     await db.testimonial.createMany({ data: googleReviews.map((r, i) => ({ ...r, fromGoogle: true, sortOrder: i + 1, status: "PUBLISHED" as const })) });
   await fillDestinations();

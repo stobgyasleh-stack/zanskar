@@ -1,6 +1,7 @@
 import { ArrowRight, CalendarDays, MapPin, Search } from "lucide-react";
 import Link from "next/link";
 import type { Destination } from "@/generated/prisma/client";
+import { isWildlife } from "@/lib/content";
 import type { PackageCardData } from "@/lib/queries";
 import { SmartImage } from "../ui/smart-image";
 import { MobileCards } from "./mobile-cards";
@@ -11,7 +12,7 @@ const GROUPS: [string, (p: PackageCardData) => boolean][] = [
   ["Valleys", (p) => /valley/i.test(p.name) && p.destination?.region === "LADAKH"],
   ["Lakes", (p) => /lake/i.test(p.name)],
   ["Stars", (p) => /hanle/i.test(p.name)],
-  ["Kashmir", (p) => p.destination?.region === "KASHMIR"],
+  ["Wildlife", isWildlife],
 ];
 const amount = (p?: PackageCardData) => (p?.showPrice && p.price ? p.price.replace(/ per person$/, "") : null);
 const arrow = "grid shrink-0 place-items-center rounded-full bg-accent text-navy";

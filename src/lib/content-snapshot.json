@@ -104,7 +104,7 @@
    "kind": "SYSTEM",
    "heading": "About Zanskar Thema Tour",
    "intro": "We are a travel and trekking agency based in Leh, planning customized journeys through Zanskar, Ladakh and Kashmir.",
-   "body": "## What we do\n\nZanskar Thema Tour arranges sightseeing tours, cultural tours, photography tours, trekking and hiking, along with the transfers that connect them. Most of our work is customized: you tell us what you hope to see, and we plan the route with you.\n\n## Where we work\n\nOur journeys cover Zanskar Valley, Suru Valley, Leh, Nubra Valley, Pangong Lake, Hanle and Tso Moriri Lake in Ladakh, and Srinagar, Gulmarg and Sonamarg in Kashmir. Zanskar gives us our name and remains our main focus.",
+   "body": "## What we do\n\nZanskar Thema Tour arranges sightseeing tours, cultural tours, photography tours, trekking and hiking, along with the transfers that connect them. Most of our work is customized: you tell us what you hope to see, and we plan the route with you.\n\n## Where we work\n\nOur journeys cover Zanskar Valley, Suru Valley, Leh, Nubra Valley, Pangong Lake, Hanle and Tso Moriri Lake in Ladakh, and Srinagar and Sonamarg in Kashmir. Zanskar gives us our name and remains our main focus.",
    "blocks": [
     {
      "text": "Culture, landscapes, photography or walking: what you care about decides the route.",
@@ -267,7 +267,7 @@
    "kind": "CUSTOM",
    "heading": "Privacy policy",
    "intro": "What information this website collects, why, and what you can ask us to do with it.",
-   "body": "## Information you give us\n\nWhen you send an enquiry we store the details you enter: your name, phone number, email address, destination, service, travel date, number of travellers and message.\n\n## How we use it\n\nWe use these details to reply to you and to plan the travel services you ask about. We do not sell your information.\n\n## Newsletter\n\nIf you subscribe to our newsletter we store your email address to send you travel news and offers. Contact us at any time to be removed.\n\n## Spam protection\n\nTo limit automated submissions, the website keeps a scrambled version of your network address for a short time. It is not used to identify you.\n\n## Cookies\n\nWe do not use advertising cookies. If we switch on Google Analytics, Google sets cookies that measure how the website is used. A session cookie is used only for staff who sign in to manage the site.\n\n## Other services\n\nThe map on our contact page is provided by Google. If you use it, contact us by WhatsApp or follow a link to a social network, the privacy policy of that service applies.\n\n## Your choices\n\nYou can ask us to show you, correct or delete the enquiry details we hold about you. Use the contact details on our [contact page](/contact).",
+   "body": "## Information you give us\n\nWhen you send an enquiry we store the details you enter: your name, phone number, email address, destination, service, travel date, number of travellers and message.\n\n## How we use it\n\nWe use these details to reply to you and to plan the travel services you ask about. We do not sell your information.\n\n## Newsletter\n\nIf you subscribe to our newsletter we store your email address to send you travel news and offers. Contact us at any time to be removed.\n\n## Spam protection\n\nTo limit automated submissions, the website keeps a scrambled version of your network address for a short time. It is not used to identify you.\n\n## Cookies\n\nWe do not use advertising cookies. If we switch on Google Analytics, Google sets cookies that measure how the website is used. If you choose another language, a cookie remembers it. A session cookie is used only for staff who sign in to manage the site.\n\n## Other services\n\nIf you choose another language, Google Translate translates the page, and the text of the page is sent to Google. The map on our contact page is provided by Google. If you use it, contact us by WhatsApp or follow a link to a social network, the privacy policy of that service applies.\n\n## Your choices\n\nYou can ask us to show you, correct or delete the enquiry details we hold about you. Use the contact details on our [contact page](/contact).",
    "blocks": [],
    "image": null,
    "imageAlt": null,
@@ -824,7 +824,7 @@
    "region": "KASHMIR",
    "tagline": "Dal Lake, gardens and the old city",
    "shortDescription": "Kashmir's largest city, on the shores of Dal Lake, known for its Mughal gardens, spring tulips and old city.",
-   "overview": "Srinagar is Kashmir's largest city, set around Dal Lake and along the Jhelum river. Shikaras cross the lake from early morning, houseboats line its edge, and the Zabarwan hills rise straight behind the gardens on the eastern shore.\n\nThe Mughal gardens step down towards the water in terraces. Across the lake is the old city, with its wooden bridges, shrines, bazaars and workshops. Most journeys in Kashmir begin here, and it makes a comfortable base for days in Gulmarg and Sonamarg.",
+   "overview": "Srinagar is Kashmir's largest city, set around Dal Lake and along the Jhelum river. Shikaras cross the lake from early morning, houseboats line its edge, and the Zabarwan hills rise straight behind the gardens on the eastern shore.\n\nThe Mughal gardens step down towards the water in terraces. Across the lake is the old city, with its wooden bridges, shrines, bazaars and workshops. Most journeys in Kashmir begin here, and it makes a comfortable base for days in Sonamarg.",
    "image": "/images/gallery/kashmir-hazratbal-winter.jpg",
    "imageAlt": "The white dome and minaret of Hazratbal beside Dal Lake in snow",
    "gallery": [
@@ -902,84 +902,6 @@
    "canonicalUrl": null,
    "createdAt": "2026-12-30T05:43:39.381Z",
    "updatedAt": "2026-12-30T08:05:42.183Z"
-  },
-  {
-   "id": 10,
-   "name": "Gulmarg",
-   "slug": "gulmarg",
-   "region": "KASHMIR",
-   "tagline": "Meadows in summer, deep snow in winter",
-   "shortDescription": "A high meadow ringed by conifer forest, known for its snow in winter and its flowers in summer.",
-   "overview": "Gulmarg sits in a cup-shaped valley in the Pir Panjal range, with a broad open meadow at its centre and pine and fir forest all around. In summer the meadow is green and dotted with flowers. In winter the same ground lies under deep snow and becomes one of India's best-known places to ski.\n\nThe Gulmarg Gondola climbs from the edge of the meadow towards Apharwat in two stages. Below it are quieter things to do: forest walks, pony trails, an old church and temple, and one of the highest golf courses in the country. Many people come for the day from Srinagar, but a night here lets you see the meadow early and late, when it is at its calmest.",
-   "image": "/images/gallery/kashmir-cottages-in-snow.jpg",
-   "imageAlt": "Green-roofed cottages among snow-covered conifers",
-   "gallery": [
-    {
-     "alt": "A cup of tea held at a window above a snow-covered meadow",
-     "src": "/images/gallery/kashmir-winter-window-view.jpg"
-    }
-   ],
-   "highlights": [
-    "Gondola ride towards Apharwat",
-    "Snow and skiing in winter",
-    "Flower meadows in early summer",
-    "St Mary's Church and Maharani Temple",
-    "Pine forest walks and pony trails",
-    "The shrine of Baba Reshi"
-   ],
-   "experiences": [
-    {
-     "text": "The cable car runs in two stages: first to Kongdoori, then higher towards Apharwat at around 3,950 m. The upper stage depends on weather.",
-     "title": "Ride the Gondola"
-    },
-    {
-     "text": "Ski and snowboard on the slopes, or keep it simple with a sledge and a snow walk. Beginners usually start on the gentle ground near the meadow.",
-     "title": "Play in the snow"
-    },
-    {
-     "text": "A small open valley above Gulmarg, reached on foot or by pony, with wide views when the sky is clear.",
-     "title": "Walk to Khilanmarg"
-    },
-    {
-     "text": "A high lake about 13 km from Gulmarg. It stays frozen for much of the year, so this is a summer outing.",
-     "title": "See Alpather Lake"
-    },
-    {
-     "text": "St Mary's Church stands near the golf course, and the red-roofed Maharani Temple looks over the meadow from a small rise.",
-     "title": "Visit the old church and temple"
-    },
-    {
-     "text": "The shrine of a much-loved Kashmiri saint of the 15th century, in the forest below Gulmarg.",
-     "title": "Stop at Baba Reshi"
-    }
-   ],
-   "facts": [
-    {
-     "text": "About 2,650 m",
-     "title": "Altitude"
-    },
-    {
-     "text": "About 50 km by road",
-     "title": "From Srinagar"
-    },
-    {
-     "text": "Usually December to March",
-     "title": "Snow season"
-    },
-    {
-     "text": "Gondola and ski slopes",
-     "title": "Known for"
-    }
-   ],
-   "bestTime": "### Spring and summer\nApril to June brings green meadows, flowers and mild days. It is also the busiest time.\n\n### Autumn\nSeptember to November is quieter, with cool air and often clear views. Evenings turn cold quickly.\n\n### Winter\nDecember to March is for snow. January to March is the usual choice for skiing.",
-   "travelInfo": "### Getting there\nThe nearest airport is in Srinagar. The road runs through Tangmarg, and the last 12 km climb through pine and fir forest.\n\n### In winter\nSnow can slow or close the road above Tangmarg, and you may need to change to a vehicle fitted for snow. Keep some spare time in your plan.\n\n### What to pack\nWarm layers even in summer, as the upper Gondola station is much colder than the meadow. In winter, add waterproof shoes, gloves and a cap.\n\n### Gondola tickets\nTickets are sold by the operator and can run out in busy weeks. Check timings and book before the day of your visit.\n\n### Where to stay\nHotels around the meadow are close to the Gondola and the snow, but there are not many. Tangmarg, lower down, is another choice. Book early for winter.\n\n### Food\nHotels serve Kashmiri and North Indian meals. Small stalls sell tea, kahwa and snacks near the Gondola.",
-   "sortOrder": 21,
-   "status": "PUBLISHED",
-   "seoTitle": null,
-   "seoDescription": null,
-   "canonicalUrl": null,
-   "createdAt": "2026-12-30T05:43:39.394Z",
-   "updatedAt": "2026-12-30T08:05:42.136Z"
   },
   {
    "id": 11,
@@ -1065,141 +987,6 @@
   }
  ],
  "package": [
-  {
-   "id": 2,
-   "name": "Kashmir Valley Tour Package",
-   "slug": "kashmir-valley-tour-package",
-   "destinationId": 9,
-   "duration": null,
-   "shortDescription": "Srinagar, Gulmarg and Sonamarg in one journey, planned around your dates.",
-   "overview": "See the lakes and gardens of Srinagar, the meadows and forest of Gulmarg, and the mountain valley of Sonamarg in one trip. Tell us how many days you have, and we will plan the route and pace with you.",
-   "image": "/images/gallery/kashmir-village-in-blossom.jpg",
-   "imageAlt": "Houses among spring blossom below snow-covered mountains",
-   "gallery": [],
-   "highlights": [
-    "Shikara ride on Dal Lake",
-    "Shalimar and Nishat gardens",
-    "Gondola ride towards Apharwat in Gulmarg",
-    "Meadow and pine forest walks in Gulmarg",
-    "Thajiwas glacier near Sonamarg",
-    "Meadows beside the Sindh river"
-   ],
-   "itinerary": [
-    {
-     "title": "Arrive in Srinagar",
-     "text": "Pickup from Srinagar airport\nShikara ride on Dal Lake towards sunset\nNight in Srinagar"
-    },
-    {
-     "title": "Gardens and old city",
-     "text": "Shalimar and Nishat gardens\nJamia Masjid and the old bazaars\nHazratbal on the lakeshore\nNight in Srinagar"
-    },
-    {
-     "title": "Srinagar to Gulmarg",
-     "text": "Drive up to the meadow, about 50 km\nGondola ride, if it is running\nNight in Gulmarg"
-    },
-    {
-     "title": "Gulmarg to Srinagar",
-     "text": "Morning walk in the pine forest\nThe shrine of Baba Reshi on the way down\nNight in Srinagar"
-    },
-    {
-     "title": "Day in Sonamarg",
-     "text": "Drive up the Sindh valley, about 80 km\nWalk or ride towards Thajiwas glacier\nReturn to Srinagar for the night"
-    },
-    {
-     "title": "Leave from Srinagar",
-     "text": "A last look at the lake\nDrop at Srinagar airport"
-    }
-   ],
-   "inclusions": [
-    "Airport pickup and drop",
-    "Private cab with a driver for the route",
-    "Transfers to and from your hotel",
-    "Sightseeing stops along the way",
-    "Snow, meadow or lake activities to suit the season",
-    "Photography stops at the times you prefer",
-    "Hiking or trekking days, if you want them",
-    "Changes to the route, pace and dates"
-   ],
-   "exclusions": [
-    "Travel to and from Srinagar",
-    "Entry tickets and camera fees",
-    "Gondola, shikara and pony rides",
-    "Meals that are not in your plan",
-    "Travel insurance",
-    "Tips and personal expenses",
-    "Extra costs if weather or a closed road changes the plan"
-   ],
-   "travelInfo": null,
-   "price": null,
-   "oldPrice": null,
-   "showPrice": false,
-   "featured": false,
-   "sortOrder": 10,
-   "status": "PUBLISHED",
-   "seoTitle": null,
-   "seoDescription": null,
-   "canonicalUrl": null,
-   "createdAt": "2026-12-30T05:43:39.428Z",
-   "updatedAt": "2026-12-30T05:43:39.428Z"
-  },
-  {
-   "id": 3,
-   "name": "Gulmarg Tour Package",
-   "slug": "gulmarg-tour-package",
-   "destinationId": 10,
-   "duration": null,
-   "shortDescription": "Time in Gulmarg's meadows and forest, or in its winter snow.",
-   "overview": "Visit Gulmarg on its own or together with Srinagar. The place changes completely between summer and winter, so tell us when you would like to travel and we will plan around the season.",
-   "image": "/images/gallery/kashmir-winter-window-view.jpg",
-   "imageAlt": "A cup of tea held at a window above a snow-covered meadow",
-   "gallery": [],
-   "highlights": [],
-   "itinerary": [
-    {
-     "title": "Srinagar to Gulmarg",
-     "text": "Pickup from Srinagar\nDrive up to the meadow, about 50 km\nEvening walk around the meadow\nNight in Gulmarg"
-    },
-    {
-     "title": "A full day in Gulmarg",
-     "text": "Gondola ride, if it is running\nSnow in winter, or a walk to Khilanmarg in summer\nSt Mary's Church and Maharani Temple\nNight in Gulmarg"
-    },
-    {
-     "title": "Gulmarg to Srinagar",
-     "text": "Morning walk in the pine forest\nThe shrine of Baba Reshi on the way down\nDrop in Srinagar"
-    }
-   ],
-   "inclusions": [
-    "Airport pickup and drop",
-    "Private cab with a driver for the route",
-    "Transfers to and from your hotel",
-    "Sightseeing stops along the way",
-    "Snow, meadow or lake activities to suit the season",
-    "Photography stops at the times you prefer",
-    "Hiking or trekking days, if you want them",
-    "Changes to the route, pace and dates"
-   ],
-   "exclusions": [
-    "Travel to and from Srinagar",
-    "Entry tickets and camera fees",
-    "Gondola, shikara and pony rides",
-    "Meals that are not in your plan",
-    "Travel insurance",
-    "Tips and personal expenses",
-    "Extra costs if weather or a closed road changes the plan"
-   ],
-   "travelInfo": null,
-   "price": null,
-   "oldPrice": null,
-   "showPrice": false,
-   "featured": false,
-   "sortOrder": 11,
-   "status": "PUBLISHED",
-   "seoTitle": null,
-   "seoDescription": null,
-   "canonicalUrl": null,
-   "createdAt": "2026-12-30T05:43:39.436Z",
-   "updatedAt": "2026-12-30T06:19:26.377Z"
-  },
   {
    "id": 4,
    "name": "Sonamarg Tour Package",
@@ -1837,6 +1624,174 @@
    "canonicalUrl": null,
    "createdAt": "2026-12-30T06:39:52.844Z",
    "updatedAt": "2026-12-30T06:39:52.844Z"
+  },
+  {
+   "id": 13,
+   "name": "Snow Leopard Tour Package",
+   "slug": "snow-leopard-tour-package",
+   "destinationId": 3,
+   "duration": null,
+   "shortDescription": "Winter days in the valleys of Hemis National Park, looking for the snow leopard.",
+   "overview": "Snow leopards live in the high valleys around Leh all year, but winter is the best time to look for them. Snow brings the blue sheep and ibex lower, and the cats follow. This trip gives you several days in and around Hemis National Park, with nights in a village homestay.\n\nSnow leopards are wild, shy and very well hidden. Nobody can promise a sighting. More days in the field give you a better chance, so tell us how much time you have and we will plan around it.",
+   "image": "/images/destinations/zanskar-valley.jpg",
+   "imageAlt": "A half-frozen river winding between snowy mountains and a cliff-top monastery",
+   "gallery": [],
+   "highlights": [
+    "Several days of searching in Hemis National Park",
+    "Blue sheep, ibex and Ladakh urial on the slopes",
+    "Golden eagles and lammergeiers overhead",
+    "Tracks and scent marks in the snow",
+    "Nights in a Ladakhi village homestay",
+    "Quiet winter valleys with few visitors"
+   ],
+   "itinerary": [
+    {
+     "title": "Arrive in Leh",
+     "text": "Pickup from Leh airport\nRest for the day and drink plenty of water\nA short evening walk if you feel well\nNight in Leh"
+    },
+    {
+     "title": "Leh at an easy pace",
+     "text": "Leh Palace and the lanes of the old town\nMain bazaar and a slow lunch\nSunset at Shanti Stupa\nNight in Leh"
+    },
+    {
+     "title": "Leh to Rumbak",
+     "text": "Short drive to Zingchen\nWalk up the valley at an easy pace\nLook for blue sheep on the slopes\nNight in Rumbak"
+    },
+    {
+     "title": "First day of searching",
+     "text": "Scan the ridges in the early morning\nLook for tracks and scent marks\nBack to the homestay for a warm meal\nNight in Rumbak"
+    },
+    {
+     "title": "The side valleys",
+     "text": "Walk into the side valleys around Rumbak\nWatch for ibex, red fox and golden eagle\nNight in Rumbak"
+    },
+    {
+     "title": "One more day in the field",
+     "text": "A full day to follow fresh signs\nTime for photography\nNight in Rumbak"
+    },
+    {
+     "title": "Rumbak to Leh",
+     "text": "A last look at first light\nWalk down to Zingchen\nDrive to Leh and rest\nNight in Leh"
+    },
+    {
+     "title": "Leave from Leh",
+     "text": "Breakfast and a last look at the Stok range\nDrop at Leh airport"
+    }
+   ],
+   "inclusions": [
+    "Airport pickup and drop",
+    "Private cab with a driver for the route",
+    "Transfers to and from your hotel",
+    "Nights in a village homestay",
+    "Walking days with a local guide",
+    "Photography stops at the times you prefer",
+    "Changes to the route, pace and dates"
+   ],
+   "exclusions": [
+    "Travel to and from Leh",
+    "National park, permit and environment fees",
+    "Camera and spotting scope hire",
+    "Meals that are not in your plan",
+    "Travel insurance",
+    "Tips and personal expenses",
+    "Extra costs if weather or a closed road changes the plan"
+   ],
+   "travelInfo": "### Best time\nJanuary to March is the usual season. The animals stay lower, and tracks are easier to see in snow.\n\n### Cold\nNights often fall well below minus 15°C. Bring a warm down jacket, thermal layers, gloves, a hat and insulated boots.\n\n### Altitude\nLeh is at about 3,500 m and Rumbak is higher, at about 3,800 m. Rest for your first two days, drink plenty of water and speak to your doctor before you travel.\n\n### Walking\nThe paths can be steep, snowy or icy. You need to be able to walk for a few hours a day at a slow pace.\n\n### Watching wildlife\nKeep your distance, stay quiet and follow your guide. We do not bait, chase or disturb animals.\n\n### Where to stay\nRumbak has simple homestays with shared rooms, heavy blankets and basic toilets.",
+   "price": null,
+   "oldPrice": null,
+   "showPrice": false,
+   "featured": false,
+   "sortOrder": 8,
+   "status": "PUBLISHED",
+   "seoTitle": null,
+   "seoDescription": null,
+   "canonicalUrl": null,
+   "createdAt": "2026-12-31T00:00:00.000Z",
+   "updatedAt": "2026-12-31T00:00:00.000Z"
+  },
+  {
+   "id": 14,
+   "name": "Wildlife of Ladakh Tour Package",
+   "slug": "wildlife-of-ladakh-tour-package",
+   "destinationId": 7,
+   "duration": null,
+   "shortDescription": "Kiang, marmots, black-necked cranes and mountain birds on the high plains of Changthang.",
+   "overview": "The high plains and lakes of Changthang are home to animals that few travellers see. Kiang, the Tibetan wild ass, graze on the open ground. Marmots sit by the road, and black-necked cranes and bar-headed geese come to the wetlands in the warmer months.\n\nThis trip joins Tso Moriri and Tso Kar with time in the Indus valley. We travel slowly, stop often and keep a respectful distance. Sightings depend on the season and on luck.",
+   "image": "/images/destinations/tso-moriri-lake.jpg",
+   "imageAlt": "A deep blue lake with a rocky shore, below brown hills and snowy mountains",
+   "gallery": [],
+   "highlights": [
+    "Kiang on the plains of Changthang",
+    "Black-necked cranes in the warmer months",
+    "Bar-headed geese at Tso Moriri",
+    "Himalayan marmots near the road",
+    "Birds and salt flats at Tso Kar",
+    "Changpa herders and their pashmina goats"
+   ],
+   "itinerary": [
+    {
+     "title": "Arrive in Leh",
+     "text": "Pickup from Leh airport\nRest for the day and drink plenty of water\nA short evening walk if you feel well\nNight in Leh"
+    },
+    {
+     "title": "Leh at an easy pace",
+     "text": "Leh Palace and the lanes of the old town\nMain bazaar and a slow lunch\nSunset at Shanti Stupa\nNight in Leh"
+    },
+    {
+     "title": "Birds of the Indus valley",
+     "text": "Morning walk by the Indus near Shey\nThiksey monastery on its hill\nWatch the slopes for Ladakh urial\nNight in Leh"
+    },
+    {
+     "title": "Leh to Tso Moriri",
+     "text": "Follow the Indus to the hot springs of Chumathang\nLook for kiang and marmots on the high pasture\nNight in Korzok"
+    },
+    {
+     "title": "A day at Tso Moriri",
+     "text": "Early morning with the birds on the lake\nWalk above the shore\nKorzok village and monastery\nNight in Korzok"
+    },
+    {
+     "title": "Tso Moriri to Tso Kar",
+     "text": "Cross the open plains of Changthang\nLook for kiang and cranes near the water\nNight near Tso Kar"
+    },
+    {
+     "title": "Tso Kar to Leh",
+     "text": "First light at the lake\nDrive over the Taglang La pass\nNight in Leh"
+    },
+    {
+     "title": "Leave from Leh",
+     "text": "Breakfast and a last look at the Stok range\nDrop at Leh airport"
+    }
+   ],
+   "inclusions": [
+    "Airport pickup and drop",
+    "Private cab with a driver for the route",
+    "Transfers to and from your hotel",
+    "Wildlife and bird watching stops along the way",
+    "Monastery and village visits",
+    "Photography stops at the times you prefer",
+    "Changes to the route, pace and dates"
+   ],
+   "exclusions": [
+    "Travel to and from Leh",
+    "National park, permit and environment fees",
+    "Camera and spotting scope hire",
+    "Meals that are not in your plan",
+    "Travel insurance",
+    "Tips and personal expenses",
+    "Extra costs if weather or a closed road changes the plan"
+   ],
+   "travelInfo": "### Best time\nMay to September. Cranes and geese are at the lakes in these months, and the roads are usually open.\n\n### Altitude\nTso Moriri and Tso Kar are both above 4,500 m. Spend at least three nights in Leh first, drink plenty of water and speak to your doctor before you travel.\n\n### Permits\nTso Moriri is in a protected area. Indian and foreign visitors need different papers, and the rules change. We check them with you before you travel.\n\n### What to bring\nBinoculars, a camera with a long lens if you have one, warm layers, sunglasses and sunscreen.\n\n### Watching wildlife\nStay on the road or path, keep quiet near nests and never feed or chase animals.\n\n### Where to stay\nKorzok has homestays, simple guest houses and summer camps. There are a few camps near Tso Kar.",
+   "price": null,
+   "oldPrice": null,
+   "showPrice": false,
+   "featured": false,
+   "sortOrder": 9,
+   "status": "PUBLISHED",
+   "seoTitle": null,
+   "seoDescription": null,
+   "canonicalUrl": null,
+   "createdAt": "2026-12-31T00:00:00.000Z",
+   "updatedAt": "2026-12-31T00:00:00.000Z"
   }
  ],
  "activity": [
@@ -1870,7 +1825,6 @@
     6,
     7,
     9,
-    10,
     11
    ]
   },
@@ -1934,7 +1888,6 @@
     6,
     7,
     9,
-    10,
     11
    ]
   },
@@ -1968,7 +1921,6 @@
     6,
     7,
     9,
-    10,
     11
    ]
   },
@@ -2002,7 +1954,6 @@
     6,
     7,
     9,
-    10,
     11
    ]
   },
@@ -2036,7 +1987,6 @@
     6,
     7,
     9,
-    10,
     11
    ]
   },
@@ -2070,7 +2020,6 @@
     6,
     7,
     9,
-    10,
     11
    ]
   },
@@ -2104,7 +2053,6 @@
     6,
     7,
     9,
-    10,
     11
    ]
   },
@@ -2163,7 +2111,6 @@
     6,
     7,
     9,
-    10,
     11
    ]
   }
@@ -2960,7 +2907,7 @@
   {
    "id": 2,
    "question": "Which destinations do you cover?",
-   "answer": "We plan journeys to Zanskar Valley, Suru Valley, Leh, Nubra Valley, Pangong Lake, Hanle and Tso Moriri Lake in Ladakh, and to Srinagar, Gulmarg and Sonamarg in Kashmir. You can combine several in one trip.",
+   "answer": "We plan journeys to Zanskar Valley, Suru Valley, Leh, Nubra Valley, Pangong Lake, Hanle and Tso Moriri Lake in Ladakh, and to Srinagar and Sonamarg in Kashmir. You can combine several in one trip.",
    "destinationId": null,
    "packageId": null,
    "sortOrder": 2,
@@ -3024,42 +2971,9 @@
    "updatedAt": "2026-12-30T05:17:55.225Z"
   },
   {
-   "id": 12,
-   "question": "Can I visit Gulmarg as a day trip from Srinagar?",
-   "answer": "Yes. It is about 50 km each way by road. Stay a night if you want both Gondola stages or time to ski without hurrying.",
-   "destinationId": 10,
-   "packageId": null,
-   "sortOrder": 1,
-   "status": "PUBLISHED",
-   "createdAt": "2026-12-30T08:05:42.136Z",
-   "updatedAt": "2026-12-30T08:05:42.136Z"
-  },
-  {
-   "id": 13,
-   "question": "Is there snow in Gulmarg all year?",
-   "answer": "The meadow usually has snow from December to March. Higher ground near Apharwat can hold snow later into the year.",
-   "destinationId": 10,
-   "packageId": null,
-   "sortOrder": 2,
-   "status": "PUBLISHED",
-   "createdAt": "2026-12-30T08:05:42.136Z",
-   "updatedAt": "2026-12-30T08:05:42.136Z"
-  },
-  {
-   "id": 14,
-   "question": "Is the Gondola always open?",
-   "answer": "No. It depends on weather and maintenance, and the upper stage closes more often than the lower one. Keep a second day free if the ride matters to you.",
-   "destinationId": 10,
-   "packageId": null,
-   "sortOrder": 3,
-   "status": "PUBLISHED",
-   "createdAt": "2026-12-30T08:05:42.136Z",
-   "updatedAt": "2026-12-30T08:05:42.136Z"
-  },
-  {
    "id": 15,
    "question": "How many days should I spend in Srinagar?",
-   "answer": "Two full days cover the lake, the gardens and the old city. Add a day each for Gulmarg and Sonamarg.",
+   "answer": "Two full days cover the lake, the gardens and the old city. Add a day for Sonamarg.",
    "destinationId": 9,
    "packageId": null,
    "sortOrder": 1,
@@ -3080,8 +2994,8 @@
   },
   {
    "id": 17,
-   "question": "Can I see Gulmarg and Sonamarg from Srinagar?",
-   "answer": "Yes. Gulmarg is about 50 km away and Sonamarg about 80 km, so both work as day trips or overnight stops.",
+   "question": "Can I see Sonamarg from Srinagar?",
+   "answer": "Yes. It is about 80 km away, so it works as a day trip or an overnight stop.",
    "destinationId": 9,
    "packageId": null,
    "sortOrder": 3,
@@ -3352,6 +3266,72 @@
    "status": "PUBLISHED",
    "createdAt": "2026-12-30T08:05:42.385Z",
    "updatedAt": "2026-12-30T08:05:42.385Z"
+  },
+  {
+   "id": 42,
+   "question": "Will I definitely see a snow leopard?",
+   "answer": "No one can promise that. They are wild and hard to spot. Winter dates and more days in the field improve your chance.",
+   "destinationId": null,
+   "packageId": 13,
+   "sortOrder": 1,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T00:00:00.000Z",
+   "updatedAt": "2026-12-31T00:00:00.000Z"
+  },
+  {
+   "id": 43,
+   "question": "When should I come?",
+   "answer": "January to March is the usual season for looking for snow leopards near Leh.",
+   "destinationId": null,
+   "packageId": 13,
+   "sortOrder": 2,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T00:00:00.000Z",
+   "updatedAt": "2026-12-31T00:00:00.000Z"
+  },
+  {
+   "id": 44,
+   "question": "How fit do I need to be?",
+   "answer": "You should be able to walk uphill slowly for a few hours in the cold and at altitude. Tell us about your walking experience and we will adjust the plan.",
+   "destinationId": null,
+   "packageId": 13,
+   "sortOrder": 3,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T00:00:00.000Z",
+   "updatedAt": "2026-12-31T00:00:00.000Z"
+  },
+  {
+   "id": 45,
+   "question": "Which animals might I see?",
+   "answer": "Kiang and marmots are often seen in summer. Black-necked cranes, bar-headed geese and urial are possible. Sightings are never certain.",
+   "destinationId": null,
+   "packageId": 14,
+   "sortOrder": 1,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T00:00:00.000Z",
+   "updatedAt": "2026-12-31T00:00:00.000Z"
+  },
+  {
+   "id": 46,
+   "question": "Is this the trip for snow leopards?",
+   "answer": "No. Snow leopards are best looked for in winter, on our Snow Leopard Tour.",
+   "destinationId": null,
+   "packageId": 14,
+   "sortOrder": 2,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T00:00:00.000Z",
+   "updatedAt": "2026-12-31T00:00:00.000Z"
+  },
+  {
+   "id": 47,
+   "question": "Do I need my own binoculars?",
+   "answer": "Bring a pair if you can. Tell us if you need one and we will see what we can arrange.",
+   "destinationId": null,
+   "packageId": 14,
+   "sortOrder": 3,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T00:00:00.000Z",
+   "updatedAt": "2026-12-31T00:00:00.000Z"
   }
  ],
  "sEOSetting": [
@@ -3381,7 +3361,7 @@
    "id": 3,
    "path": "/destinations",
    "title": "Ladakh and Kashmir Destinations | Zanskar Thema Tour",
-   "description": "Explore Zanskar, Leh, Nubra, Pangong, Srinagar, Gulmarg and Sonamarg, and plan a customized Ladakh or Kashmir journey.",
+   "description": "Explore Zanskar, Leh, Nubra, Pangong, Srinagar and Sonamarg, and plan a customized Ladakh or Kashmir journey.",
    "canonicalUrl": null,
    "ogImage": null,
    "noindex": false,
@@ -3486,12 +3466,12 @@
   {
    "id": 2,
    "fromPath": "/packages/kashmir-valley-tour",
-   "toPath": "/packages/kashmir-valley-tour-package"
+   "toPath": "/packages"
   },
   {
    "id": 3,
    "fromPath": "/packages/gulmarg-tour",
-   "toPath": "/packages/gulmarg-tour-package"
+   "toPath": "/packages"
   },
   {
    "id": 4,
@@ -3532,6 +3512,21 @@
    "id": 11,
    "fromPath": "/packages/tso-moriri-lake-tour",
    "toPath": "/packages/tso-moriri-lake-tour-package"
+  },
+  {
+   "id": 12,
+   "fromPath": "/packages/kashmir-valley-tour-package",
+   "toPath": "/packages"
+  },
+  {
+   "id": 13,
+   "fromPath": "/packages/gulmarg-tour-package",
+   "toPath": "/packages"
+  },
+  {
+   "id": 14,
+   "fromPath": "/destinations/gulmarg",
+   "toPath": "/destinations"
   }
  ]
 }

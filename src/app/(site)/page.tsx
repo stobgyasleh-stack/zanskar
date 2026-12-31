@@ -6,14 +6,15 @@ import { DestinationFinder } from "@/components/site/destination-finder";
 import { EnquiryForm } from "@/components/site/enquiry-form";
 import { ExperienceBanner } from "@/components/site/experience-banner";
 import { GoogleReviews } from "@/components/site/google-reviews";
-import { KashmirStrip } from "@/components/site/kashmir-strip";
 import { MobileHome } from "@/components/site/mobile-home";
+import { MoreTours } from "@/components/site/more-tours";
 import { OfferCard } from "@/components/site/offer-card";
 import { PackageShowcase } from "@/components/site/package-showcase";
 import { FaqList, SectionHead } from "@/components/site/sections";
 import { ButtonLink } from "@/components/ui/button";
 import { SmartImage } from "@/components/ui/smart-image";
 import { canReceive } from "@/lib/delivery";
+import { isWildlife } from "@/lib/content";
 import { isLarge, resolveImage } from "@/lib/images";
 import { getActivities, getDestinations, getGeneralFaqs, getOffers, getPackages, getPage, getSection, getSettings, getTestimonials } from "@/lib/queries";
 import { buildMetadata } from "@/lib/seo";
@@ -35,8 +36,8 @@ export default async function HomePage() {
   const kashmirPlaces = destinations.filter((d) => d.region === "KASHMIR");
   const places = [...ladakhPlaces, ...kashmirPlaces.slice(0, Math.max(1, Math.round(ladakhPlaces.length / 4)))];
   const inRegion = (region: "LADAKH" | "KASHMIR") => packages.filter((p) => p.destination?.region === region).sort((a, b) => Number(b.featured) - Number(a.featured)).slice(0, 12);
-  const ladakh = inRegion("LADAKH");
-  const kashmir = inRegion("KASHMIR").slice(0, 4);
+  const ladakh = inRegion("LADAKH").filter((p) => !isWildlife(p));
+  const more = [...packages.filter(isWildlife), ...inRegion("KASHMIR")].slice(0, 4);
   const pick = ladakh[0] ?? packages[0];
   const reviewsUrl = s.googleReviewsUrl || `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${s.companyName}, ${s.address}`)}`;
 
@@ -79,10 +80,10 @@ export default async function HomePage() {
         </div>
       </section>
 
-      {/* Packages: Ladakh in full, Kashmir in a compact row */}
+      {/* Packages: Ladakh in full, wildlife and Kashmir in a compact row */}
       {ladakh.length > 0 && <PackageShowcase id="ladakh-packages" region="Ladakh" text="High valleys, monasteries and mountain lakes, planned from our office in Leh." items={ladakh} />}
       {experiences && <ExperienceBanner page={experiences} activities={activities.slice(0, 4)} />}
-      {kashmir.length > 0 && <KashmirStrip items={kashmir} />}
+      {more.length > 0 && <MoreTours items={more} />}
 
       {/* Shown only while an offer is running */}
       {offers.length > 0 && (

@@ -90,3 +90,8 @@ body:has([data-booking-bar]) [data-quick-bar] { display: none; }
   .day-card[open]::details-content { block-size: auto; }
   @media (prefers-reduced-motion: reduce) { .day-card::details-content { transition: none; } }
 }
+
+/* Google Translate: its own bar and popups stay hidden, the language menu in the header is used instead. */
+body { top: 0 !important; }
+body > .skiptranslate, .goog-te-banner-frame, #goog-gt-tt, .goog-te-balloon-frame, [class^="VIpgJd-ZVi9od-aZ2wEe"] { display: none !important; }
+font font { background: none !important; box-shadow: none !important; }

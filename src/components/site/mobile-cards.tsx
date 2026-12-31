@@ -1,9 +1,9 @@
 "use client";
 
-import { Building2, Compass, type LucideIcon, Mountain, Sparkles, Waves } from "lucide-react";
+import { Compass, type LucideIcon, Mountain, PawPrint, Sparkles, Waves } from "lucide-react";
 import { useRef, useState } from "react";
 
-const ICONS: Record<string, LucideIcon> = { Popular: Compass, Valleys: Mountain, Lakes: Waves, Stars: Sparkles, Kashmir: Building2 };
+const ICONS: Record<string, LucideIcon> = { Popular: Compass, Valleys: Mountain, Lakes: Waves, Stars: Sparkles, Wildlife: PawPrint };
 
 type Item = { id: string; groups: string[]; card: React.ReactNode };
 

@@ -3,13 +3,13 @@ import Link from "next/link";
 import type { PackageCardData } from "@/lib/queries";
 import { SmartImage } from "../ui/smart-image";
 
-/** The Kashmir tours in one compact row of photo tiles. Ladakh has the full package section above it. */
-export function KashmirStrip({ items }: { items: PackageCardData[] }) {
+/** The wildlife and Kashmir tours in one compact row of photo tiles, below the full Ladakh section. */
+export function MoreTours({ items }: { items: PackageCardData[] }) {
   return (
-    <section id="kashmir-packages" className="wrap py-10 md:py-12">
+    <section id="more-packages" className="wrap py-10 md:py-12">
       <div className="mb-5 flex flex-wrap items-end justify-between gap-x-8 gap-y-2">
         <div>
-          <h2 className="font-serif text-2xl font-semibold sm:text-3xl">Kashmir <em className="text-azure">Tour Packages</em></h2>
+          <h2 className="font-serif text-2xl font-semibold sm:text-3xl">Wildlife and Kashmir <em className="text-azure">Tours</em></h2>
           <p className="mt-1 text-soft">On their own, or added to a Ladakh journey.</p>
         </div>
         <Link href="/packages" className="group inline-flex min-h-11 items-center gap-2 font-medium text-azure hover:text-navy">View all packages <ArrowRight size={18} aria-hidden="true" className="transition-transform group-hover:translate-x-1" /></Link>

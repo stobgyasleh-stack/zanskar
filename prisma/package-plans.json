@@ -1,86 +1,4 @@
 {
- "kashmir-valley-tour-package": {
-  "itinerary": [
-   {
-    "title": "Arrive in Srinagar",
-    "text": "Pickup from Srinagar airport\nShikara ride on Dal Lake towards sunset\nNight in Srinagar"
-   },
-   {
-    "title": "Gardens and old city",
-    "text": "Shalimar and Nishat gardens\nJamia Masjid and the old bazaars\nHazratbal on the lakeshore\nNight in Srinagar"
-   },
-   {
-    "title": "Srinagar to Gulmarg",
-    "text": "Drive up to the meadow, about 50 km\nGondola ride, if it is running\nNight in Gulmarg"
-   },
-   {
-    "title": "Gulmarg to Srinagar",
-    "text": "Morning walk in the pine forest\nThe shrine of Baba Reshi on the way down\nNight in Srinagar"
-   },
-   {
-    "title": "Day in Sonamarg",
-    "text": "Drive up the Sindh valley, about 80 km\nWalk or ride towards Thajiwas glacier\nReturn to Srinagar for the night"
-   },
-   {
-    "title": "Leave from Srinagar",
-    "text": "A last look at the lake\nDrop at Srinagar airport"
-   }
-  ],
-  "inclusions": [
-   "Airport pickup and drop",
-   "Private cab with a driver for the route",
-   "Transfers to and from your hotel",
-   "Sightseeing stops along the way",
-   "Snow, meadow or lake activities to suit the season",
-   "Photography stops at the times you prefer",
-   "Hiking or trekking days, if you want them",
-   "Changes to the route, pace and dates"
-  ],
-  "exclusions": [
-   "Travel to and from Srinagar",
-   "Entry tickets and camera fees",
-   "Gondola, shikara and pony rides",
-   "Meals that are not in your plan",
-   "Travel insurance",
-   "Tips and personal expenses",
-   "Extra costs if weather or a closed road changes the plan"
-  ]
- },
- "gulmarg-tour-package": {
-  "itinerary": [
-   {
-    "title": "Srinagar to Gulmarg",
-    "text": "Pickup from Srinagar\nDrive up to the meadow, about 50 km\nEvening walk around the meadow\nNight in Gulmarg"
-   },
-   {
-    "title": "A full day in Gulmarg",
-    "text": "Gondola ride, if it is running\nSnow in winter, or a walk to Khilanmarg in summer\nSt Mary's Church and Maharani Temple\nNight in Gulmarg"
-   },
-   {
-    "title": "Gulmarg to Srinagar",
-    "text": "Morning walk in the pine forest\nThe shrine of Baba Reshi on the way down\nDrop in Srinagar"
-   }
-  ],
-  "inclusions": [
-   "Airport pickup and drop",
-   "Private cab with a driver for the route",
-   "Transfers to and from your hotel",
-   "Sightseeing stops along the way",
-   "Snow, meadow or lake activities to suit the season",
-   "Photography stops at the times you prefer",
-   "Hiking or trekking days, if you want them",
-   "Changes to the route, pace and dates"
-  ],
-  "exclusions": [
-   "Travel to and from Srinagar",
-   "Entry tickets and camera fees",
-   "Gondola, shikara and pony rides",
-   "Meals that are not in your plan",
-   "Travel insurance",
-   "Tips and personal expenses",
-   "Extra costs if weather or a closed road changes the plan"
-  ]
- },
  "sonamarg-tour-package": {
   "itinerary": [
    {
@@ -511,5 +429,135 @@
    "Tips and personal expenses",
    "Extra costs if weather or a closed road changes the plan"
   ]
+ },
+ "snow-leopard-tour-package": {
+  "itinerary": [
+   {
+    "title": "Arrive in Leh",
+    "text": "Pickup from Leh airport\nRest for the day and drink plenty of water\nA short evening walk if you feel well\nNight in Leh"
+   },
+   {
+    "title": "Leh at an easy pace",
+    "text": "Leh Palace and the lanes of the old town\nMain bazaar and a slow lunch\nSunset at Shanti Stupa\nNight in Leh"
+   },
+   {
+    "title": "Leh to Rumbak",
+    "text": "Short drive to Zingchen\nWalk up the valley at an easy pace\nLook for blue sheep on the slopes\nNight in Rumbak"
+   },
+   {
+    "title": "First day of searching",
+    "text": "Scan the ridges in the early morning\nLook for tracks and scent marks\nBack to the homestay for a warm meal\nNight in Rumbak"
+   },
+   {
+    "title": "The side valleys",
+    "text": "Walk into the side valleys around Rumbak\nWatch for ibex, red fox and golden eagle\nNight in Rumbak"
+   },
+   {
+    "title": "One more day in the field",
+    "text": "A full day to follow fresh signs\nTime for photography\nNight in Rumbak"
+   },
+   {
+    "title": "Rumbak to Leh",
+    "text": "A last look at first light\nWalk down to Zingchen\nDrive to Leh and rest\nNight in Leh"
+   },
+   {
+    "title": "Leave from Leh",
+    "text": "Breakfast and a last look at the Stok range\nDrop at Leh airport"
+   }
+  ],
+  "inclusions": [
+   "Airport pickup and drop",
+   "Private cab with a driver for the route",
+   "Transfers to and from your hotel",
+   "Nights in a village homestay",
+   "Walking days with a local guide",
+   "Photography stops at the times you prefer",
+   "Changes to the route, pace and dates"
+  ],
+  "exclusions": [
+   "Travel to and from Leh",
+   "National park, permit and environment fees",
+   "Camera and spotting scope hire",
+   "Meals that are not in your plan",
+   "Travel insurance",
+   "Tips and personal expenses",
+   "Extra costs if weather or a closed road changes the plan"
+  ],
+  "highlights": [
+   "Several days of searching in Hemis National Park",
+   "Blue sheep, ibex and Ladakh urial on the slopes",
+   "Golden eagles and lammergeiers overhead",
+   "Tracks and scent marks in the snow",
+   "Nights in a Ladakhi village homestay",
+   "Quiet winter valleys with few visitors"
+  ],
+  "travelInfo": "### Best time\nJanuary to March is the usual season. The animals stay lower, and tracks are easier to see in snow.\n\n### Cold\nNights often fall well below minus 15°C. Bring a warm down jacket, thermal layers, gloves, a hat and insulated boots.\n\n### Altitude\nLeh is at about 3,500 m and Rumbak is higher, at about 3,800 m. Rest for your first two days, drink plenty of water and speak to your doctor before you travel.\n\n### Walking\nThe paths can be steep, snowy or icy. You need to be able to walk for a few hours a day at a slow pace.\n\n### Watching wildlife\nKeep your distance, stay quiet and follow your guide. We do not bait, chase or disturb animals.\n\n### Where to stay\nRumbak has simple homestays with shared rooms, heavy blankets and basic toilets.",
+  "image": "/images/destinations/zanskar-valley.jpg",
+  "imageAlt": "A half-frozen river winding between snowy mountains and a cliff-top monastery"
+ },
+ "wildlife-of-ladakh-tour-package": {
+  "itinerary": [
+   {
+    "title": "Arrive in Leh",
+    "text": "Pickup from Leh airport\nRest for the day and drink plenty of water\nA short evening walk if you feel well\nNight in Leh"
+   },
+   {
+    "title": "Leh at an easy pace",
+    "text": "Leh Palace and the lanes of the old town\nMain bazaar and a slow lunch\nSunset at Shanti Stupa\nNight in Leh"
+   },
+   {
+    "title": "Birds of the Indus valley",
+    "text": "Morning walk by the Indus near Shey\nThiksey monastery on its hill\nWatch the slopes for Ladakh urial\nNight in Leh"
+   },
+   {
+    "title": "Leh to Tso Moriri",
+    "text": "Follow the Indus to the hot springs of Chumathang\nLook for kiang and marmots on the high pasture\nNight in Korzok"
+   },
+   {
+    "title": "A day at Tso Moriri",
+    "text": "Early morning with the birds on the lake\nWalk above the shore\nKorzok village and monastery\nNight in Korzok"
+   },
+   {
+    "title": "Tso Moriri to Tso Kar",
+    "text": "Cross the open plains of Changthang\nLook for kiang and cranes near the water\nNight near Tso Kar"
+   },
+   {
+    "title": "Tso Kar to Leh",
+    "text": "First light at the lake\nDrive over the Taglang La pass\nNight in Leh"
+   },
+   {
+    "title": "Leave from Leh",
+    "text": "Breakfast and a last look at the Stok range\nDrop at Leh airport"
+   }
+  ],
+  "inclusions": [
+   "Airport pickup and drop",
+   "Private cab with a driver for the route",
+   "Transfers to and from your hotel",
+   "Wildlife and bird watching stops along the way",
+   "Monastery and village visits",
+   "Photography stops at the times you prefer",
+   "Changes to the route, pace and dates"
+  ],
+  "exclusions": [
+   "Travel to and from Leh",
+   "National park, permit and environment fees",
+   "Camera and spotting scope hire",
+   "Meals that are not in your plan",
+   "Travel insurance",
+   "Tips and personal expenses",
+   "Extra costs if weather or a closed road changes the plan"
+  ],
+  "highlights": [
+   "Kiang on the plains of Changthang",
+   "Black-necked cranes in the warmer months",
+   "Bar-headed geese at Tso Moriri",
+   "Himalayan marmots near the road",
+   "Birds and salt flats at Tso Kar",
+   "Changpa herders and their pashmina goats"
+  ],
+  "travelInfo": "### Best time\nMay to September. Cranes and geese are at the lakes in these months, and the roads are usually open.\n\n### Altitude\nTso Moriri and Tso Kar are both above 4,500 m. Spend at least three nights in Leh first, drink plenty of water and speak to your doctor before you travel.\n\n### Permits\nTso Moriri is in a protected area. Indian and foreign visitors need different papers, and the rules change. We check them with you before you travel.\n\n### What to bring\nBinoculars, a camera with a long lens if you have one, warm layers, sunglasses and sunscreen.\n\n### Watching wildlife\nStay on the road or path, keep quiet near nests and never feed or chase animals.\n\n### Where to stay\nKorzok has homestays, simple guest houses and summer camps. There are a few camps near Tso Kar.",
+  "image": "/images/destinations/tso-moriri-lake.jpg",
+  "imageAlt": "A deep blue lake with a rocky shore, below brown hills and snowy mountains"
  }
 }

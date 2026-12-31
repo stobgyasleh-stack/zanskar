@@ -1,0 +1,515 @@
+{
+ "kashmir-valley-tour-package": {
+  "itinerary": [
+   {
+    "title": "Arrive in Srinagar",
+    "text": "Pickup from Srinagar airport\nShikara ride on Dal Lake towards sunset\nNight in Srinagar"
+   },
+   {
+    "title": "Gardens and old city",
+    "text": "Shalimar and Nishat gardens\nJamia Masjid and the old bazaars\nHazratbal on the lakeshore\nNight in Srinagar"
+   },
+   {
+    "title": "Srinagar to Gulmarg",
+    "text": "Drive up to the meadow, about 50 km\nGondola ride, if it is running\nNight in Gulmarg"
+   },
+   {
+    "title": "Gulmarg to Srinagar",
+    "text": "Morning walk in the pine forest\nThe shrine of Baba Reshi on the way down\nNight in Srinagar"
+   },
+   {
+    "title": "Day in Sonamarg",
+    "text": "Drive up the Sindh valley, about 80 km\nWalk or ride towards Thajiwas glacier\nReturn to Srinagar for the night"
+   },
+   {
+    "title": "Leave from Srinagar",
+    "text": "A last look at the lake\nDrop at Srinagar airport"
+   }
+  ],
+  "inclusions": [
+   "Airport pickup and drop",
+   "Private cab with a driver for the route",
+   "Transfers to and from your hotel",
+   "Sightseeing stops along the way",
+   "Snow, meadow or lake activities to suit the season",
+   "Photography stops at the times you prefer",
+   "Hiking or trekking days, if you want them",
+   "Changes to the route, pace and dates"
+  ],
+  "exclusions": [
+   "Travel to and from Srinagar",
+   "Entry tickets and camera fees",
+   "Gondola, shikara and pony rides",
+   "Meals that are not in your plan",
+   "Travel insurance",
+   "Tips and personal expenses",
+   "Extra costs if weather or a closed road changes the plan"
+  ]
+ },
+ "gulmarg-tour-package": {
+  "itinerary": [
+   {
+    "title": "Srinagar to Gulmarg",
+    "text": "Pickup from Srinagar\nDrive up to the meadow, about 50 km\nEvening walk around the meadow\nNight in Gulmarg"
+   },
+   {
+    "title": "A full day in Gulmarg",
+    "text": "Gondola ride, if it is running\nSnow in winter, or a walk to Khilanmarg in summer\nSt Mary's Church and Maharani Temple\nNight in Gulmarg"
+   },
+   {
+    "title": "Gulmarg to Srinagar",
+    "text": "Morning walk in the pine forest\nThe shrine of Baba Reshi on the way down\nDrop in Srinagar"
+   }
+  ],
+  "inclusions": [
+   "Airport pickup and drop",
+   "Private cab with a driver for the route",
+   "Transfers to and from your hotel",
+   "Sightseeing stops along the way",
+   "Snow, meadow or lake activities to suit the season",
+   "Photography stops at the times you prefer",
+   "Hiking or trekking days, if you want them",
+   "Changes to the route, pace and dates"
+  ],
+  "exclusions": [
+   "Travel to and from Srinagar",
+   "Entry tickets and camera fees",
+   "Gondola, shikara and pony rides",
+   "Meals that are not in your plan",
+   "Travel insurance",
+   "Tips and personal expenses",
+   "Extra costs if weather or a closed road changes the plan"
+  ]
+ },
+ "sonamarg-tour-package": {
+  "itinerary": [
+   {
+    "title": "Arrive in Srinagar",
+    "text": "Pickup from Srinagar airport\nTime by Dal Lake\nNight in Srinagar"
+   },
+   {
+    "title": "Srinagar to Sonamarg",
+    "text": "Drive up the Sindh valley, about 80 km\nWalk or ride towards Thajiwas glacier\nNight in Sonamarg"
+   },
+   {
+    "title": "Sonamarg to Srinagar",
+    "text": "A slow morning beside the river\nDrive back down the valley\nDrop in Srinagar"
+   }
+  ],
+  "inclusions": [
+   "Airport pickup and drop",
+   "Private cab with a driver for the route",
+   "Transfers to and from your hotel",
+   "Sightseeing stops along the way",
+   "Snow, meadow or lake activities to suit the season",
+   "Photography stops at the times you prefer",
+   "Hiking or trekking days, if you want them",
+   "Changes to the route, pace and dates"
+  ],
+  "exclusions": [
+   "Travel to and from Srinagar",
+   "Entry tickets and camera fees",
+   "Gondola, shikara and pony rides",
+   "Meals that are not in your plan",
+   "Travel insurance",
+   "Tips and personal expenses",
+   "Extra costs if weather or a closed road changes the plan"
+  ]
+ },
+ "srinagar-and-gardens-tour-package": {
+  "itinerary": [
+   {
+    "title": "Arrive in Srinagar",
+    "text": "Pickup from Srinagar airport\nShikara ride on Dal Lake towards sunset\nNight in Srinagar"
+   },
+   {
+    "title": "The gardens",
+    "text": "Shalimar and Nishat gardens\nTulip garden, when it is open in spring\nView from Shankaracharya hill\nNight in Srinagar"
+   },
+   {
+    "title": "The old city",
+    "text": "Jamia Masjid and its deodar pillars\nLanes of copper, spice and shawl shops\nHazratbal on the lakeshore\nNight in Srinagar"
+   },
+   {
+    "title": "Leave from Srinagar",
+    "text": "A last look at the lake\nDrop at Srinagar airport"
+   }
+  ],
+  "inclusions": [
+   "Airport pickup and drop",
+   "Private cab with a driver for the route",
+   "Transfers to and from your hotel",
+   "Sightseeing stops along the way",
+   "Snow, meadow or lake activities to suit the season",
+   "Photography stops at the times you prefer",
+   "Hiking or trekking days, if you want them",
+   "Changes to the route, pace and dates"
+  ],
+  "exclusions": [
+   "Travel to and from Srinagar",
+   "Entry tickets and camera fees",
+   "Gondola, shikara and pony rides",
+   "Meals that are not in your plan",
+   "Travel insurance",
+   "Tips and personal expenses",
+   "Extra costs if weather or a closed road changes the plan"
+  ]
+ },
+ "zanskar-valley-tour-package": {
+  "itinerary": [
+   {
+    "title": "Arrive in Leh",
+    "text": "Pickup from Leh airport\nRest for the day and drink plenty of water\nA short evening walk if you feel well\nNight in Leh"
+   },
+   {
+    "title": "Leh at an easy pace",
+    "text": "Leh Palace and the lanes of the old town\nMain bazaar and a slow lunch\nSunset at Shanti Stupa\nNight in Leh"
+   },
+   {
+    "title": "Leh to Kargil",
+    "text": "The meeting of the Indus and Zanskar near Nimmu\nLamayuru monastery on the way\nNight in Kargil"
+   },
+   {
+    "title": "Kargil to Rangdum",
+    "text": "Through the green villages of the Suru valley\nViews of Nun and Kun from Panikhar\nParkachik glacier beside the road\nNight near Rangdum"
+   },
+   {
+    "title": "Rangdum to Padum",
+    "text": "Cross Pensi La, about 4,400 m\nLook down on Drang-Drung glacier\nStop at Sani monastery\nNight in Padum"
+   },
+   {
+    "title": "Karsha, Stongdey and Zangla",
+    "text": "Karsha, the largest monastery in the valley\nStongdey monastery high above the river\nThe old palace at Zangla\nNight in Padum"
+   },
+   {
+    "title": "Phugtal or the villages",
+    "text": "A full day out to Phugtal cave monastery, with the last part on foot\nOr a slower day in the villages around Padum\nNight in Padum"
+   },
+   {
+    "title": "Padum to Kargil",
+    "text": "An early start for a long mountain drive\nBack over Pensi La and down the Suru valley\nNight in Kargil"
+   },
+   {
+    "title": "Kargil to Leh",
+    "text": "Drive back along the Indus\nFree evening in the bazaar\nNight in Leh"
+   },
+   {
+    "title": "Leave from Leh",
+    "text": "Breakfast and a last look at the Stok range\nDrop at Leh airport"
+   }
+  ],
+  "inclusions": [
+   "Airport pickup and drop",
+   "Private cab with a driver for the route",
+   "Transfers to and from your hotel",
+   "Sightseeing stops along the way",
+   "Monastery and village visits",
+   "Photography stops at the times you prefer",
+   "Hiking or trekking days, if you want them",
+   "Changes to the route, pace and dates"
+  ],
+  "exclusions": [
+   "Travel to and from Leh",
+   "Entry tickets and camera fees",
+   "Permit and environment fees",
+   "Meals that are not in your plan",
+   "Travel insurance",
+   "Tips and personal expenses",
+   "Extra costs if weather or a closed road changes the plan"
+  ]
+ },
+ "leh-ladakh-tour-package": {
+  "itinerary": [
+   {
+    "title": "Arrive in Leh",
+    "text": "Pickup from Leh airport\nRest for the day and drink plenty of water\nA short evening walk if you feel well\nNight in Leh"
+   },
+   {
+    "title": "Leh at an easy pace",
+    "text": "Leh Palace and the lanes of the old town\nMain bazaar and a slow lunch\nSunset at Shanti Stupa\nNight in Leh"
+   },
+   {
+    "title": "Shey, Thiksey and Hemis",
+    "text": "Follow the Indus to the old palace at Shey\nThiksey monastery on its hill\nHemis monastery in a side valley\nNight in Leh"
+   },
+   {
+    "title": "Where the rivers meet",
+    "text": "The meeting of the Indus and Zanskar near Nimmu\nThe old temples at Alchi\nNight in Leh"
+   },
+   {
+    "title": "Leave from Leh",
+    "text": "Breakfast and a last look at the Stok range\nDrop at Leh airport"
+   }
+  ],
+  "inclusions": [
+   "Airport pickup and drop",
+   "Private cab with a driver for the route",
+   "Transfers to and from your hotel",
+   "Sightseeing stops along the way",
+   "Monastery and village visits",
+   "Photography stops at the times you prefer",
+   "Hiking or trekking days, if you want them",
+   "Changes to the route, pace and dates"
+  ],
+  "exclusions": [
+   "Travel to and from Leh",
+   "Entry tickets and camera fees",
+   "Permit and environment fees",
+   "Meals that are not in your plan",
+   "Travel insurance",
+   "Tips and personal expenses",
+   "Extra costs if weather or a closed road changes the plan"
+  ]
+ },
+ "nubra-valley-tour-package": {
+  "itinerary": [
+   {
+    "title": "Arrive in Leh",
+    "text": "Pickup from Leh airport\nRest for the day and drink plenty of water\nA short evening walk if you feel well\nNight in Leh"
+   },
+   {
+    "title": "Leh at an easy pace",
+    "text": "Leh Palace and the lanes of the old town\nMain bazaar and a slow lunch\nSunset at Shanti Stupa\nNight in Leh"
+   },
+   {
+    "title": "Leh to Nubra",
+    "text": "Cross Khardung La\nDiskit monastery and the tall Maitreya statue\nLate afternoon at the Hunder dunes\nNight in Diskit or Hunder"
+   },
+   {
+    "title": "Day in Turtuk",
+    "text": "Drive along the Shyok river\nStone lanes and apricot trees in this Balti village\nNight in Diskit or Hunder"
+   },
+   {
+    "title": "Sumur, Panamik and Leh",
+    "text": "Samstanling monastery at Sumur\nHot springs at Panamik\nReturn over Khardung La\nNight in Leh"
+   },
+   {
+    "title": "Leave from Leh",
+    "text": "Breakfast and a last look at the Stok range\nDrop at Leh airport"
+   }
+  ],
+  "inclusions": [
+   "Airport pickup and drop",
+   "Private cab with a driver for the route",
+   "Transfers to and from your hotel",
+   "Sightseeing stops along the way",
+   "Monastery and village visits",
+   "Photography stops at the times you prefer",
+   "Hiking or trekking days, if you want them",
+   "Changes to the route, pace and dates"
+  ],
+  "exclusions": [
+   "Travel to and from Leh",
+   "Entry tickets and camera fees",
+   "Permit and environment fees",
+   "Meals that are not in your plan",
+   "Travel insurance",
+   "Tips and personal expenses",
+   "Extra costs if weather or a closed road changes the plan"
+  ]
+ },
+ "pangong-lake-tour-package": {
+  "itinerary": [
+   {
+    "title": "Arrive in Leh",
+    "text": "Pickup from Leh airport\nRest for the day and drink plenty of water\nA short evening walk if you feel well\nNight in Leh"
+   },
+   {
+    "title": "Leh at an easy pace",
+    "text": "Leh Palace and the lanes of the old town\nMain bazaar and a slow lunch\nSunset at Shanti Stupa\nNight in Leh"
+   },
+   {
+    "title": "Shey, Thiksey and Hemis",
+    "text": "Follow the Indus to the old palace at Shey\nThiksey monastery on its hill\nHemis monastery in a side valley\nNight in Leh"
+   },
+   {
+    "title": "Leh to Pangong",
+    "text": "Cross Chang La\nFirst sight of the lake in the afternoon\nSunset on the shore\nNight by the lake"
+   },
+   {
+    "title": "Sunrise, then back to Leh",
+    "text": "Watch the colours change at sunrise\nDrive along the shore towards Man and Merak\nReturn over Chang La\nNight in Leh"
+   },
+   {
+    "title": "Leave from Leh",
+    "text": "Breakfast and a last look at the Stok range\nDrop at Leh airport"
+   }
+  ],
+  "inclusions": [
+   "Airport pickup and drop",
+   "Private cab with a driver for the route",
+   "Transfers to and from your hotel",
+   "Sightseeing stops along the way",
+   "Monastery and village visits",
+   "Photography stops at the times you prefer",
+   "Hiking or trekking days, if you want them",
+   "Changes to the route, pace and dates"
+  ],
+  "exclusions": [
+   "Travel to and from Leh",
+   "Entry tickets and camera fees",
+   "Permit and environment fees",
+   "Meals that are not in your plan",
+   "Travel insurance",
+   "Tips and personal expenses",
+   "Extra costs if weather or a closed road changes the plan"
+  ]
+ },
+ "suru-valley-tour-package": {
+  "itinerary": [
+   {
+    "title": "Arrive in Leh",
+    "text": "Pickup from Leh airport\nRest for the day and drink plenty of water\nA short evening walk if you feel well\nNight in Leh"
+   },
+   {
+    "title": "Leh at an easy pace",
+    "text": "Leh Palace and the lanes of the old town\nMain bazaar and a slow lunch\nSunset at Shanti Stupa\nNight in Leh"
+   },
+   {
+    "title": "Leh to Kargil",
+    "text": "The meeting of the Indus and Zanskar near Nimmu\nLamayuru monastery on the way\nNight in Kargil"
+   },
+   {
+    "title": "Kargil to Panikhar",
+    "text": "The rock-carved Buddha at Kartse Khar\nFarming villages around Sankoo\nFirst views of Nun and Kun\nNight near Panikhar"
+   },
+   {
+    "title": "Parkachik and Rangdum",
+    "text": "Parkachik glacier beside the road\nThe open plain and monastery at Rangdum\nNight near Rangdum"
+   },
+   {
+    "title": "Rangdum to Kargil",
+    "text": "Easy village walks on the way down\nTime for photographs by the river\nNight in Kargil"
+   },
+   {
+    "title": "Kargil to Leh",
+    "text": "Drive back along the Indus\nFree evening in the bazaar\nNight in Leh"
+   },
+   {
+    "title": "Leave from Leh",
+    "text": "Breakfast and a last look at the Stok range\nDrop at Leh airport"
+   }
+  ],
+  "inclusions": [
+   "Airport pickup and drop",
+   "Private cab with a driver for the route",
+   "Transfers to and from your hotel",
+   "Sightseeing stops along the way",
+   "Monastery and village visits",
+   "Photography stops at the times you prefer",
+   "Hiking or trekking days, if you want them",
+   "Changes to the route, pace and dates"
+  ],
+  "exclusions": [
+   "Travel to and from Leh",
+   "Entry tickets and camera fees",
+   "Permit and environment fees",
+   "Meals that are not in your plan",
+   "Travel insurance",
+   "Tips and personal expenses",
+   "Extra costs if weather or a closed road changes the plan"
+  ]
+ },
+ "hanle-tour-package": {
+  "itinerary": [
+   {
+    "title": "Arrive in Leh",
+    "text": "Pickup from Leh airport\nRest for the day and drink plenty of water\nA short evening walk if you feel well\nNight in Leh"
+   },
+   {
+    "title": "Leh at an easy pace",
+    "text": "Leh Palace and the lanes of the old town\nMain bazaar and a slow lunch\nSunset at Shanti Stupa\nNight in Leh"
+   },
+   {
+    "title": "Shey, Thiksey and Hemis",
+    "text": "Follow the Indus to the old palace at Shey\nThiksey monastery on its hill\nHemis monastery in a side valley\nNight in Leh"
+   },
+   {
+    "title": "Leh to Hanle",
+    "text": "A long drive along the Indus\nWide plains of Changthang\nNight in Hanle"
+   },
+   {
+    "title": "Hanle by day and night",
+    "text": "The hilltop monastery\nSee the observatory on its hill\nLook for kiang, the Tibetan wild ass\nWatch the stars if the sky is clear"
+   },
+   {
+    "title": "Hanle to Leh",
+    "text": "An early start for the drive back\nStops along the Indus\nNight in Leh"
+   },
+   {
+    "title": "Leave from Leh",
+    "text": "Breakfast and a last look at the Stok range\nDrop at Leh airport"
+   }
+  ],
+  "inclusions": [
+   "Airport pickup and drop",
+   "Private cab with a driver for the route",
+   "Transfers to and from your hotel",
+   "Sightseeing stops along the way",
+   "Monastery and village visits",
+   "Photography stops at the times you prefer",
+   "Hiking or trekking days, if you want them",
+   "Changes to the route, pace and dates"
+  ],
+  "exclusions": [
+   "Travel to and from Leh",
+   "Entry tickets and camera fees",
+   "Permit and environment fees",
+   "Meals that are not in your plan",
+   "Travel insurance",
+   "Tips and personal expenses",
+   "Extra costs if weather or a closed road changes the plan"
+  ]
+ },
+ "tso-moriri-lake-tour-package": {
+  "itinerary": [
+   {
+    "title": "Arrive in Leh",
+    "text": "Pickup from Leh airport\nRest for the day and drink plenty of water\nA short evening walk if you feel well\nNight in Leh"
+   },
+   {
+    "title": "Leh at an easy pace",
+    "text": "Leh Palace and the lanes of the old town\nMain bazaar and a slow lunch\nSunset at Shanti Stupa\nNight in Leh"
+   },
+   {
+    "title": "Shey, Thiksey and Hemis",
+    "text": "Follow the Indus to the old palace at Shey\nThiksey monastery on its hill\nHemis monastery in a side valley\nNight in Leh"
+   },
+   {
+    "title": "Leh to Tso Moriri",
+    "text": "Stop at the hot springs of Chumathang\nAcross the high pastures to the lake\nNight in Korzok"
+   },
+   {
+    "title": "A day by the lake",
+    "text": "Walk above the shore\nLook for geese and cranes in season\nKorzok village and monastery\nNight in Korzok"
+   },
+   {
+    "title": "Korzok to Leh",
+    "text": "Morning light on the water\nDrive back along the Indus\nNight in Leh"
+   },
+   {
+    "title": "Leave from Leh",
+    "text": "Breakfast and a last look at the Stok range\nDrop at Leh airport"
+   }
+  ],
+  "inclusions": [
+   "Airport pickup and drop",
+   "Private cab with a driver for the route",
+   "Transfers to and from your hotel",
+   "Sightseeing stops along the way",
+   "Monastery and village visits",
+   "Photography stops at the times you prefer",
+   "Hiking or trekking days, if you want them",
+   "Changes to the route, pace and dates"
+  ],
+  "exclusions": [
+   "Travel to and from Leh",
+   "Entry tickets and camera fees",
+   "Permit and environment fees",
+   "Meals that are not in your plan",
+   "Travel insurance",
+   "Tips and personal expenses",
+   "Extra costs if weather or a closed road changes the plan"
+  ]
+ }
+}

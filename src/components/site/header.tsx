@@ -120,7 +120,7 @@ export function Header({ logo, logoLight, destinations }: { logo: React.ReactNod
             {AFTER.map(link)}
           </nav>
           <Link href="/contact" data-plan className={buttonClass("primary", "shrink-0 whitespace-nowrap max-xl:hidden!")}>Plan Your Trip</Link>
-          <button ref={toggle} type="button" aria-label={open ? "Close menu" : "Open menu"} aria-expanded={open} aria-controls="mobile-menu" onClick={() => setOpen(!open)} className={`-mr-2.5 grid size-11 place-items-center xl:hidden ${clear ? "text-white" : "text-navy"}`}>
+          <button ref={toggle} type="button" aria-label={open ? "Close menu" : "Open menu"} aria-expanded={open} aria-controls="mobile-menu" onClick={() => setOpen(!open)} className={`-mr-2.5 grid size-11 place-items-center xl:hidden ${clear ? "text-white max-md:mr-0 max-md:rounded-full max-md:border max-md:border-white/40 max-md:bg-white/20 max-md:backdrop-blur-md" : "text-navy"}`}>
             {open ? <X size={26} /> : <Menu size={26} />}
           </button>
         </div>

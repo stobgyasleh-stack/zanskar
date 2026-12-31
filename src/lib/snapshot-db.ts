@@ -1,4 +1,5 @@
 import type { PrismaClient } from "@/generated/prisma/client";
+import prices from "../../prices.json";
 import data from "./content-snapshot.json";
 
 // Read-only stand-in for the database, used when DATABASE_URL is not set. It serves the
@@ -11,6 +12,18 @@ const DATE = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\.\d{3}Z$/;
 const tables: Record<string, Row[]> = Object.fromEntries(
   Object.entries(data as unknown as Record<string, Row[]>).map(([name, rows]) => [name, rows.map((r) => Object.fromEntries(Object.entries(r).map(([k, v]) => [k, typeof v === "string" && DATE.test(v) ? new Date(v) : v])))]),
 );
+
+// prices.json holds the price per person of each package, in rupees. An empty one stays hidden.
+const amounts = Object.entries(prices).flatMap(([name, value]) => {
+  const amount = Number(String(value).replace(/[₹,\s]/g, ""));
+  return amount > 0 ? [[name, `₹${amount.toLocaleString("en-IN")}`] as const] : [];
+});
+for (const [name, price] of amounts) {
+  const row = tables.package.find((p) => p.name === name);
+  if (!row) throw new Error(`prices.json: there is no package called "${name}".`);
+  Object.assign(row, { price: `${price} per person`, showPrice: true });
+}
+if (amounts.length) tables.fAQ = tables.fAQ.filter((f) => f.question !== "Why are prices not listed on the website?");
 
 /** How a relation field finds its rows. */
 type Relation = { table: string; one?: boolean; match: (row: Row, other: Row) => boolean };

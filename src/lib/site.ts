@@ -72,3 +72,6 @@ export const formatDate = (d: Date) =>
 
 export const formatDateTime = (d: Date) =>
   new Intl.DateTimeFormat("en-IN", { dateStyle: "medium", timeStyle: "short", timeZone: "Asia/Kolkata" }).format(d);
+
+/** The totals shown on the Google Business Profile on 31 December 2026. Update them now and then. */
+export const GOOGLE_RATING = { score: "5.0", count: 34 };

@@ -1,61 +1,48 @@
 "use client";
 
-import { ChevronLeft, ChevronRight, Search } from "lucide-react";
+import { ArrowRight, ChevronLeft, ChevronRight } from "lucide-react";
+import Link from "next/link";
 import { useRef, useState } from "react";
+import { buttonClass } from "../ui/button";
 
-type Item = { name: string; region: "LADAKH" | "KASHMIR"; card: React.ReactNode };
-const TABS = [{ key: "ALL", label: "All" }, { key: "KASHMIR", label: "Kashmir" }, { key: "LADAKH", label: "Ladakh" }] as const;
+type Item = { name: string; card: React.ReactNode };
 
-/** One row of tall photo cards. On large screens the card under the pointer opens up. */
+/** The heading on the left and a row of tall photo cards that runs to the edge of the screen. On large screens the card under the pointer opens up. */
 export function DestinationFinder({ items }: { items: Item[] }) {
-  const [region, setRegion] = useState<(typeof TABS)[number]["key"]>("ALL");
-  const [query, setQuery] = useState("");
-  const [chosen, setChosen] = useState("");
+  const [open, setOpen] = useState(items[0]?.name);
   const row = useRef<HTMLUListElement>(null);
-  const q = query.trim().toLowerCase();
-  const inTab = (key: string) => items.filter((d) => key === "ALL" || d.region === key);
-  const shown = inTab(region).filter((d) => d.name.toLowerCase().includes(q));
-  const open = shown.some((d) => d.name === chosen) ? chosen : shown[0]?.name;
-  const move = (by: number) => row.current?.scrollBy({ left: by * row.current.clientWidth * 0.7, behavior: "smooth" });
-  const reset = () => { setChosen(""); row.current?.scrollTo({ left: 0 }); };
-  const arrow = "grid size-12 place-items-center rounded-full border border-navy/15 bg-white text-navy transition-colors hover:border-accent hover:bg-accent";
+  const move = (by: number) => {
+    const el = row.current;
+    if (!el) return;
+    const next = Math.min(items.length - 1, Math.max(0, items.findIndex((d) => d.name === open) + by));
+    setOpen(items[next].name);
+    // Closed cards all have the same width, so the place of the next card is known before it opens.
+    const closed = Math.min(...[...el.children].map((x) => x.clientWidth)) + 16;
+    el.scrollTo({ left: next * closed, behavior: "smooth" });
+  };
+  const arrow = "grid size-11 shrink-0 place-items-center rounded-full border border-navy/20 text-navy transition-colors hover:border-navy hover:bg-navy hover:text-white disabled:pointer-events-none disabled:opacity-35";
+  const all = (className: string) => <Link href="/destinations" className={buttonClass("primary", `min-h-12 px-6 ${className}`)}>See all<span className="lg:sr-only">destinations</span><ArrowRight size={18} aria-hidden="true" /></Link>;
   return (
-    <div>
-      <div className="flex items-end justify-between gap-8">
-        <div>
-          <p className="font-script text-2xl text-accent-deep sm:text-[1.75rem]">Top destinations</p>
-          <h2 className="mt-1 text-[6.6vw] leading-[1.12] whitespace-nowrap sm:text-4xl lg:text-5xl">Where do you want to go?</h2>
-        </div>
-        <div className="hidden gap-2.5 md:flex">
-          <button type="button" aria-label="Previous destinations" onClick={() => move(-1)} className={arrow}><ChevronLeft size={21} /></button>
-          <button type="button" aria-label="More destinations" onClick={() => move(1)} className={arrow}><ChevronRight size={21} /></button>
-        </div>
-      </div>
-      <div className="mt-6 flex flex-col gap-3.5 md:flex-row md:items-center md:justify-between">
-        <div role="group" aria-label="Region" className="flex rounded-full bg-white p-1.5 shadow-card md:w-auto">
-          {TABS.map(({ key, label }) => (
-            <button key={key} type="button" aria-pressed={region === key} onClick={() => { setRegion(key); reset(); }}
-              className={`min-h-11 flex-1 rounded-full px-4 text-[0.9375rem] font-semibold whitespace-nowrap transition-colors sm:px-6 ${region === key ? "bg-navy text-white" : "text-navy hover:text-accent-deep"}`}>
-              {label} <span className={`ml-1 text-sm font-medium ${region === key ? "text-accent" : "text-soft"}`}>{inTab(key).length}</span>
-            </button>
-          ))}
-        </div>
-        <div className="relative md:w-80">
-          <label htmlFor="destination-search" className="sr-only">Search destinations</label>
-          <Search size={19} aria-hidden="true" className="pointer-events-none absolute top-1/2 left-5 -translate-y-1/2 text-accent-deep" />
-          <input id="destination-search" type="search" value={query} onChange={(e) => { setQuery(e.target.value); reset(); }} placeholder="Search destinations" className="field rounded-full! border-transparent! py-3.5! pr-5! pl-12.5! shadow-card" />
+    <div className="grid gap-5 lg:grid-cols-[19rem_minmax(0,1fr)] lg:items-center lg:gap-11">
+      <div>
+        <p className="font-script text-2xl text-accent-deep sm:text-[1.75rem]">Top destinations</p>
+        <h2 className="mt-1 font-serif text-[2.25rem] leading-[1.06] font-semibold sm:text-5xl lg:text-[2.875rem]">Where do you <em className="text-azure lg:block">want to go?</em></h2>
+        <p className="mt-3 leading-relaxed text-soft max-lg:hidden">High valleys, mountain lakes and old monasteries across Ladakh, with Kashmir close by.</p>
+        <div className="mt-5 hidden items-center gap-2.5 lg:flex">
+          {all("mr-1")}
+          <button type="button" aria-label="Previous destination" disabled={open === items[0]?.name} onClick={() => move(-1)} className={arrow}><ChevronLeft size={21} /></button>
+          <button type="button" aria-label="Next destination" disabled={open === items.at(-1)?.name} onClick={() => move(1)} className={arrow}><ChevronRight size={21} /></button>
         </div>
       </div>
-      {shown.length > 0 ? (
-        <ul ref={row} className="-mx-5 mt-6 flex snap-x snap-mandatory scroll-px-5 gap-3.5 overflow-x-auto px-5 [scrollbar-width:none] sm:-mx-8 sm:scroll-px-8 sm:px-8 lg:mx-0 lg:snap-none lg:gap-4 lg:px-0">
-          {shown.map((d) => (
-            <li key={d.name} data-open={d.name === open} onPointerEnter={(e) => e.pointerType === "mouse" && setChosen(d.name)} onFocus={() => setChosen(d.name)}
-              className="group/card w-[76%] shrink-0 snap-start transition-[width] duration-500 ease-out sm:w-[44%] lg:w-[12.5rem] lg:data-[open=true]:w-[27rem]">
-              {d.card}
-            </li>
-          ))}
-        </ul>
-      ) : <p role="status" className="mt-6 rounded-card bg-white px-6 py-12 text-lg text-soft">No destination matches “{query}”. Try Leh, Zanskar or Srinagar.</p>}
+      <ul ref={row} aria-label="Destinations" className="-mx-5 flex snap-x snap-mandatory scroll-px-5 gap-3.5 overflow-x-auto px-5 [scrollbar-width:none] sm:-mx-8 sm:scroll-px-8 sm:px-8 lg:mr-[calc(max(0px,(100vw-1440px)/2)*-1-2rem)] lg:ml-0 lg:snap-none lg:gap-4 lg:rounded-l-panel lg:pr-12 lg:pl-0">
+        {items.map((d) => (
+          <li key={d.name} data-open={d.name === open} onPointerEnter={(e) => e.pointerType === "mouse" && setOpen(d.name)} onFocus={() => setOpen(d.name)}
+            className="group/card w-[80%] shrink-0 snap-start transition-[width] duration-500 ease-out sm:w-[44%] lg:w-[12.5rem] lg:data-[open=true]:w-[27rem]">
+            {d.card}
+          </li>
+        ))}
+      </ul>
+      {all("w-full sm:w-fit lg:hidden")}
     </div>
   );
 }

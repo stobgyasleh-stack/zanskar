@@ -20,8 +20,8 @@
    "youtubeUrl": null,
    "tripadvisorUrl": null,
    "footerText": "Customized tours, cultural journeys and treks in Zanskar, Ladakh and Kashmir, planned from our office in Leh.",
-   "defaultSeoTitle": "Zanskar Thema Tour | Ladakh and Kashmir Tours, Zanskar Treks",
-   "defaultSeoDescription": "Leh-based travel agency for customized Ladakh and Kashmir tours, cultural journeys and trekking, from Zanskar and Pangong to Srinagar and Gulmarg.",
+   "defaultSeoTitle": "Leh Ladakh Tour Packages and Zanskar Tours | Zanskar Thema Tour",
+   "defaultSeoDescription": "Leh Ladakh tour packages from a local travel agency in Leh. Private trips to Zanskar, Nubra Valley, Pangong Lake and Hanle, plus treks and Kashmir tours.",
    "defaultOgImage": null,
    "googleAnalyticsId": null,
    "googleVerification": null,
@@ -36,12 +36,12 @@
    "label": "Homepage: hero",
    "slug": "home",
    "kind": "SYSTEM",
-   "heading": "Discover Ladakh and Kashmir",
-   "intro": "Explore remote valleys, ancient cultures and unforgettable Himalayan journeys with Zanskar Thema Tour.",
+   "heading": "Leh Ladakh Tour Packages",
+   "intro": "Private Ladakh tours to Zanskar, Nubra Valley, Pangong Lake and Hanle, planned by a local travel agency in Leh.",
    "body": null,
    "blocks": [],
-   "image": "/images/hero/home.jpg",
-   "imageAlt": "A decorated shikara on a calm lake at sunrise, with houseboats, snowy mountains and pink blossom",
+   "image": "/images/hero/home-ladakh.jpg",
+   "imageAlt": "A motorbike beside a lakeside road in Ladakh, with prayer flags, a Ladakh milestone and snowy mountains",
    "status": "PUBLISHED",
    "createdAt": "2026-12-30T05:17:54.899Z",
    "updatedAt": "2026-12-30T06:39:52.923Z"
@@ -330,8 +330,8 @@
    "tagline": "High villages, monasteries and long walking routes",
    "shortDescription": "A remote high-altitude valley of villages, monasteries and walking routes, and the heart of what we do.",
    "overview": "Zanskar is a high valley behind the main Himalayan range, where whitewashed monasteries sit above barley fields and wide stony rivers. For generations it was closed off by snow for most of the year, and village life still follows the seasons closely.\n\nPadum is the main town and the natural base. From here you can reach Karsha, the largest monastery in the valley, the old palace at Zangla, and the trail to Phugtal, a monastery built around the mouth of a cave. Zanskar rewards time. Distances look short on a map, but the roads are slow and the best moments are often in the villages between.",
-   "image": null,
-   "imageAlt": null,
+   "image": "/images/destinations/zanskar-valley.jpg",
+   "imageAlt": "A half-frozen river winding between snowy mountains and a cliff-top monastery",
    "gallery": [],
    "highlights": [
     "Karsha, Zanskar's largest monastery",
@@ -386,7 +386,7 @@
     }
    ],
    "bestTime": "### Early summer\nJune brings snow on the passes and fresh green in the fields. Road opening dates vary from year to year.\n\n### High summer\nJuly to September is the main season for road journeys, monasteries and treks.\n\n### Winter\nNovember to April is very cold, and roads can close for long periods. Winter travel needs experience and careful planning.",
-   "travelInfo": "### Getting there\nThe classic road runs from Kargil through the Suru valley and over Pensi La. Other routes reach Padum from Darcha over Shinku La and from the Leh side. Which one is best depends on the season and road work.\n\n### Time on the road\nAllow 8 to 10 hours between Kargil and Padum, and consider a night at Rangdum on the way.\n\n### Altitude\nPadum is as high as Leh and the passes are higher. Rest well in Leh or Kargil first, and keep the first day in Zanskar easy.\n\n### What to carry\nCash, personal medicine, warm layers and sun protection. ATMs, fuel and phone signal are limited outside Padum.",
+   "travelInfo": "### Getting there\nThe classic road runs from Kargil through the Suru valley and over Pensi La. Other routes reach Padum from Darcha over Shinku La and from the Leh side. Which one is best depends on the season and road work.\n\n### Time on the road\nAllow 8 to 10 hours between Kargil and Padum, and consider a night at Rangdum on the way.\n\n### Altitude\nPadum is as high as Leh and the passes are higher. Rest well in Leh or Kargil first, and keep the first day in Zanskar easy.\n\n### What to carry\nCash, personal medicine, warm layers and sun protection. ATMs, fuel and phone signal are limited outside Padum.\n\n### Where to stay\nPadum has guest houses, small hotels and homestays. Karsha, Zangla and other villages have simple family homestays. Rooms are limited and many places close in winter, so book ahead.\n\n### Food\nExpect simple, filling meals: thukpa, momos, skyu, rice and dal, with butter tea. Padum has small restaurants. Carry snacks for long road days.",
    "sortOrder": 1,
    "status": "PUBLISHED",
    "seoTitle": null,
@@ -403,8 +403,8 @@
    "tagline": "Green fields beneath great mountains",
    "shortDescription": "A broad river valley of farming villages and mountain views, on the way between Kargil and Zanskar.",
    "overview": "The Suru valley runs south from Kargil, following the river past some of the greenest farmland in Ladakh. Villages stand among willow, poplar and barley, with the snow peaks of Nun and Kun rising behind them.\n\nFurther up, the fields give way to glaciers and open ground at Rangdum, where a small monastery stands alone on a hill. Most people pass through on the way to Zanskar. Stay a night or two and you will find easy walks, friendly villages and some of the finest mountain views in the region.",
-   "image": null,
-   "imageAlt": null,
+   "image": "/images/destinations/suru-valley.jpg",
+   "imageAlt": "A turquoise river running past green fields below snow-covered peaks",
    "gallery": [],
    "highlights": [
     "Views of Nun and Kun from Panikhar",
@@ -455,7 +455,7 @@
     }
    ],
    "bestTime": "### Early summer\nMay and June bring blossom, new fields and plenty of snow on the peaks. The upper valley opens later.\n\n### High summer\nJuly to September is best for the full road to Rangdum and on to Zanskar.\n\n### Winter\nThe lower valley near Kargil stays inhabited and cold. The upper road is usually closed by snow.",
-   "travelInfo": "### Getting there\nKargil is the starting point, on the Srinagar to Leh highway. Sankoo is about 40 km south, then Panikhar, Parkachik and Rangdum.\n\n### Road conditions\nThe road is better in the lower valley and rougher beyond. Streams from melting snow can slow you down on summer afternoons.\n\n### Staying over\nGuest houses are simple and limited in number. Fix your night stops before you leave Kargil.\n\n### What to carry\nCash, snacks, warm layers and enough fuel, as services become rare after Sankoo.",
+   "travelInfo": "### Getting there\nKargil is the starting point, on the Srinagar to Leh highway. Sankoo is about 40 km south, then Panikhar, Parkachik and Rangdum.\n\n### Road conditions\nThe road is better in the lower valley and rougher beyond. Streams from melting snow can slow you down on summer afternoons.\n\n### Staying over\nGuest houses are simple and limited in number. Fix your night stops before you leave Kargil.\n\n### What to carry\nCash, snacks, warm layers and enough fuel, as services become rare after Sankoo.\n\n### Food\nKargil has the widest choice of restaurants. Further up the valley, meals are mostly rice, dal, vegetables and bread cooked where you stay.",
    "sortOrder": 2,
    "status": "PUBLISHED",
    "seoTitle": null,
@@ -472,8 +472,8 @@
    "tagline": "Old town, monasteries and the start of most journeys",
    "shortDescription": "Ladakh's main town, with its old quarter, palace, markets and nearby monasteries. Our office is here.",
    "overview": "Leh is Ladakh's main town and the start of most journeys here. A nine-storey palace stands above the old quarter, with narrow lanes, prayer wheels and small cafes below, and the Stok range fills the view across the Indus.\n\nThe days you spend adjusting to the altitude are a pleasure rather than a wait. Walk through the bazaar, watch the sun go down from Shanti Stupa, and then follow the Indus to the monasteries at Shey, Thiksey and Hemis. Our own office is in Leh, so help is close by throughout your trip.",
-   "image": null,
-   "imageAlt": null,
+   "image": "/images/destinations/leh-ladakh.jpg",
+   "imageAlt": "A hilltop monastery above snowy houses and bare poplars, with white mountains behind",
    "gallery": [],
    "highlights": [
     "Leh Palace and the old town",
@@ -528,7 +528,7 @@
     }
    ],
    "bestTime": "### Summer\nMay to September is the main season, with open roads, mild days and cool nights. July and August are busiest.\n\n### Autumn\nLate September and October bring golden poplars, clear air and fewer people.\n\n### Winter\nNovember to March is very cold and quiet. Flights keep Leh connected, but many hotels and high roads close.",
-   "travelInfo": "### Getting there\nLeh has its own airport. By road, there are two highways, from Srinagar through Kargil and from Manali over high passes. Both usually close for part of the winter.\n\n### Altitude\nPlan at least 48 hours of rest in Leh before going higher, as the Leh administration advises. Drink water, keep the first days easy, and speak to your doctor before travelling if you have a heart or breathing condition.\n\n### Permits\nRules for permits and entry fees near the border differ for Indian and foreign visitors, and they change. Carry a valid photo ID and ask us what applies on your dates before you travel.\n\n### Phones and cash\nPrepaid SIM cards from other parts of India may not work in Ladakh. Leh has ATMs, but carry cash for journeys outside town.",
+   "travelInfo": "### Getting there\nLeh has its own airport. By road, there are two highways, from Srinagar through Kargil and from Manali over high passes. Both usually close for part of the winter.\n\n### Altitude\nPlan at least 48 hours of rest in Leh before going higher, as the Leh administration advises. Drink water, keep the first days easy, and speak to your doctor before travelling if you have a heart or breathing condition.\n\n### Permits\nRules for permits and entry fees near the border differ for Indian and foreign visitors, and they change. Carry a valid photo ID and ask us what applies on your dates before you travel.\n\n### Phones and cash\nPrepaid SIM cards from other parts of India may not work in Ladakh. Leh has ATMs, but carry cash for journeys outside town.\n\n### Where to stay\nLeh has hotels, guest houses and homestays for most budgets, from the busy market to quiet lanes in Changspa. July and August fill early.\n\n### Food\nTry thukpa, momos and skyu in the old town. Leh also has Indian, Tibetan and other restaurants, and bakeries. Some close in winter.",
    "sortOrder": 3,
    "status": "PUBLISHED",
    "seoTitle": null,
@@ -545,8 +545,8 @@
    "tagline": "Dunes, orchards and wide river plains",
    "shortDescription": "A wide valley north of Leh, known for its sand dunes, orchards and hillside monasteries.",
    "overview": "North of Leh, the road climbs over Khardung La and drops into a broad valley shaped by the Shyok and Nubra rivers. Here, sand dunes lie next to orchards, and monasteries look down on wide grey riverbeds.\n\nDiskit and Hunder are the usual base. From there, one arm of the valley leads to the hot springs of Panamik and the monastery at Sumur, and the other to Turtuk, a Balti village of stone lanes and apricot trees. Nubra is lower than Leh, so nights are more comfortable, but you must still cross a very high pass to reach it.",
-   "image": null,
-   "imageAlt": null,
+   "image": "/images/destinations/nubra-valley.jpg",
+   "imageAlt": "Two-humped camels crossing sand dunes beside a river, with snowy mountains behind",
    "gallery": [],
    "highlights": [
     "Drive over Khardung La",
@@ -601,7 +601,7 @@
     }
    ],
    "bestTime": "### Spring\nApril and May bring apricot blossom to the villages, with cool days and cold nights.\n\n### Summer\nJune to September is the easiest time, with open roads and fruit in the orchards from July.\n\n### Winter\nDecember to March is cold and quiet. Snow can close Khardung La without much notice.",
-   "travelInfo": "### Getting there\nThe drive from Leh over Khardung La takes most of a morning, longer with stops. Start early to avoid traffic at the pass.\n\n### Altitude\nPlan at least 48 hours of rest in Leh before going higher, as the Leh administration advises. Drink water, keep the first days easy, and speak to your doctor before travelling if you have a heart or breathing condition.\n\n### Permits\nRules for permits and entry fees near the border differ for Indian and foreign visitors, and they change. Carry a valid photo ID and ask us what applies on your dates before you travel.\n\n### Good to know\nA two-night stay lets you see Turtuk or Panamik without rushing. Fuel and ATMs are limited beyond Diskit.",
+   "travelInfo": "### Getting there\nThe drive from Leh over Khardung La takes most of a morning, longer with stops. Start early to avoid traffic at the pass.\n\n### Altitude\nPlan at least 48 hours of rest in Leh before going higher, as the Leh administration advises. Drink water, keep the first days easy, and speak to your doctor before travelling if you have a heart or breathing condition.\n\n### Permits\nRules for permits and entry fees near the border differ for Indian and foreign visitors, and they change. Carry a valid photo ID and ask us what applies on your dates before you travel.\n\n### Good to know\nA two-night stay lets you see Turtuk or Panamik without rushing. Fuel and ATMs are limited beyond Diskit.\n\n### Where to stay\nDiskit, Hunder and Sumur have hotels, guest houses and camps. Turtuk has small guest houses and homestays.\n\n### Food\nMost stays serve Indian and Ladakhi meals. In Turtuk, try Balti dishes made with buckwheat, and local apricots in season.",
    "sortOrder": 4,
    "status": "PUBLISHED",
    "seoTitle": null,
@@ -618,8 +618,8 @@
    "tagline": "A long blue lake in a high desert",
    "shortDescription": "A long, high-altitude lake known for water that changes colour with the light.",
    "overview": "Pangong is a long, narrow lake at about 4,350 m, stretching from Ladakh into Tibet. The water is slightly salty and has no outlet, and its colour shifts through the day from pale green to deep blue as the light and clouds move.\n\nSmall villages such as Spangmik, Man and Merak sit along the shore, below bare brown hills. Many people come for a few hours, yet the lake is at its best early and late. If you are well adjusted to the altitude, stay the night and see it at sunrise and under the stars.",
-   "image": null,
-   "imageAlt": null,
+   "image": "/images/destinations/pangong-lake.jpg",
+   "imageAlt": "A long blue lake below brown hills and snow-covered peaks",
    "gallery": [],
    "highlights": [
     "Sunrise and sunset over the lake",
@@ -670,7 +670,7 @@
     }
    ],
    "bestTime": "### Summer\nMay to September is the usual season, with open water and milder days. Nights stay cold.\n\n### Autumn\nLate September and October are clear and quiet, but many camps begin to close.\n\n### Winter\nThe lake usually freezes from around January. It is extremely cold, with few places to stay.",
-   "travelInfo": "### Getting there\nThe drive from Leh crosses Chang La and takes around five hours each way, depending on road and weather.\n\n### Altitude\nPangong is much higher than Leh. Plan at least 48 hours of rest in Leh before going higher, as the Leh administration advises. Drink water, keep the first days easy, and speak to your doctor before travelling if you have a heart or breathing condition.\n\n### Permits\nRules for permits and entry fees near the border differ for Indian and foreign visitors, and they change. Carry a valid photo ID and ask us what applies on your dates before you travel.\n\n### Care for the lake\nDo not drive onto the shore or into the water, and take all your rubbish back with you.",
+   "travelInfo": "### Getting there\nThe drive from Leh crosses Chang La and takes around five hours each way, depending on road and weather.\n\n### Altitude\nPangong is much higher than Leh. Plan at least 48 hours of rest in Leh before going higher, as the Leh administration advises. Drink water, keep the first days easy, and speak to your doctor before travelling if you have a heart or breathing condition.\n\n### Permits\nRules for permits and entry fees near the border differ for Indian and foreign visitors, and they change. Carry a valid photo ID and ask us what applies on your dates before you travel.\n\n### Care for the lake\nDo not drive onto the shore or into the water, and take all your rubbish back with you.\n\n### Where to stay\nCamps and cottages are mostly around Spangmik. Man and Merak are quieter and have homestays. Many places close in winter, and nights are cold even in July.\n\n### Food\nMeals are usually served at your camp or homestay. There are small cafes near the main viewpoint. Carry water and snacks.",
    "sortOrder": 5,
    "status": "PUBLISHED",
    "seoTitle": null,
@@ -687,8 +687,8 @@
    "tagline": "Quiet plains and very dark skies",
    "shortDescription": "A quiet village on the high plains of Changthang, known for its observatory, monastery and dark night skies.",
    "overview": "Hanle is a small village on the high plains of Changthang, in the far south-east of Ladakh. There is very little artificial light, the air is dry, and the night sky is among the clearest in India.\n\nThe Indian Astronomical Observatory stands on a hill above the plain at about 4,500 m, and the land around it is protected as a dark sky reserve. By day there is a hilltop monastery, wide grassland and the chance to see wild ass. It is a long way from anywhere, and that is exactly why people come.",
-   "image": null,
-   "imageAlt": null,
+   "image": "/images/destinations/hanle.jpg",
+   "imageAlt": "A white observatory dome above a snowy plain and a winding road",
    "gallery": [],
    "highlights": [
     "Some of India's darkest skies",
@@ -739,7 +739,7 @@
     }
    ],
    "bestTime": "### Summer\nMay to September is the easiest time for the road and the nights are less harsh.\n\n### Autumn\nLate September and October often bring very clear skies, with sharply colder nights.\n\n### For stargazing\nChoose dates around the new moon. Bright moonlight hides most of the fainter stars.",
-   "travelInfo": "### Getting there\nThe road follows the Indus from Leh through Chumathang and Nyoma. Allow a full day.\n\n### Altitude\nHanle is higher than Leh and the nights are cold. Plan at least 48 hours of rest in Leh before going higher, as the Leh administration advises. Drink water, keep the first days easy, and speak to your doctor before travelling if you have a heart or breathing condition.\n\n### Permits\nRules for permits and entry fees near the border differ for Indian and foreign visitors, and they change. Carry a valid photo ID and ask us what applies on your dates before you travel.\n\n### Under dark skies\nUse a dim red torch, switch off vehicle lights at night and follow the reserve's lighting rules.",
+   "travelInfo": "### Getting there\nThe road follows the Indus from Leh through Chumathang and Nyoma. Allow a full day.\n\n### Altitude\nHanle is higher than Leh and the nights are cold. Plan at least 48 hours of rest in Leh before going higher, as the Leh administration advises. Drink water, keep the first days easy, and speak to your doctor before travelling if you have a heart or breathing condition.\n\n### Permits\nRules for permits and entry fees near the border differ for Indian and foreign visitors, and they change. Carry a valid photo ID and ask us what applies on your dates before you travel.\n\n### Under dark skies\nUse a dim red torch, switch off vehicle lights at night and follow the reserve's lighting rules.\n\n### Where to stay\nHanle has village homestays and a few small guest houses. Rooms are simple and few, so book before you leave Leh, above all near the new moon.\n\n### Food\nYour host cooks most meals, usually rice, dal, vegetables and bread. Carry snacks, as shops are few.",
    "sortOrder": 6,
    "status": "PUBLISHED",
    "seoTitle": null,
@@ -756,8 +756,8 @@
    "tagline": "Open water, high pasture and few people",
    "shortDescription": "A high lake in Changthang, set among open hills and pastureland, with the village of Korzok on its shore.",
    "overview": "Tso Moriri is a high lake in Changthang, held between rounded hills and snow peaks at about 4,520 m. It is quieter than Pangong, with only one village, Korzok, on its western shore.\n\nThe lake and its marshes have been a protected Ramsar wetland since 2002 and are a breeding place for bar-headed geese and black-necked cranes. Nomadic families graze their animals on the pastures around it. Come here for open space, birds and silence, and give yourself at least one night.",
-   "image": null,
-   "imageAlt": null,
+   "image": "/images/destinations/tso-moriri-lake.jpg",
+   "imageAlt": "A deep blue lake with a rocky shore, below brown hills and snowy mountains",
    "gallery": [],
    "highlights": [
     "Wide, quiet shoreline",
@@ -808,7 +808,7 @@
     }
    ],
    "bestTime": "### Early summer\nJune brings birds, fresh pasture and snow on the peaks around the lake.\n\n### High summer\nJuly to September has the mildest weather and the most reliable roads.\n\n### Winter\nThe lake freezes and temperatures fall very low. Few places stay open, and roads can close.",
-   "travelInfo": "### Getting there\nThe usual road follows the Indus from Leh through Chumathang. Allow seven to eight hours with stops.\n\n### Altitude\nThis is one of the highest places to sleep on a Ladakh journey. Plan at least 48 hours of rest in Leh before going higher, as the Leh administration advises. Drink water, keep the first days easy, and speak to your doctor before travelling if you have a heart or breathing condition.\n\n### Permits\nRules for permits and entry fees near the border differ for Indian and foreign visitors, and they change. Carry a valid photo ID and ask us what applies on your dates before you travel.\n\n### Care for the wetland\nKeep vehicles on the road, stay quiet near birds and carry your rubbish back to Leh.",
+   "travelInfo": "### Getting there\nThe usual road follows the Indus from Leh through Chumathang. Allow seven to eight hours with stops.\n\n### Altitude\nThis is one of the highest places to sleep on a Ladakh journey. Plan at least 48 hours of rest in Leh before going higher, as the Leh administration advises. Drink water, keep the first days easy, and speak to your doctor before travelling if you have a heart or breathing condition.\n\n### Permits\nRules for permits and entry fees near the border differ for Indian and foreign visitors, and they change. Carry a valid photo ID and ask us what applies on your dates before you travel.\n\n### Care for the wetland\nKeep vehicles on the road, stay quiet near birds and carry your rubbish back to Leh.\n\n### Where to stay\nKorzok village has homestays and simple guest houses, with camps nearby in summer. Many close when the cold sets in.\n\n### Food\nMeals are simple and mostly served where you stay. Chumathang is a common food stop on the drive. Carry water and snacks.",
    "sortOrder": 7,
    "status": "PUBLISHED",
    "seoTitle": null,
@@ -894,7 +894,7 @@
     }
    ],
    "bestTime": "### Spring\nLate March to May brings blossom and tulips. The tulip dates move with the weather each year.\n\n### Summer\nJune to August is warm and green, good for the lake and gardens.\n\n### Autumn\nSeptember to November is dry and cool, and the chinar trees turn red and gold.\n\n### Winter\nDecember to February is cold, often with snow on the gardens and rooftops.",
-   "travelInfo": "### Getting there\nSrinagar has its own airport with flights from major Indian cities. By road, the city is linked to Jammu in the south and to Ladakh over Zoji La.\n\n### Getting around\nA private cab suits the gardens and lakeshore. The old city is best on foot.\n\n### What to pack\nLight clothes with a warm layer from April to October, and proper winter clothing from November to March. Carry a scarf for shrines and mosques.\n\n### Phones\nPrepaid SIM cards from other parts of India may not work in Jammu and Kashmir. Check with your operator before you travel.",
+   "travelInfo": "### Getting there\nSrinagar has its own airport with flights from major Indian cities. By road, the city is linked to Jammu in the south and to Ladakh over Zoji La.\n\n### Getting around\nA private cab suits the gardens and lakeshore. The old city is best on foot.\n\n### What to pack\nLight clothes with a warm layer from April to October, and proper winter clothing from November to March. Carry a scarf for shrines and mosques.\n\n### Phones\nPrepaid SIM cards from other parts of India may not work in Jammu and Kashmir. Check with your operator before you travel.\n\n### Where to stay\nChoose a houseboat on Dal or Nigeen Lake, or a hotel near Boulevard Road or the city centre. Nigeen is the quieter lake. Tulip season fills early.\n\n### Food\nTry wazwan dishes such as rogan josh, rista and gushtaba. Drink kahwa, or pink noon chai with fresh bread from a local baker.",
    "sortOrder": 20,
    "status": "PUBLISHED",
    "seoTitle": null,
@@ -972,7 +972,7 @@
     }
    ],
    "bestTime": "### Spring and summer\nApril to June brings green meadows, flowers and mild days. It is also the busiest time.\n\n### Autumn\nSeptember to November is quieter, with cool air and often clear views. Evenings turn cold quickly.\n\n### Winter\nDecember to March is for snow. January to March is the usual choice for skiing.",
-   "travelInfo": "### Getting there\nThe nearest airport is in Srinagar. The road runs through Tangmarg, and the last 12 km climb through pine and fir forest.\n\n### In winter\nSnow can slow or close the road above Tangmarg, and you may need to change to a vehicle fitted for snow. Keep some spare time in your plan.\n\n### What to pack\nWarm layers even in summer, as the upper Gondola station is much colder than the meadow. In winter, add waterproof shoes, gloves and a cap.\n\n### Gondola tickets\nTickets are sold by the operator and can run out in busy weeks. Check timings and book before the day of your visit.",
+   "travelInfo": "### Getting there\nThe nearest airport is in Srinagar. The road runs through Tangmarg, and the last 12 km climb through pine and fir forest.\n\n### In winter\nSnow can slow or close the road above Tangmarg, and you may need to change to a vehicle fitted for snow. Keep some spare time in your plan.\n\n### What to pack\nWarm layers even in summer, as the upper Gondola station is much colder than the meadow. In winter, add waterproof shoes, gloves and a cap.\n\n### Gondola tickets\nTickets are sold by the operator and can run out in busy weeks. Check timings and book before the day of your visit.\n\n### Where to stay\nHotels around the meadow are close to the Gondola and the snow, but there are not many. Tangmarg, lower down, is another choice. Book early for winter.\n\n### Food\nHotels serve Kashmiri and North Indian meals. Small stalls sell tea, kahwa and snacks near the Gondola.",
    "sortOrder": 21,
    "status": "PUBLISHED",
    "seoTitle": null,
@@ -1054,7 +1054,7 @@
     }
    ],
    "bestTime": "### Spring\nApril and May bring melting snow, full streams and fresh green on the lower meadows.\n\n### Summer\nJune to September is best for meadows, glacier walks, camping and treks.\n\n### Winter\nDecember to March is for snow scenery. The glacier path and Zoji La are usually closed to visitors.",
-   "travelInfo": "### Getting there\nThe nearest airport is in Srinagar. The drive follows the Srinagar to Leh highway through Ganderbal and Kangan.\n\n### Going on to Ladakh\nZoji La usually closes for part of the winter and can close at short notice for snow or landslides. Check the road before you set out.\n\n### Local transport\nPonies and local vehicles are used for Thajiwas. Agree on the price and the route before you start.\n\n### What to pack\nA warm jacket in every season, shoes with grip, and rain protection in summer.",
+   "travelInfo": "### Getting there\nThe nearest airport is in Srinagar. The drive follows the Srinagar to Leh highway through Ganderbal and Kangan.\n\n### Going on to Ladakh\nZoji La usually closes for part of the winter and can close at short notice for snow or landslides. Check the road before you set out.\n\n### Local transport\nPonies and local vehicles are used for Thajiwas. Agree on the price and the route before you start.\n\n### What to pack\nA warm jacket in every season, shoes with grip, and rain protection in summer.\n\n### Where to stay\nHotels line the main road, and camps open by the river in the warmer months. Many places close in winter, so check first.\n\n### Food\nRestaurants and dhabas along the main road serve Kashmiri and North Indian food. Carry snacks for Thajiwas.",
    "sortOrder": 22,
    "status": "PUBLISHED",
    "seoTitle": null,
@@ -1067,8 +1067,8 @@
  "package": [
   {
    "id": 2,
-   "name": "Kashmir Valley Tour",
-   "slug": "kashmir-valley-tour",
+   "name": "Kashmir Valley Tour Package",
+   "slug": "kashmir-valley-tour-package",
    "destinationId": 9,
    "duration": null,
    "shortDescription": "Srinagar, Gulmarg and Sonamarg in one journey, planned around your dates.",
@@ -1076,122 +1076,59 @@
    "image": "/images/gallery/kashmir-village-in-blossom.jpg",
    "imageAlt": "Houses among spring blossom below snow-covered mountains",
    "gallery": [],
-   "highlights": [],
-   "itinerary": [],
-   "inclusions": [],
-   "exclusions": [],
-   "travelInfo": null,
-   "price": null,
-   "oldPrice": null,
-   "showPrice": false,
-   "featured": true,
-   "sortOrder": 1,
-   "status": "PUBLISHED",
-   "seoTitle": null,
-   "seoDescription": null,
-   "canonicalUrl": null,
-   "createdAt": "2026-12-30T05:43:39.428Z",
-   "updatedAt": "2026-12-30T05:43:39.428Z"
-  },
-  {
-   "id": 3,
-   "name": "Gulmarg Tour",
-   "slug": "gulmarg-tour",
-   "destinationId": 10,
-   "duration": null,
-   "shortDescription": "Time in Gulmarg's meadows and forest, or in its winter snow.",
-   "overview": "Visit Gulmarg on its own or together with Srinagar. The place changes completely between summer and winter, so tell us when you would like to travel and we will plan around the season.",
-   "image": "/images/gallery/kashmir-winter-window-view.jpg",
-   "imageAlt": "A cup of tea held at a window above a snow-covered meadow",
-   "gallery": [],
-   "highlights": [],
-   "itinerary": [],
-   "inclusions": [],
-   "exclusions": [],
-   "travelInfo": null,
-   "price": null,
-   "oldPrice": null,
-   "showPrice": false,
-   "featured": true,
-   "sortOrder": 2,
-   "status": "PUBLISHED",
-   "seoTitle": null,
-   "seoDescription": null,
-   "canonicalUrl": null,
-   "createdAt": "2026-12-30T05:43:39.436Z",
-   "updatedAt": "2026-12-30T06:19:26.377Z"
-  },
-  {
-   "id": 4,
-   "name": "Sonamarg Tour",
-   "slug": "sonamarg-tour",
-   "destinationId": 11,
-   "duration": null,
-   "shortDescription": "A journey into the mountain valley of Sonamarg.",
-   "overview": "Travel into the mountains to Sonamarg, as a trip from Srinagar or as a stop on the way to Ladakh. Road conditions depend on the season, so we confirm the plan with you before you travel.",
-   "image": "/images/gallery/kashmir-sonamarg-road.jpg",
-   "imageAlt": "A cleared road between banks of snow below forested peaks",
-   "gallery": [],
-   "highlights": [],
-   "itinerary": [],
-   "inclusions": [],
-   "exclusions": [],
-   "travelInfo": null,
-   "price": null,
-   "oldPrice": null,
-   "showPrice": false,
-   "featured": true,
-   "sortOrder": 3,
-   "status": "PUBLISHED",
-   "seoTitle": null,
-   "seoDescription": null,
-   "canonicalUrl": null,
-   "createdAt": "2026-12-30T05:43:39.443Z",
-   "updatedAt": "2026-12-30T05:43:39.443Z"
-  },
-  {
-   "id": 5,
-   "name": "Srinagar and Gardens Tour",
-   "slug": "srinagar-and-gardens-tour",
-   "destinationId": 9,
-   "duration": null,
-   "shortDescription": "Dal Lake, the gardens and the old city, at an easy pace.",
-   "overview": "Spend your time in and around Srinagar, with Dal Lake, the gardens and the old city. If you hope to see the tulips, ask us about dates, because they flower for only a short time in spring.",
-   "image": "/images/gallery/kashmir-srinagar-tulip-garden.jpg",
-   "imageAlt": "Rows of pink, yellow and white tulips below the mountains in Srinagar",
-   "gallery": [],
-   "highlights": [],
-   "itinerary": [],
-   "inclusions": [],
-   "exclusions": [],
-   "travelInfo": null,
-   "price": null,
-   "oldPrice": null,
-   "showPrice": false,
-   "featured": false,
-   "sortOrder": 4,
-   "status": "PUBLISHED",
-   "seoTitle": null,
-   "seoDescription": null,
-   "canonicalUrl": null,
-   "createdAt": "2026-12-30T05:43:39.449Z",
-   "updatedAt": "2026-12-30T05:43:39.449Z"
-  },
-  {
-   "id": 6,
-   "name": "Zanskar Valley Tour",
-   "slug": "zanskar-valley-tour",
-   "destinationId": 1,
-   "duration": null,
-   "shortDescription": "Villages, monasteries and mountain roads in the valley we are named after.",
-   "overview": "Travel through Zanskar by road, on foot, or with a mix of both. Tell us how many days you have, and we will plan the route and the stops with you.",
-   "image": null,
-   "imageAlt": null,
-   "gallery": [],
-   "highlights": [],
-   "itinerary": [],
-   "inclusions": [],
-   "exclusions": [],
+   "highlights": [
+    "Shikara ride on Dal Lake",
+    "Shalimar and Nishat gardens",
+    "Gondola ride towards Apharwat in Gulmarg",
+    "Meadow and pine forest walks in Gulmarg",
+    "Thajiwas glacier near Sonamarg",
+    "Meadows beside the Sindh river"
+   ],
+   "itinerary": [
+    {
+     "title": "Arrive in Srinagar",
+     "text": "Pickup from Srinagar airport\nShikara ride on Dal Lake towards sunset\nNight in Srinagar"
+    },
+    {
+     "title": "Gardens and old city",
+     "text": "Shalimar and Nishat gardens\nJamia Masjid and the old bazaars\nHazratbal on the lakeshore\nNight in Srinagar"
+    },
+    {
+     "title": "Srinagar to Gulmarg",
+     "text": "Drive up to the meadow, about 50 km\nGondola ride, if it is running\nNight in Gulmarg"
+    },
+    {
+     "title": "Gulmarg to Srinagar",
+     "text": "Morning walk in the pine forest\nThe shrine of Baba Reshi on the way down\nNight in Srinagar"
+    },
+    {
+     "title": "Day in Sonamarg",
+     "text": "Drive up the Sindh valley, about 80 km\nWalk or ride towards Thajiwas glacier\nReturn to Srinagar for the night"
+    },
+    {
+     "title": "Leave from Srinagar",
+     "text": "A last look at the lake\nDrop at Srinagar airport"
+    }
+   ],
+   "inclusions": [
+    "Airport pickup and drop",
+    "Private cab with a driver for the route",
+    "Transfers to and from your hotel",
+    "Sightseeing stops along the way",
+    "Snow, meadow or lake activities to suit the season",
+    "Photography stops at the times you prefer",
+    "Hiking or trekking days, if you want them",
+    "Changes to the route, pace and dates"
+   ],
+   "exclusions": [
+    "Travel to and from Srinagar",
+    "Entry tickets and camera fees",
+    "Gondola, shikara and pony rides",
+    "Meals that are not in your plan",
+    "Travel insurance",
+    "Tips and personal expenses",
+    "Extra costs if weather or a closed road changes the plan"
+   ],
    "travelInfo": null,
    "price": null,
    "oldPrice": null,
@@ -1202,24 +1139,54 @@
    "seoTitle": null,
    "seoDescription": null,
    "canonicalUrl": null,
-   "createdAt": "2026-12-30T06:39:52.844Z",
-   "updatedAt": "2026-12-30T06:39:52.844Z"
+   "createdAt": "2026-12-30T05:43:39.428Z",
+   "updatedAt": "2026-12-30T05:43:39.428Z"
   },
   {
-   "id": 7,
-   "name": "Leh Ladakh Tour",
-   "slug": "leh-ladakh-tour",
-   "destinationId": 3,
+   "id": 3,
+   "name": "Gulmarg Tour Package",
+   "slug": "gulmarg-tour-package",
+   "destinationId": 10,
    "duration": null,
-   "shortDescription": "The old town, palace, markets and monasteries around Leh.",
-   "overview": "Stay in Leh and see the old town and nearby monasteries at an easy pace. Leh is high, so we leave time to get used to the altitude before you travel further.",
-   "image": null,
-   "imageAlt": null,
+   "shortDescription": "Time in Gulmarg's meadows and forest, or in its winter snow.",
+   "overview": "Visit Gulmarg on its own or together with Srinagar. The place changes completely between summer and winter, so tell us when you would like to travel and we will plan around the season.",
+   "image": "/images/gallery/kashmir-winter-window-view.jpg",
+   "imageAlt": "A cup of tea held at a window above a snow-covered meadow",
    "gallery": [],
    "highlights": [],
-   "itinerary": [],
-   "inclusions": [],
-   "exclusions": [],
+   "itinerary": [
+    {
+     "title": "Srinagar to Gulmarg",
+     "text": "Pickup from Srinagar\nDrive up to the meadow, about 50 km\nEvening walk around the meadow\nNight in Gulmarg"
+    },
+    {
+     "title": "A full day in Gulmarg",
+     "text": "Gondola ride, if it is running\nSnow in winter, or a walk to Khilanmarg in summer\nSt Mary's Church and Maharani Temple\nNight in Gulmarg"
+    },
+    {
+     "title": "Gulmarg to Srinagar",
+     "text": "Morning walk in the pine forest\nThe shrine of Baba Reshi on the way down\nDrop in Srinagar"
+    }
+   ],
+   "inclusions": [
+    "Airport pickup and drop",
+    "Private cab with a driver for the route",
+    "Transfers to and from your hotel",
+    "Sightseeing stops along the way",
+    "Snow, meadow or lake activities to suit the season",
+    "Photography stops at the times you prefer",
+    "Hiking or trekking days, if you want them",
+    "Changes to the route, pace and dates"
+   ],
+   "exclusions": [
+    "Travel to and from Srinagar",
+    "Entry tickets and camera fees",
+    "Gondola, shikara and pony rides",
+    "Meals that are not in your plan",
+    "Travel insurance",
+    "Tips and personal expenses",
+    "Extra costs if weather or a closed road changes the plan"
+   ],
    "travelInfo": null,
    "price": null,
    "oldPrice": null,
@@ -1230,24 +1197,54 @@
    "seoTitle": null,
    "seoDescription": null,
    "canonicalUrl": null,
-   "createdAt": "2026-12-30T06:39:52.857Z",
-   "updatedAt": "2026-12-30T06:39:52.857Z"
+   "createdAt": "2026-12-30T05:43:39.436Z",
+   "updatedAt": "2026-12-30T06:19:26.377Z"
   },
   {
-   "id": 8,
-   "name": "Nubra Valley Tour",
-   "slug": "nubra-valley-tour",
-   "destinationId": 4,
+   "id": 4,
+   "name": "Sonamarg Tour Package",
+   "slug": "sonamarg-tour-package",
+   "destinationId": 11,
    "duration": null,
-   "shortDescription": "Sand dunes, orchards and hillside monasteries north of Leh.",
-   "overview": "Visit Nubra from Leh, on its own or together with other parts of Ladakh. Tell us your dates and interests, and we will plan the days around them.",
-   "image": null,
-   "imageAlt": null,
+   "shortDescription": "A journey into the mountain valley of Sonamarg.",
+   "overview": "Travel into the mountains to Sonamarg, as a trip from Srinagar or as a stop on the way to Ladakh. Road conditions depend on the season, so we confirm the plan with you before you travel.",
+   "image": "/images/gallery/kashmir-sonamarg-road.jpg",
+   "imageAlt": "A cleared road between banks of snow below forested peaks",
    "gallery": [],
    "highlights": [],
-   "itinerary": [],
-   "inclusions": [],
-   "exclusions": [],
+   "itinerary": [
+    {
+     "title": "Arrive in Srinagar",
+     "text": "Pickup from Srinagar airport\nTime by Dal Lake\nNight in Srinagar"
+    },
+    {
+     "title": "Srinagar to Sonamarg",
+     "text": "Drive up the Sindh valley, about 80 km\nWalk or ride towards Thajiwas glacier\nNight in Sonamarg"
+    },
+    {
+     "title": "Sonamarg to Srinagar",
+     "text": "A slow morning beside the river\nDrive back down the valley\nDrop in Srinagar"
+    }
+   ],
+   "inclusions": [
+    "Airport pickup and drop",
+    "Private cab with a driver for the route",
+    "Transfers to and from your hotel",
+    "Sightseeing stops along the way",
+    "Snow, meadow or lake activities to suit the season",
+    "Photography stops at the times you prefer",
+    "Hiking or trekking days, if you want them",
+    "Changes to the route, pace and dates"
+   ],
+   "exclusions": [
+    "Travel to and from Srinagar",
+    "Entry tickets and camera fees",
+    "Gondola, shikara and pony rides",
+    "Meals that are not in your plan",
+    "Travel insurance",
+    "Tips and personal expenses",
+    "Extra costs if weather or a closed road changes the plan"
+   ],
    "travelInfo": null,
    "price": null,
    "oldPrice": null,
@@ -1258,24 +1255,58 @@
    "seoTitle": null,
    "seoDescription": null,
    "canonicalUrl": null,
-   "createdAt": "2026-12-30T06:39:52.866Z",
-   "updatedAt": "2026-12-30T06:39:52.866Z"
+   "createdAt": "2026-12-30T05:43:39.443Z",
+   "updatedAt": "2026-12-30T05:43:39.443Z"
   },
   {
-   "id": 9,
-   "name": "Pangong Lake Tour",
-   "slug": "pangong-lake-tour",
-   "destinationId": 5,
+   "id": 5,
+   "name": "Srinagar and Gardens Tour Package",
+   "slug": "srinagar-and-gardens-tour-package",
+   "destinationId": 9,
    "duration": null,
-   "shortDescription": "A journey to the long, high lake known for its changing colours.",
-   "overview": "Travel from Leh to Pangong Lake, and add other places along the way if you have time. Tell us your dates, and we will plan the route with you.",
-   "image": null,
-   "imageAlt": null,
+   "shortDescription": "Dal Lake, the gardens and the old city, at an easy pace.",
+   "overview": "Spend your time in and around Srinagar, with Dal Lake, the gardens and the old city. If you hope to see the tulips, ask us about dates, because they flower for only a short time in spring.",
+   "image": "/images/gallery/kashmir-srinagar-tulip-garden.jpg",
+   "imageAlt": "Rows of pink, yellow and white tulips below the mountains in Srinagar",
    "gallery": [],
    "highlights": [],
-   "itinerary": [],
-   "inclusions": [],
-   "exclusions": [],
+   "itinerary": [
+    {
+     "title": "Arrive in Srinagar",
+     "text": "Pickup from Srinagar airport\nShikara ride on Dal Lake towards sunset\nNight in Srinagar"
+    },
+    {
+     "title": "The gardens",
+     "text": "Shalimar and Nishat gardens\nTulip garden, when it is open in spring\nView from Shankaracharya hill\nNight in Srinagar"
+    },
+    {
+     "title": "The old city",
+     "text": "Jamia Masjid and its deodar pillars\nLanes of copper, spice and shawl shops\nHazratbal on the lakeshore\nNight in Srinagar"
+    },
+    {
+     "title": "Leave from Srinagar",
+     "text": "A last look at the lake\nDrop at Srinagar airport"
+    }
+   ],
+   "inclusions": [
+    "Airport pickup and drop",
+    "Private cab with a driver for the route",
+    "Transfers to and from your hotel",
+    "Sightseeing stops along the way",
+    "Snow, meadow or lake activities to suit the season",
+    "Photography stops at the times you prefer",
+    "Hiking or trekking days, if you want them",
+    "Changes to the route, pace and dates"
+   ],
+   "exclusions": [
+    "Travel to and from Srinagar",
+    "Entry tickets and camera fees",
+    "Gondola, shikara and pony rides",
+    "Meals that are not in your plan",
+    "Travel insurance",
+    "Tips and personal expenses",
+    "Extra costs if weather or a closed road changes the plan"
+   ],
    "travelInfo": null,
    "price": null,
    "oldPrice": null,
@@ -1286,8 +1317,526 @@
    "seoTitle": null,
    "seoDescription": null,
    "canonicalUrl": null,
+   "createdAt": "2026-12-30T05:43:39.449Z",
+   "updatedAt": "2026-12-30T05:43:39.449Z"
+  },
+  {
+   "id": 6,
+   "name": "Zanskar Valley Tour Package",
+   "slug": "zanskar-valley-tour-package",
+   "destinationId": 1,
+   "duration": null,
+   "shortDescription": "Villages, monasteries and mountain roads in the valley we are named after.",
+   "overview": "Travel through Zanskar by road, on foot, or with a mix of both. Tell us how many days you have, and we will plan the route and the stops with you.",
+   "image": "/images/packages/zanskar-valley-tour.jpg",
+   "imageAlt": "A wooden Zanskar Valley sign with a river and snowy mountains",
+   "gallery": [],
+   "highlights": [],
+   "itinerary": [
+    {
+     "title": "Arrive in Leh",
+     "text": "Pickup from Leh airport\nRest for the day and drink plenty of water\nA short evening walk if you feel well\nNight in Leh"
+    },
+    {
+     "title": "Leh at an easy pace",
+     "text": "Leh Palace and the lanes of the old town\nMain bazaar and a slow lunch\nSunset at Shanti Stupa\nNight in Leh"
+    },
+    {
+     "title": "Leh to Kargil",
+     "text": "The meeting of the Indus and Zanskar near Nimmu\nLamayuru monastery on the way\nNight in Kargil"
+    },
+    {
+     "title": "Kargil to Rangdum",
+     "text": "Through the green villages of the Suru valley\nViews of Nun and Kun from Panikhar\nParkachik glacier beside the road\nNight near Rangdum"
+    },
+    {
+     "title": "Rangdum to Padum",
+     "text": "Cross Pensi La, about 4,400 m\nLook down on Drang-Drung glacier\nStop at Sani monastery\nNight in Padum"
+    },
+    {
+     "title": "Karsha, Stongdey and Zangla",
+     "text": "Karsha, the largest monastery in the valley\nStongdey monastery high above the river\nThe old palace at Zangla\nNight in Padum"
+    },
+    {
+     "title": "Phugtal or the villages",
+     "text": "A full day out to Phugtal cave monastery, with the last part on foot\nOr a slower day in the villages around Padum\nNight in Padum"
+    },
+    {
+     "title": "Padum to Kargil",
+     "text": "An early start for a long mountain drive\nBack over Pensi La and down the Suru valley\nNight in Kargil"
+    },
+    {
+     "title": "Kargil to Leh",
+     "text": "Drive back along the Indus\nFree evening in the bazaar\nNight in Leh"
+    },
+    {
+     "title": "Leave from Leh",
+     "text": "Breakfast and a last look at the Stok range\nDrop at Leh airport"
+    }
+   ],
+   "inclusions": [
+    "Airport pickup and drop",
+    "Private cab with a driver for the route",
+    "Transfers to and from your hotel",
+    "Sightseeing stops along the way",
+    "Monastery and village visits",
+    "Photography stops at the times you prefer",
+    "Hiking or trekking days, if you want them",
+    "Changes to the route, pace and dates"
+   ],
+   "exclusions": [
+    "Travel to and from Leh",
+    "Entry tickets and camera fees",
+    "Permit and environment fees",
+    "Meals that are not in your plan",
+    "Travel insurance",
+    "Tips and personal expenses",
+    "Extra costs if weather or a closed road changes the plan"
+   ],
+   "travelInfo": null,
+   "price": null,
+   "oldPrice": null,
+   "showPrice": false,
+   "featured": true,
+   "sortOrder": 1,
+   "status": "PUBLISHED",
+   "seoTitle": null,
+   "seoDescription": null,
+   "canonicalUrl": null,
+   "createdAt": "2026-12-30T06:39:52.844Z",
+   "updatedAt": "2026-12-30T06:39:52.844Z"
+  },
+  {
+   "id": 7,
+   "name": "Best Leh Ladakh Tour Package",
+   "slug": "leh-ladakh-tour-package",
+   "destinationId": 3,
+   "duration": null,
+   "shortDescription": "The old town, palace, markets and monasteries around Leh.",
+   "overview": "Stay in Leh and see the old town and nearby monasteries at an easy pace. Leh is high, so we leave time to get used to the altitude before you travel further.",
+   "image": "/images/packages/leh-ladakh-tour.jpg",
+   "imageAlt": "A wooden Leh Ladakh sign with prayer flags and mountains",
+   "gallery": [],
+   "highlights": [],
+   "itinerary": [
+    {
+     "title": "Arrive in Leh",
+     "text": "Pickup from Leh airport\nRest for the day and drink plenty of water\nA short evening walk if you feel well\nNight in Leh"
+    },
+    {
+     "title": "Leh at an easy pace",
+     "text": "Leh Palace and the lanes of the old town\nMain bazaar and a slow lunch\nSunset at Shanti Stupa\nNight in Leh"
+    },
+    {
+     "title": "Shey, Thiksey and Hemis",
+     "text": "Follow the Indus to the old palace at Shey\nThiksey monastery on its hill\nHemis monastery in a side valley\nNight in Leh"
+    },
+    {
+     "title": "Where the rivers meet",
+     "text": "The meeting of the Indus and Zanskar near Nimmu\nThe old temples at Alchi\nNight in Leh"
+    },
+    {
+     "title": "Leave from Leh",
+     "text": "Breakfast and a last look at the Stok range\nDrop at Leh airport"
+    }
+   ],
+   "inclusions": [
+    "Airport pickup and drop",
+    "Private cab with a driver for the route",
+    "Transfers to and from your hotel",
+    "Sightseeing stops along the way",
+    "Monastery and village visits",
+    "Photography stops at the times you prefer",
+    "Hiking or trekking days, if you want them",
+    "Changes to the route, pace and dates"
+   ],
+   "exclusions": [
+    "Travel to and from Leh",
+    "Entry tickets and camera fees",
+    "Permit and environment fees",
+    "Meals that are not in your plan",
+    "Travel insurance",
+    "Tips and personal expenses",
+    "Extra costs if weather or a closed road changes the plan"
+   ],
+   "travelInfo": null,
+   "price": null,
+   "oldPrice": null,
+   "showPrice": false,
+   "featured": true,
+   "sortOrder": 2,
+   "status": "PUBLISHED",
+   "seoTitle": null,
+   "seoDescription": null,
+   "canonicalUrl": null,
+   "createdAt": "2026-12-30T06:39:52.857Z",
+   "updatedAt": "2026-12-30T06:39:52.857Z"
+  },
+  {
+   "id": 8,
+   "name": "Nubra Valley Tour Package",
+   "slug": "nubra-valley-tour-package",
+   "destinationId": 4,
+   "duration": null,
+   "shortDescription": "Sand dunes, orchards and hillside monasteries north of Leh.",
+   "overview": "Visit Nubra from Leh, on its own or together with other parts of Ladakh. Tell us your dates and interests, and we will plan the days around them.",
+   "image": "/images/packages/nubra-valley-tour.jpg",
+   "imageAlt": "A wooden Nubra Valley sign with prayer flags and mountains",
+   "gallery": [],
+   "highlights": [],
+   "itinerary": [
+    {
+     "title": "Arrive in Leh",
+     "text": "Pickup from Leh airport\nRest for the day and drink plenty of water\nA short evening walk if you feel well\nNight in Leh"
+    },
+    {
+     "title": "Leh at an easy pace",
+     "text": "Leh Palace and the lanes of the old town\nMain bazaar and a slow lunch\nSunset at Shanti Stupa\nNight in Leh"
+    },
+    {
+     "title": "Leh to Nubra",
+     "text": "Cross Khardung La\nDiskit monastery and the tall Maitreya statue\nLate afternoon at the Hunder dunes\nNight in Diskit or Hunder"
+    },
+    {
+     "title": "Day in Turtuk",
+     "text": "Drive along the Shyok river\nStone lanes and apricot trees in this Balti village\nNight in Diskit or Hunder"
+    },
+    {
+     "title": "Sumur, Panamik and Leh",
+     "text": "Samstanling monastery at Sumur\nHot springs at Panamik\nReturn over Khardung La\nNight in Leh"
+    },
+    {
+     "title": "Leave from Leh",
+     "text": "Breakfast and a last look at the Stok range\nDrop at Leh airport"
+    }
+   ],
+   "inclusions": [
+    "Airport pickup and drop",
+    "Private cab with a driver for the route",
+    "Transfers to and from your hotel",
+    "Sightseeing stops along the way",
+    "Monastery and village visits",
+    "Photography stops at the times you prefer",
+    "Hiking or trekking days, if you want them",
+    "Changes to the route, pace and dates"
+   ],
+   "exclusions": [
+    "Travel to and from Leh",
+    "Entry tickets and camera fees",
+    "Permit and environment fees",
+    "Meals that are not in your plan",
+    "Travel insurance",
+    "Tips and personal expenses",
+    "Extra costs if weather or a closed road changes the plan"
+   ],
+   "travelInfo": null,
+   "price": null,
+   "oldPrice": null,
+   "showPrice": false,
+   "featured": true,
+   "sortOrder": 3,
+   "status": "PUBLISHED",
+   "seoTitle": null,
+   "seoDescription": null,
+   "canonicalUrl": null,
+   "createdAt": "2026-12-30T06:39:52.866Z",
+   "updatedAt": "2026-12-30T06:39:52.866Z"
+  },
+  {
+   "id": 9,
+   "name": "Pangong Lake Tour Package",
+   "slug": "pangong-lake-tour-package",
+   "destinationId": 5,
+   "duration": null,
+   "shortDescription": "A journey to the long, high lake known for its changing colours.",
+   "overview": "Travel from Leh to Pangong Lake, and add other places along the way if you have time. Tell us your dates, and we will plan the route with you.",
+   "image": "/images/packages/pangong-lake-tour.jpg",
+   "imageAlt": "A wooden Pangong Lake sign with prayer flags and mountains",
+   "gallery": [],
+   "highlights": [],
+   "itinerary": [
+    {
+     "title": "Arrive in Leh",
+     "text": "Pickup from Leh airport\nRest for the day and drink plenty of water\nA short evening walk if you feel well\nNight in Leh"
+    },
+    {
+     "title": "Leh at an easy pace",
+     "text": "Leh Palace and the lanes of the old town\nMain bazaar and a slow lunch\nSunset at Shanti Stupa\nNight in Leh"
+    },
+    {
+     "title": "Shey, Thiksey and Hemis",
+     "text": "Follow the Indus to the old palace at Shey\nThiksey monastery on its hill\nHemis monastery in a side valley\nNight in Leh"
+    },
+    {
+     "title": "Leh to Pangong",
+     "text": "Cross Chang La\nFirst sight of the lake in the afternoon\nSunset on the shore\nNight by the lake"
+    },
+    {
+     "title": "Sunrise, then back to Leh",
+     "text": "Watch the colours change at sunrise\nDrive along the shore towards Man and Merak\nReturn over Chang La\nNight in Leh"
+    },
+    {
+     "title": "Leave from Leh",
+     "text": "Breakfast and a last look at the Stok range\nDrop at Leh airport"
+    }
+   ],
+   "inclusions": [
+    "Airport pickup and drop",
+    "Private cab with a driver for the route",
+    "Transfers to and from your hotel",
+    "Sightseeing stops along the way",
+    "Monastery and village visits",
+    "Photography stops at the times you prefer",
+    "Hiking or trekking days, if you want them",
+    "Changes to the route, pace and dates"
+   ],
+   "exclusions": [
+    "Travel to and from Leh",
+    "Entry tickets and camera fees",
+    "Permit and environment fees",
+    "Meals that are not in your plan",
+    "Travel insurance",
+    "Tips and personal expenses",
+    "Extra costs if weather or a closed road changes the plan"
+   ],
+   "travelInfo": null,
+   "price": null,
+   "oldPrice": null,
+   "showPrice": false,
+   "featured": true,
+   "sortOrder": 4,
+   "status": "PUBLISHED",
+   "seoTitle": null,
+   "seoDescription": null,
+   "canonicalUrl": null,
    "createdAt": "2026-12-30T06:39:52.872Z",
    "updatedAt": "2026-12-30T06:39:52.872Z"
+  },
+  {
+   "id": 10,
+   "name": "Suru Valley Tour Package",
+   "slug": "suru-valley-tour-package",
+   "destinationId": 2,
+   "duration": null,
+   "shortDescription": "Farming villages, green fields and mountain views between Kargil and Zanskar.",
+   "overview": "Travel through the Suru Valley on its own, or on the way to Zanskar. Tell us your dates and how many days you have, and we will plan the route and the stops with you.",
+   "image": "/images/packages/suru-valley-tour.jpg",
+   "imageAlt": "A wooden Suru Valley sign with flowers and mountains",
+   "gallery": [],
+   "highlights": [],
+   "itinerary": [
+    {
+     "title": "Arrive in Leh",
+     "text": "Pickup from Leh airport\nRest for the day and drink plenty of water\nA short evening walk if you feel well\nNight in Leh"
+    },
+    {
+     "title": "Leh at an easy pace",
+     "text": "Leh Palace and the lanes of the old town\nMain bazaar and a slow lunch\nSunset at Shanti Stupa\nNight in Leh"
+    },
+    {
+     "title": "Leh to Kargil",
+     "text": "The meeting of the Indus and Zanskar near Nimmu\nLamayuru monastery on the way\nNight in Kargil"
+    },
+    {
+     "title": "Kargil to Panikhar",
+     "text": "The rock-carved Buddha at Kartse Khar\nFarming villages around Sankoo\nFirst views of Nun and Kun\nNight near Panikhar"
+    },
+    {
+     "title": "Parkachik and Rangdum",
+     "text": "Parkachik glacier beside the road\nThe open plain and monastery at Rangdum\nNight near Rangdum"
+    },
+    {
+     "title": "Rangdum to Kargil",
+     "text": "Easy village walks on the way down\nTime for photographs by the river\nNight in Kargil"
+    },
+    {
+     "title": "Kargil to Leh",
+     "text": "Drive back along the Indus\nFree evening in the bazaar\nNight in Leh"
+    },
+    {
+     "title": "Leave from Leh",
+     "text": "Breakfast and a last look at the Stok range\nDrop at Leh airport"
+    }
+   ],
+   "inclusions": [
+    "Airport pickup and drop",
+    "Private cab with a driver for the route",
+    "Transfers to and from your hotel",
+    "Sightseeing stops along the way",
+    "Monastery and village visits",
+    "Photography stops at the times you prefer",
+    "Hiking or trekking days, if you want them",
+    "Changes to the route, pace and dates"
+   ],
+   "exclusions": [
+    "Travel to and from Leh",
+    "Entry tickets and camera fees",
+    "Permit and environment fees",
+    "Meals that are not in your plan",
+    "Travel insurance",
+    "Tips and personal expenses",
+    "Extra costs if weather or a closed road changes the plan"
+   ],
+   "travelInfo": null,
+   "price": null,
+   "oldPrice": null,
+   "showPrice": false,
+   "featured": true,
+   "sortOrder": 5,
+   "status": "PUBLISHED",
+   "seoTitle": null,
+   "seoDescription": null,
+   "canonicalUrl": null,
+   "createdAt": "2026-12-30T06:39:52.844Z",
+   "updatedAt": "2026-12-30T06:39:52.844Z"
+  },
+  {
+   "id": 11,
+   "name": "Hanle Tour Package",
+   "slug": "hanle-tour-package",
+   "destinationId": 6,
+   "duration": null,
+   "shortDescription": "A quiet village on the high plains, known for its observatory and dark night skies.",
+   "overview": "Travel to Hanle for the open plains, the monastery and the night sky. Hanle is high and remote, so tell us your dates, and we will plan the route and time to get used to the altitude with you.",
+   "image": "/images/packages/hanle-tour.jpg",
+   "imageAlt": "A wooden Hanle sign with prayer flags and mountains",
+   "gallery": [],
+   "highlights": [],
+   "itinerary": [
+    {
+     "title": "Arrive in Leh",
+     "text": "Pickup from Leh airport\nRest for the day and drink plenty of water\nA short evening walk if you feel well\nNight in Leh"
+    },
+    {
+     "title": "Leh at an easy pace",
+     "text": "Leh Palace and the lanes of the old town\nMain bazaar and a slow lunch\nSunset at Shanti Stupa\nNight in Leh"
+    },
+    {
+     "title": "Shey, Thiksey and Hemis",
+     "text": "Follow the Indus to the old palace at Shey\nThiksey monastery on its hill\nHemis monastery in a side valley\nNight in Leh"
+    },
+    {
+     "title": "Leh to Hanle",
+     "text": "A long drive along the Indus\nWide plains of Changthang\nNight in Hanle"
+    },
+    {
+     "title": "Hanle by day and night",
+     "text": "The hilltop monastery\nSee the observatory on its hill\nLook for kiang, the Tibetan wild ass\nWatch the stars if the sky is clear"
+    },
+    {
+     "title": "Hanle to Leh",
+     "text": "An early start for the drive back\nStops along the Indus\nNight in Leh"
+    },
+    {
+     "title": "Leave from Leh",
+     "text": "Breakfast and a last look at the Stok range\nDrop at Leh airport"
+    }
+   ],
+   "inclusions": [
+    "Airport pickup and drop",
+    "Private cab with a driver for the route",
+    "Transfers to and from your hotel",
+    "Sightseeing stops along the way",
+    "Monastery and village visits",
+    "Photography stops at the times you prefer",
+    "Hiking or trekking days, if you want them",
+    "Changes to the route, pace and dates"
+   ],
+   "exclusions": [
+    "Travel to and from Leh",
+    "Entry tickets and camera fees",
+    "Permit and environment fees",
+    "Meals that are not in your plan",
+    "Travel insurance",
+    "Tips and personal expenses",
+    "Extra costs if weather or a closed road changes the plan"
+   ],
+   "travelInfo": null,
+   "price": null,
+   "oldPrice": null,
+   "showPrice": false,
+   "featured": true,
+   "sortOrder": 6,
+   "status": "PUBLISHED",
+   "seoTitle": null,
+   "seoDescription": null,
+   "canonicalUrl": null,
+   "createdAt": "2026-12-30T06:39:52.844Z",
+   "updatedAt": "2026-12-30T06:39:52.844Z"
+  },
+  {
+   "id": 12,
+   "name": "Tso Moriri Lake Tour Package",
+   "slug": "tso-moriri-lake-tour-package",
+   "destinationId": 7,
+   "duration": null,
+   "shortDescription": "A high lake among open hills and pasture, with Korzok village on its shore.",
+   "overview": "Travel to Tso Moriri on its own, or together with other parts of Ladakh. Tell us your dates, and we will plan the route and pace with you.",
+   "image": "/images/packages/tso-moriri-lake-tour.jpg",
+   "imageAlt": "A wooden Tso Moriri Lake sign with prayer flags and mountains",
+   "gallery": [],
+   "highlights": [],
+   "itinerary": [
+    {
+     "title": "Arrive in Leh",
+     "text": "Pickup from Leh airport\nRest for the day and drink plenty of water\nA short evening walk if you feel well\nNight in Leh"
+    },
+    {
+     "title": "Leh at an easy pace",
+     "text": "Leh Palace and the lanes of the old town\nMain bazaar and a slow lunch\nSunset at Shanti Stupa\nNight in Leh"
+    },
+    {
+     "title": "Shey, Thiksey and Hemis",
+     "text": "Follow the Indus to the old palace at Shey\nThiksey monastery on its hill\nHemis monastery in a side valley\nNight in Leh"
+    },
+    {
+     "title": "Leh to Tso Moriri",
+     "text": "Stop at the hot springs of Chumathang\nAcross the high pastures to the lake\nNight in Korzok"
+    },
+    {
+     "title": "A day by the lake",
+     "text": "Walk above the shore\nLook for geese and cranes in season\nKorzok village and monastery\nNight in Korzok"
+    },
+    {
+     "title": "Korzok to Leh",
+     "text": "Morning light on the water\nDrive back along the Indus\nNight in Leh"
+    },
+    {
+     "title": "Leave from Leh",
+     "text": "Breakfast and a last look at the Stok range\nDrop at Leh airport"
+    }
+   ],
+   "inclusions": [
+    "Airport pickup and drop",
+    "Private cab with a driver for the route",
+    "Transfers to and from your hotel",
+    "Sightseeing stops along the way",
+    "Monastery and village visits",
+    "Photography stops at the times you prefer",
+    "Hiking or trekking days, if you want them",
+    "Changes to the route, pace and dates"
+   ],
+   "exclusions": [
+    "Travel to and from Leh",
+    "Entry tickets and camera fees",
+    "Permit and environment fees",
+    "Meals that are not in your plan",
+    "Travel insurance",
+    "Tips and personal expenses",
+    "Extra costs if weather or a closed road changes the plan"
+   ],
+   "travelInfo": null,
+   "price": null,
+   "oldPrice": null,
+   "showPrice": false,
+   "featured": true,
+   "sortOrder": 7,
+   "status": "PUBLISHED",
+   "seoTitle": null,
+   "seoDescription": null,
+   "canonicalUrl": null,
+   "createdAt": "2026-12-30T06:39:52.844Z",
+   "updatedAt": "2026-12-30T06:39:52.844Z"
   }
  ],
  "activity": [
@@ -1965,7 +2514,437 @@
   }
  ],
  "offer": [],
- "testimonial": [],
+ "testimonial": [
+  {
+   "id": 1,
+   "name": "Pieter Lohmei",
+   "location": null,
+   "trip": null,
+   "quote": "Tashi made our dream to trek in Zanskar come true! The team was wonderful and so great to be with, everything worked out the way we wished and we always felt safe and optimally looked after. We are deeply grateful and highly recommend this agency for a unique trekking experience.",
+   "rating": null,
+   "fromGoogle": true,
+   "sortOrder": 1,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T05:00:00.000Z",
+   "updatedAt": "2026-12-31T05:00:00.000Z"
+  },
+  {
+   "id": 2,
+   "name": "Jan Małolepszy",
+   "location": null,
+   "trip": null,
+   "quote": "I recommend Zanskar Thema Tour and the owner -Tashi. We had our 9 day tour organized in accordance with our wish list. Tashi is good communicator and was responsive to all our questions and requests. Our driver made the challenging Ladakh roads safe for us.",
+   "rating": null,
+   "fromGoogle": true,
+   "sortOrder": 2,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T05:00:00.000Z",
+   "updatedAt": "2026-12-31T05:00:00.000Z"
+  },
+  {
+   "id": 3,
+   "name": "Filip Wolak",
+   "location": null,
+   "trip": null,
+   "quote": "This is definitely my favorite agency - I have used them for many years to book all my trips in Ladakh. They are knowledgeable and well connected and have helped me with things that would normally be very challenging. Highly recommended!",
+   "rating": null,
+   "fromGoogle": true,
+   "sortOrder": 3,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T05:00:00.000Z",
+   "updatedAt": "2026-12-31T05:00:00.000Z"
+  },
+  {
+   "id": 4,
+   "name": "Li Chen Chen",
+   "location": null,
+   "trip": null,
+   "quote": "We are so glad we chose Zanskar Thema Tour by Tashi! We booked the Ladakh 9D8N package, and Tashi not only provided a smooth and well-organized itinerary but also went above and beyond to make our trip truly unforgettable. …",
+   "rating": null,
+   "fromGoogle": true,
+   "sortOrder": 4,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T05:00:00.000Z",
+   "updatedAt": "2026-12-31T05:00:00.000Z"
+  },
+  {
+   "id": 5,
+   "name": "Junichiro Honjo",
+   "location": null,
+   "trip": null,
+   "quote": "An unforgettable journey through Zanskar! Stunning landscapes, peaceful monasteries, and warm hospitality in remote villages. The tour was well-organized and gave us a deep cultural insight. Highly recommended for those seeking real Himalayan adventure of Zanskar Thema Tour.",
+   "rating": null,
+   "fromGoogle": true,
+   "sortOrder": 5,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T05:00:00.000Z",
+   "updatedAt": "2026-12-31T05:00:00.000Z"
+  },
+  {
+   "id": 6,
+   "name": "Laura C",
+   "location": null,
+   "trip": null,
+   "quote": "We had an unforgettable 5-day trip in Ladakh thanks to Tashi’s excellent organisation. The itinerary was perfectly balanced between breathtaking treks and peaceful monastery visits, giving us a true taste of the region. …",
+   "rating": null,
+   "fromGoogle": true,
+   "sortOrder": 6,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T05:00:00.000Z",
+   "updatedAt": "2026-12-31T05:00:00.000Z"
+  },
+  {
+   "id": 7,
+   "name": "Fulvio Scavino",
+   "location": "Translated from Italian",
+   "trip": null,
+   "quote": "We had Tashi as our guide for a trek through the Zanskar Mountains, hiking to 5,000 meters and sleeping in mountain villages accessible only on foot. An unforgettable experience.",
+   "rating": null,
+   "fromGoogle": true,
+   "sortOrder": 7,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T05:00:00.000Z",
+   "updatedAt": "2026-12-31T05:00:00.000Z"
+  },
+  {
+   "id": 8,
+   "name": "Vijay Bahadur",
+   "location": null,
+   "trip": null,
+   "quote": "We, a group of 8 friends travelled to Ladakh for a 10 day vacation. Zanskar Thema Tours did all our arrangements including stay and sightseeing. …",
+   "rating": null,
+   "fromGoogle": true,
+   "sortOrder": 8,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T05:00:00.000Z",
+   "updatedAt": "2026-12-31T05:00:00.000Z"
+  },
+  {
+   "id": 9,
+   "name": "Veronica Alba",
+   "location": null,
+   "trip": null,
+   "quote": "Tashi is amazing and very helpful, he’s super professional and kind. We did a trail with his brother Tanzin, such a great experience, very safe and good fun!",
+   "rating": null,
+   "fromGoogle": true,
+   "sortOrder": 9,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T05:00:00.000Z",
+   "updatedAt": "2026-12-31T05:00:00.000Z"
+  },
+  {
+   "id": 10,
+   "name": "Ben Vanclee",
+   "location": null,
+   "trip": null,
+   "quote": "Tashi is very nice and warm person. Hé helped us two times to book a driver. In the markha valley there was a landslide and the drivers did everything possible to get us back in Leh in time for our flight. Tashi helped to keep our friends informed who were very worried. Thanks for everything!!",
+   "rating": null,
+   "fromGoogle": true,
+   "sortOrder": 10,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T05:00:00.000Z",
+   "updatedAt": "2026-12-31T05:00:00.000Z"
+  },
+  {
+   "id": 11,
+   "name": "Maria W",
+   "location": null,
+   "trip": null,
+   "quote": "We were having a great 5 days trip through Zanskar Valley. It was really beautiful, special, and well organized. Highly recommended!",
+   "rating": null,
+   "fromGoogle": true,
+   "sortOrder": 11,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T05:00:00.000Z",
+   "updatedAt": "2026-12-31T05:00:00.000Z"
+  },
+  {
+   "id": 12,
+   "name": "Audrey Monbaron",
+   "location": "Translated from French",
+   "trip": null,
+   "quote": "We were looking for a short trek suitable for our family, and Tashi was very attentive to our needs. The agency managed to organize a 3-day trek and a 1-day visit to two monasteries for us, the evening before. …",
+   "rating": null,
+   "fromGoogle": true,
+   "sortOrder": 12,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T05:00:00.000Z",
+   "updatedAt": "2026-12-31T05:00:00.000Z"
+  },
+  {
+   "id": 13,
+   "name": "Siddharth Biswas",
+   "location": null,
+   "trip": null,
+   "quote": "Just completed a 5 day itinerary with a roadtrip from Sonmarg to Zanskar to Leh. Tashi-ji was really professional and flexible in making the arrangements. …",
+   "rating": null,
+   "fromGoogle": true,
+   "sortOrder": 13,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T05:00:00.000Z",
+   "updatedAt": "2026-12-31T05:00:00.000Z"
+  },
+  {
+   "id": 14,
+   "name": "Chih-Heng Kwan",
+   "location": null,
+   "trip": null,
+   "quote": "Tashi was our tour guide during our Ladakh trip in 2019. It was a marvelous two-week journey, and we truly appreciated his support with the itinerary and the attractions he helped us reach. We're happy to recommend his services to other travelers.",
+   "rating": null,
+   "fromGoogle": true,
+   "sortOrder": 14,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T05:00:00.000Z",
+   "updatedAt": "2026-12-31T05:00:00.000Z"
+  },
+  {
+   "id": 15,
+   "name": "Vincent Monbaron",
+   "location": "Translated from French",
+   "trip": null,
+   "quote": "We had a memorable trek with this agency… everything was well organized, planned, and above all, authentic!\nUnforgettable!!!\nWe'll be back ;-)",
+   "rating": null,
+   "fromGoogle": true,
+   "sortOrder": 15,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T05:00:00.000Z",
+   "updatedAt": "2026-12-31T05:00:00.000Z"
+  },
+  {
+   "id": 16,
+   "name": "B K",
+   "location": null,
+   "trip": null,
+   "quote": "Tashi and his Team are very professional and kind. The planned tour with his staff went well and they are good in adapting the route if it is needed.\nWill do it with them again!",
+   "rating": null,
+   "fromGoogle": true,
+   "sortOrder": 16,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T05:00:00.000Z",
+   "updatedAt": "2026-12-31T05:00:00.000Z"
+  },
+  {
+   "id": 17,
+   "name": "Joni N",
+   "location": null,
+   "trip": null,
+   "quote": "Tashi has been an incredible help during our time in Ladakh. He has helped us book different trips and drivers and has offered us excellent support, answering all of our questions. …",
+   "rating": null,
+   "fromGoogle": true,
+   "sortOrder": 17,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T05:00:00.000Z",
+   "updatedAt": "2026-12-31T05:00:00.000Z"
+  },
+  {
+   "id": 18,
+   "name": "Kuniharu Yamada (Kuni)",
+   "location": "Translated from Japanese",
+   "trip": null,
+   "quote": "In September 2026, I requested a chartered taxi to Phuktal Gompa. Despite the last-minute request, they arranged everything quickly, flexibly, and with transparent pricing, allowing me to complete my trip without any problems. …",
+   "rating": null,
+   "fromGoogle": true,
+   "sortOrder": 18,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T05:00:00.000Z",
+   "updatedAt": "2026-12-31T05:00:00.000Z"
+  },
+  {
+   "id": 19,
+   "name": "Hsiu",
+   "location": null,
+   "trip": null,
+   "quote": "We were introduced to Zanskar Thema Tour by the owner of our homestay, and we are truly grateful for the wonderful experience they gave us. …",
+   "rating": null,
+   "fromGoogle": true,
+   "sortOrder": 19,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T05:00:00.000Z",
+   "updatedAt": "2026-12-31T05:00:00.000Z"
+  },
+  {
+   "id": 20,
+   "name": "Frédéric Caens",
+   "location": null,
+   "trip": null,
+   "quote": "Everything happened as planned, experience was great, prices were fine and people were very friendly and helpful!",
+   "rating": null,
+   "fromGoogle": true,
+   "sortOrder": 20,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T05:00:00.000Z",
+   "updatedAt": "2026-12-31T05:00:00.000Z"
+  },
+  {
+   "id": 21,
+   "name": "Emma Coolens",
+   "location": null,
+   "trip": null,
+   "quote": "We passed Tashi's office by accident and had immediately a good feeling. …",
+   "rating": null,
+   "fromGoogle": true,
+   "sortOrder": 21,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T05:00:00.000Z",
+   "updatedAt": "2026-12-31T05:00:00.000Z"
+  },
+  {
+   "id": 22,
+   "name": "Lucian Maidanuc",
+   "location": null,
+   "trip": null,
+   "quote": "Very serious, very trustworthy, very friendly, very helpful for those who want to see both known places in Ladakh, such as the area around Leh, Sham or Nubra valley, and for those who want to see more remote and less known places …",
+   "rating": null,
+   "fromGoogle": true,
+   "sortOrder": 22,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T05:00:00.000Z",
+   "updatedAt": "2026-12-31T05:00:00.000Z"
+  },
+  {
+   "id": 23,
+   "name": "hn",
+   "location": "Translated from Japanese",
+   "trip": null,
+   "quote": "Tashi-san responded quickly, which made it easy to plan. The driver was a very nice person and drove safely. They also accommodated my request to extend my stay on the Zanskar tour. …",
+   "rating": null,
+   "fromGoogle": true,
+   "sortOrder": 23,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T05:00:00.000Z",
+   "updatedAt": "2026-12-31T05:00:00.000Z"
+  },
+  {
+   "id": 24,
+   "name": "David Behringer",
+   "location": null,
+   "trip": null,
+   "quote": "My review is specific to the gentleman running the show at Zanskar Thema -- Tashi. He is one of the kindest guys you'll meet while up in Leh, India! …",
+   "rating": null,
+   "fromGoogle": true,
+   "sortOrder": 24,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T05:00:00.000Z",
+   "updatedAt": "2026-12-31T05:00:00.000Z"
+  },
+  {
+   "id": 25,
+   "name": "Hiroshi Yamakose",
+   "location": "Translated from Japanese",
+   "trip": null,
+   "quote": "They arranged a three-day tour from Leh to Zanskar. A new road has opened, making it possible to travel in a shorter time. …",
+   "rating": null,
+   "fromGoogle": true,
+   "sortOrder": 25,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T05:00:00.000Z",
+   "updatedAt": "2026-12-31T05:00:00.000Z"
+  },
+  {
+   "id": 26,
+   "name": "Yoshitaka Koshina",
+   "location": "Translated from Japanese",
+   "trip": null,
+   "quote": "I have visited Ladakh three times and have used this company each time. Thank you for always being so kind and helpful. …",
+   "rating": null,
+   "fromGoogle": true,
+   "sortOrder": 26,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T05:00:00.000Z",
+   "updatedAt": "2026-12-31T05:00:00.000Z"
+  },
+  {
+   "id": 27,
+   "name": "kazuhiro ishiyama",
+   "location": null,
+   "trip": null,
+   "quote": "An Unforgettable Journey with Them\nMeeting this wonderful travel company and our guide Tashi has become a treasure of my life. …",
+   "rating": null,
+   "fromGoogle": true,
+   "sortOrder": 27,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T05:00:00.000Z",
+   "updatedAt": "2026-12-31T05:00:00.000Z"
+  },
+  {
+   "id": 28,
+   "name": "Naoyuki Kobayashi",
+   "location": "Translated from Japanese",
+   "trip": null,
+   "quote": "If you're traveling to Ladakh, I highly recommend the travel agency ZANSKAR THEMA TOUR. …",
+   "rating": null,
+   "fromGoogle": true,
+   "sortOrder": 28,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T05:00:00.000Z",
+   "updatedAt": "2026-12-31T05:00:00.000Z"
+  },
+  {
+   "id": 29,
+   "name": "猶井咲喜",
+   "location": "Translated from Japanese",
+   "trip": null,
+   "quote": "Tashi Ly, the operator and guide of Zanskar Thema Tours, can provide you with the greatest experience in Ladakh! …",
+   "rating": null,
+   "fromGoogle": true,
+   "sortOrder": 29,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T05:00:00.000Z",
+   "updatedAt": "2026-12-31T05:00:00.000Z"
+  },
+  {
+   "id": 30,
+   "name": "Kai Chieh Tung (Kai)",
+   "location": "Translated from Chinese",
+   "trip": null,
+   "quote": "I would like to extend my heartfelt gratitude to Tashi for making my Ladakh journey so warm and secure. …",
+   "rating": null,
+   "fromGoogle": true,
+   "sortOrder": 30,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T05:00:00.000Z",
+   "updatedAt": "2026-12-31T05:00:00.000Z"
+  },
+  {
+   "id": 31,
+   "name": "metalslime",
+   "location": "Translated from Japanese",
+   "trip": null,
+   "quote": "If you're looking for a travel agency in Ladakh, I highly recommend this one. …",
+   "rating": null,
+   "fromGoogle": true,
+   "sortOrder": 31,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T05:00:00.000Z",
+   "updatedAt": "2026-12-31T05:00:00.000Z"
+  },
+  {
+   "id": 32,
+   "name": "Nick Name",
+   "location": "Translated from Japanese",
+   "trip": null,
+   "quote": "I am incredibly grateful to Tashi for all his help during my trip to Ladakh and Zanskar. …",
+   "rating": null,
+   "fromGoogle": true,
+   "sortOrder": 32,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T05:00:00.000Z",
+   "updatedAt": "2026-12-31T05:00:00.000Z"
+  },
+  {
+   "id": 33,
+   "name": "K Y",
+   "location": "Translated from Japanese",
+   "trip": null,
+   "quote": "In July 2025, three Japanese men traveled to Ladakh for a 4-night, 5-day trip, and arranged a car for us. We used the car for three full days, and only for airport transfers on the two days before and after. …",
+   "rating": null,
+   "fromGoogle": true,
+   "sortOrder": 33,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T05:00:00.000Z",
+   "updatedAt": "2026-12-31T05:00:00.000Z"
+  }
+ ],
  "fAQ": [
   {
    "id": 1,
@@ -2498,5 +3477,61 @@
    "updatedAt": "2026-12-30T05:58:22.715Z"
   }
  ],
- "redirect": []
+ "redirect": [
+  {
+   "id": 1,
+   "fromPath": "/packages/leh-ladakh-tour",
+   "toPath": "/packages/leh-ladakh-tour-package"
+  },
+  {
+   "id": 2,
+   "fromPath": "/packages/kashmir-valley-tour",
+   "toPath": "/packages/kashmir-valley-tour-package"
+  },
+  {
+   "id": 3,
+   "fromPath": "/packages/gulmarg-tour",
+   "toPath": "/packages/gulmarg-tour-package"
+  },
+  {
+   "id": 4,
+   "fromPath": "/packages/sonamarg-tour",
+   "toPath": "/packages/sonamarg-tour-package"
+  },
+  {
+   "id": 5,
+   "fromPath": "/packages/srinagar-and-gardens-tour",
+   "toPath": "/packages/srinagar-and-gardens-tour-package"
+  },
+  {
+   "id": 6,
+   "fromPath": "/packages/zanskar-valley-tour",
+   "toPath": "/packages/zanskar-valley-tour-package"
+  },
+  {
+   "id": 7,
+   "fromPath": "/packages/nubra-valley-tour",
+   "toPath": "/packages/nubra-valley-tour-package"
+  },
+  {
+   "id": 8,
+   "fromPath": "/packages/pangong-lake-tour",
+   "toPath": "/packages/pangong-lake-tour-package"
+  },
+  {
+   "id": 9,
+   "fromPath": "/packages/suru-valley-tour",
+   "toPath": "/packages/suru-valley-tour-package"
+  },
+  {
+   "id": 10,
+   "fromPath": "/packages/hanle-tour",
+   "toPath": "/packages/hanle-tour-package"
+  },
+  {
+   "id": 11,
+   "fromPath": "/packages/tso-moriri-lake-tour",
+   "toPath": "/packages/tso-moriri-lake-tour-package"
+  }
+ ]
 }

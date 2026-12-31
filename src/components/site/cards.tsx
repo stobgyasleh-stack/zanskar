@@ -24,19 +24,26 @@ export function DestinationCard({ d, className = "", sizes, level = "h3" }: { d:
 }
 
 /** Tall photo card for the homepage row. Its `group/card` parent says whether it is open. */
-export function DestinationPanel({ d }: { d: Destination }) {
-  const more = "transition-opacity duration-300 lg:opacity-0 lg:group-data-[open=true]/card:opacity-100 lg:group-data-[open=true]/card:delay-150";
+export function DestinationPanel({ d, tour }: { d: Destination; /** Its main tour, for the days and the price. */ tour?: PackageCardData }) {
+  const more = "lg:grid lg:grid-rows-[0fr] lg:opacity-0 lg:transition-[grid-template-rows,opacity] lg:duration-500 lg:group-data-[open=true]/card:grid-rows-[1fr] lg:group-data-[open=true]/card:opacity-100";
+  const days = Array.isArray(tour?.itinerary) ? tour.itinerary.length : 0;
+  const price = tour?.showPrice ? tour.price?.replace(/ per person$/, "") : null;
   return (
-    <Link href={`/destinations/${d.slug}`} className="on-dark relative isolate flex h-96 flex-col justify-end overflow-hidden rounded-panel bg-navy text-white">
-      <SmartImage src={d.image} slot={`destinations/${d.slug}`} alt={d.imageAlt || d.name} sizes="(min-width: 1024px) 432px, (min-width: 640px) 44vw, 76vw" className="absolute inset-0 -z-20" dark />
-      <div className="absolute inset-0 -z-10 bg-linear-to-t from-night/95 via-night/35 via-40% to-transparent to-65%" />
+    <Link href={`/destinations/${d.slug}`} className="on-dark relative isolate flex h-88 flex-col justify-end overflow-hidden rounded-panel bg-navy text-white lg:h-84">
+      <SmartImage src={d.image} slot={`destinations/${d.slug}`} alt={d.imageAlt || d.name} sizes="(min-width: 1024px) 640px, (min-width: 640px) 60vw, 130vw" className="absolute inset-0 -z-20" dark />
+      <div className="absolute inset-0 -z-10 bg-linear-to-t from-night via-night/45 via-38% to-transparent to-65%" />
       <p className="absolute top-4 left-4 flex items-center gap-1.5 rounded-full bg-night/55 px-3 py-1.5 text-sm font-medium"><MapPin size={14} aria-hidden="true" className="text-accent" />{REGIONS[d.region]}</p>
-      <div className="flex items-end justify-between gap-3 p-5">
-        <div className="min-w-0">
-          <h3 className="text-xl leading-tight text-white lg:group-data-[open=true]/card:text-[1.75rem]">{d.name}</h3>
-          {d.tagline && <div className="lg:grid lg:grid-rows-[0fr] lg:transition-[grid-template-rows] lg:duration-500 lg:group-data-[open=true]/card:grid-rows-[1fr]"><p className={`overflow-hidden leading-snug text-white/85 lg:w-72 ${more}`}><span className="block pt-1.5">{d.tagline}</span></p></div>}
+      <div className="p-5 lg:group-data-[open=true]/card:px-6">
+        <h3 className="text-2xl leading-tight text-white lg:text-xl lg:group-data-[open=true]/card:text-[1.75rem]">{d.name}</h3>
+        <div className={more}>
+          <div className="overflow-hidden lg:w-[24rem]">
+            {d.tagline && <p className="pt-1.5 leading-snug text-white/85">{d.tagline}</p>}
+            <div className="mt-3 flex items-center justify-between gap-3 border-t border-white/25 pt-3">
+              <p className="leading-snug">{price ? <><span className="text-sm text-white/80">Tours from </span><span className="block text-xl font-bold text-accent">{price}</span></> : <span className="font-semibold">Explore {d.name}</span>}</p>
+              <span className="flex items-center gap-3 text-sm font-medium">{days > 0 && <span className="flex items-center gap-1.5 whitespace-nowrap"><CalendarDays size={17} aria-hidden="true" className="text-accent" />{days} days</span>}<span aria-hidden="true" className="grid size-11 shrink-0 place-items-center rounded-full bg-accent text-navy max-[359px]:hidden"><ArrowUpRight size={21} /></span></span>
+            </div>
+          </div>
         </div>
-        <span aria-hidden="true" className={`grid size-12 shrink-0 place-items-center rounded-full bg-accent text-navy lg:absolute lg:right-5 lg:bottom-5 ${more}`}><ArrowUpRight size={22} /></span>
       </div>
     </Link>
   );
@@ -45,30 +52,32 @@ export function DestinationPanel({ d }: { d: Destination }) {
 const card = "group flex h-full flex-col overflow-hidden rounded-card border border-line bg-white shadow-card";
 
 /** Sits above the link that covers the whole card. */
-const action = "relative z-10 inline-flex min-h-11 flex-auto items-center justify-center gap-1 rounded-full px-1.5 text-[0.8125rem] @max-[14.2rem]:px-1 @max-[14.2rem]:text-xs font-semibold @min-[21rem]:text-sm whitespace-nowrap transition-colors";
+const action = "relative z-10 inline-flex min-h-11 flex-auto items-center justify-center gap-1.5 rounded-control px-1.5 text-[0.8125rem] @max-[14.2rem]:px-1 @max-[14.2rem]:text-xs font-semibold @min-[21rem]:text-sm whitespace-nowrap transition-colors";
 
-export async function PackageCard({ p, level = "h3" }: { p: PackageCardData; level?: "h2" | "h3" }) {
+export async function PackageCard({ p, level = "h3", wide = false }: { p: PackageCardData; level?: "h2" | "h3"; /** Photo beside the text from tablets up. */ wide?: boolean }) {
   const Tag = level;
   const { phones, whatsappNumber } = await getSettings();
   const place = p.destination?.status === "PUBLISHED" ? p.destination.name : null;
   return (
-    <article className="group relative flex h-full flex-col rounded-panel bg-white p-1 shadow-[0_14px_34px_-14px_rgb(20_60_110/0.32)] transition-[translate,box-shadow] duration-300 hover:-translate-y-1.5 hover:shadow-[0_24px_44px_-16px_rgb(20_60_110/0.45)]">
-      <div className="relative isolate overflow-hidden rounded-t-[1.25rem]">
-        <SmartImage src={p.image} slot={`packages/${p.slug}`} alt={p.imageAlt || p.name} sizes="(min-width: 1024px) 400px, (min-width: 640px) 50vw, 82vw" className="aspect-[5/4]" imageClassName={zoom} dark />
-        <svg aria-hidden="true" viewBox="0 0 100 14" preserveAspectRatio="none" className="absolute inset-x-0 -bottom-px h-10 w-full fill-white"><path d="M0 10C10 3 24 1.5 40 6S68 13 82 11s15-4 18-7v10H0Z" /></svg>
+    <article className={`group relative flex h-full flex-col rounded-panel bg-white p-1 ${wide ? "sm:flex-row" : ""} shadow-[0_14px_34px_-14px_rgb(20_60_110/0.32)] transition-[translate,box-shadow] duration-300 hover:-translate-y-1.5 hover:shadow-[0_24px_44px_-16px_rgb(20_60_110/0.45)]`}>
+      <div className={`relative isolate overflow-hidden rounded-t-[1.25rem] ${wide ? "sm:w-[44%] sm:shrink-0 sm:rounded-r-none sm:rounded-l-[1.25rem]" : ""}`}>
+        <SmartImage src={p.image} slot={`packages/${p.slug}`} alt={p.imageAlt || p.name} sizes="(min-width: 1024px) 400px, (min-width: 640px) 50vw, 82vw" className={`aspect-[5/4] ${wide ? "sm:h-full" : ""}`} imageClassName={zoom} dark />
+        <svg aria-hidden="true" viewBox="0 0 100 14" preserveAspectRatio="none" className={`absolute inset-x-0 -bottom-px h-10 w-full fill-white ${wide ? "sm:hidden" : ""}`}><path d="M0 10C10 3 24 1.5 40 6S68 13 82 11s15-4 18-7v10H0Z" /></svg>
         {place && <p className="absolute top-3.5 left-3.5 flex min-h-9 items-center gap-1.5 rounded-full bg-night/65 px-3.5 text-sm font-medium text-white"><MapPin size={15} aria-hidden="true" className="text-accent" />{place}</p>}
       </div>
       <SaveButton slug={p.slug} name={p.name} />
-      <div className="flex flex-1 flex-col px-5 pt-2 pb-5">
-        <Tag className="h-item"><Link href={`/packages/${p.slug}`} className="transition-colors group-hover:text-azure after:absolute after:inset-0 after:rounded-panel">{p.name}</Link></Tag>
+      <div className={`flex min-w-0 flex-1 flex-col px-5 pt-2 pb-5 ${wide ? "sm:px-6 sm:py-6" : ""}`}>
+        <Tag className={`h-item ${wide ? "sm:pr-12" : ""}`}><Link href={`/packages/${p.slug}`} className="transition-colors group-hover:text-azure after:absolute after:inset-0 after:rounded-panel">{p.name}</Link></Tag>
         <p className="mt-2 line-clamp-3 text-[0.9375rem] leading-relaxed text-soft">{p.shortDescription}</p>
-        {p.showPrice && p.price && <p className="mt-3 text-lg font-bold text-navy">{p.price}{p.oldPrice && <s className="ml-2 text-sm font-normal text-soft"><span className="sr-only">Previously </span>{p.oldPrice}</s>}</p>}
         <div className="@container mt-auto pt-4">
-          <p className="flex w-fit items-center gap-2 text-sm font-medium text-navy"><CalendarDays size={18} aria-hidden="true" className="shrink-0 text-accent-deep" />{p.duration || "Flexible dates"}</p>
-          <div className="mt-3.5 flex gap-1.5">
-            {phones[0] && <a href={telHref(phones[0])} aria-label={`Call us about ${p.name}`} className={`${action} border border-navy/25 text-navy hover:border-navy hover:bg-navy hover:text-white`}><Phone size={14} aria-hidden="true" className="shrink-0 @max-[16.25rem]:hidden" />Call</a>}
-            {whatsappNumber && <a href={whatsappHref(whatsappNumber, `Hello, I would like to know more about the ${p.name}.`)} target="_blank" rel="noopener" aria-label={`WhatsApp us about ${p.name}`} className={`${action} bg-[#117a3d] text-white hover:bg-[#0c5f2f]`}><MessageCircle size={15} aria-hidden="true" className="shrink-0 @max-[16.25rem]:hidden" />WhatsApp</a>}
-            <Link href={`/packages/${p.slug}`} aria-label={`View details of ${p.name}`} className={`${action} bg-azure text-white hover:bg-royal`}>View Details</Link>
+          {p.showPrice && p.price
+            ? <p className="mb-2.5 text-xl leading-tight font-bold text-navy"><span className="text-sm font-medium text-soft">From </span>{p.price.replace(/ per person$/, "")}{p.price.endsWith(" per person") && <span className="text-sm font-medium text-soft"> per person</span>}{p.oldPrice && <s className="ml-2 text-sm font-normal text-soft"><span className="sr-only">Previously </span>{p.oldPrice}</s>}</p>
+            : <p className="mb-2.5 text-lg leading-tight font-bold text-navy">Price on request</p>}
+          <p className="flex w-fit items-center gap-2 text-sm font-medium text-navy"><CalendarDays size={18} aria-hidden="true" className="shrink-0 text-accent-deep" />{p.duration || (Array.isArray(p.itinerary) && p.itinerary.length ? `${p.itinerary.length} days, flexible` : "Flexible dates")}</p>
+          <div className="mt-4 flex gap-2 @max-[16.25rem]:gap-1.5">
+            {phones[0] && <a href={telHref(phones[0])} aria-label={`Call us about ${p.name}`} className={`${action} border border-navy/20 bg-white text-navy hover:border-navy hover:bg-navy hover:text-white`}><Phone size={14} aria-hidden="true" className="shrink-0 @max-[16.25rem]:hidden" />Call</a>}
+            {whatsappNumber && <a href={whatsappHref(whatsappNumber, `Hello, I would like to know more about the ${p.name}.`)} target="_blank" rel="noopener" aria-label={`WhatsApp us about ${p.name}`} className={`${action} border border-[#117a3d]/30 bg-[#eaf6ef] text-[#0f6b36] hover:border-[#117a3d] hover:bg-[#117a3d] hover:text-white`}><MessageCircle size={15} aria-hidden="true" className="shrink-0 @max-[16.25rem]:hidden" />WhatsApp</a>}
+            <Link href={`/packages/${p.slug}`} aria-label={`View details of ${p.name}`} className={`${action} bg-royal text-white hover:bg-azure`}>View Details</Link>
           </div>
         </div>
       </div>

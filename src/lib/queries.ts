@@ -59,8 +59,6 @@ export const getPackages = cache((destination?: string) =>
 export const getPackage = cache((slug: string) =>
   db.package.findFirst({ where: { slug, ...live }, include: { ...withDestination, faqs: { where: live, orderBy: order } } }),
 );
-export const getRelatedPackages = (id: number, destinationId: number | null) =>
-  db.package.findMany({ where: { ...live, id: { not: id }, ...(destinationId ? { destinationId } : {}) }, orderBy: order, take: 3, include: withDestination });
 export type PackageCardData = Awaited<ReturnType<typeof getPackages>>[number];
 
 export const getOffers = cache(() =>
@@ -101,7 +99,7 @@ export const getBlogCategories = () => db.blogCategory.findMany({ where: { posts
 export const getGallery = cache((featuredFirst = false, take?: number) =>
   db.galleryImage.findMany({ where: live, orderBy: featuredFirst ? [{ featured: "desc" }, ...order] : order, take }),
 );
-export const getTestimonials = cache(() => db.testimonial.findMany({ where: live, orderBy: order, take: 6 }));
+export const getTestimonials = cache(() => db.testimonial.findMany({ where: live, orderBy: order, take: 60 }));
 export const getGeneralFaqs = cache((take?: number) =>
   db.fAQ.findMany({ where: { ...live, destinationId: null, packageId: null }, orderBy: order, take }),
 );

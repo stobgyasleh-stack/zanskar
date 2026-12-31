@@ -18,8 +18,8 @@ const page = (kind: PageContent["kind"], label: string, slug: string, heading: s
 
 /** First content for the site. Seeded into the database, then edited in the admin panel. */
 export const PAGE_DEFAULTS: PageContent[] = [
-  page("SYSTEM", "Homepage: hero", "home", "Discover Ladakh and Kashmir", {
-    intro: "Explore remote valleys, ancient cultures and unforgettable Himalayan journeys with Zanskar Thema Tour.",
+  page("SYSTEM", "Homepage: hero", "home", "Leh Ladakh Tour Packages", {
+    intro: "Private Ladakh tours to Zanskar, Nubra Valley, Pangong Lake and Hanle, planned by a local travel agency in Leh.",
   }),
   page("SECTION", "Homepage: experiences banner", "home-experiences", "Experiences that bring places to life", {
     intro: "Walk through old villages, follow the light with a camera, or cross high meadows on foot. Add any of these to your tour.",

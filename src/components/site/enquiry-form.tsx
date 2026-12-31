@@ -21,6 +21,8 @@ type Props = {
   quick?: boolean;
   /** The homepage hero form: name, phone, travellers and destination in one row. */
   bar?: boolean;
+  /** The booking card on a package page: name, phone, date and travellers. */
+  side?: boolean;
   /** False when the site can neither store nor email an enquiry. The form then opens WhatsApp with the details. */
   online?: boolean;
   /** Keeps field ids unique when two forms are on one page. */
@@ -29,8 +31,8 @@ type Props = {
 
 const EMPTY: EnquiryInput = { name: "", phone: "", email: "", destination: "", serviceType: "", travelDate: "", travellers: "", message: "" };
 
-export function EnquiryForm({ destinations, whatsapp, defaults, source, booking = false, quick: popup = false, bar = false, online = true, idPrefix = "" }: Props) {
-  const quick = popup || bar; // Both need only a name and a phone number
+export function EnquiryForm({ destinations, whatsapp, defaults, source, booking = false, quick: popup = false, bar = false, side = false, online = true, idPrefix = "" }: Props) {
+  const quick = popup || bar || side; // Both need only a name and a phone number
   const { register, handleSubmit, reset, setError, getValues, formState: { errors, isSubmitting } } = useForm<EnquiryInput>({
     resolver: zodResolver(booking ? bookingSchema : quick ? quickSchema : enquirySchema),
     defaultValues: { ...EMPTY, ...defaults },
@@ -69,7 +71,7 @@ export function EnquiryForm({ destinations, whatsapp, defaults, source, booking 
 
   const openWhatsApp = () => window.open(chat(getValues()), "_blank", "noopener");
 
-  const panel = bar ? "rounded-card bg-white p-5 text-charcoal shadow-menu [&_h3]:text-navy" : "rounded-panel border border-line bg-mist p-8 sm:p-10";
+  const panel = side ? "text-charcoal [&_h3]:text-navy" : bar ? "rounded-card bg-white p-5 text-charcoal shadow-menu [&_h3]:text-navy" : "rounded-panel border border-line bg-mist p-8 sm:p-10";
 
   if (chatLink)
     return (
@@ -96,7 +98,7 @@ export function EnquiryForm({ destinations, whatsapp, defaults, source, booking 
     const error = errors[name]?.message;
     const id = `${idPrefix}enquiry-${name}`;
     return (
-      <div className={opts.wide ? "sm:col-span-2" : ""}>
+      <div className={opts.wide ? (side ? "col-span-2" : "sm:col-span-2") : ""}>
         <label htmlFor={id} className="mb-1.5 block text-[0.9375rem] font-medium text-navy">{label}{opts.optional && <span className="font-normal text-soft"> (optional)</span>}</label>
         {control({ id, className: "field", "aria-invalid": !!error, "aria-describedby": error ? `${id}-error` : undefined, ...register(name) })}
         {error && <p id={`${id}-error`} className="mt-1.5 text-sm text-[#9b2c2c]">{error}</p>}
@@ -111,6 +113,21 @@ export function EnquiryForm({ destinations, whatsapp, defaults, source, booking 
   );
   const alert = <div role="alert">{failure && <p className="mt-5 rounded-control border border-[#9b2c2c]/40 px-4 py-3 text-[#7d2323]">{failure}</p>}</div>;
   const submitLabel = viaWhatsApp ? "Send on WhatsApp" : isSubmitting ? "Sending" : booking ? "Send booking request" : "Send enquiry";
+
+  if (side)
+    return (
+      <form aria-label="Booking request" onSubmit={(e) => handleSubmit(send)(e)} noValidate className="relative">
+        <div className="grid grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)] items-start gap-3 [&_.field]:px-3">
+          {field("name", "Name", (p) => <input {...p} type="text" autoComplete="name" placeholder="Your name" />, { wide: true })}
+          {field("phone", "Phone number", (p) => <input {...p} type="tel" autoComplete="tel" placeholder="With country code" />, { wide: true })}
+          {field("travelDate", "Start date", (p) => <input {...p} type="date" />)}
+          {field("travellers", "Travellers", (p) => <input {...p} type="text" inputMode="numeric" placeholder="How many" />)}
+        </div>
+        {trapField}
+        {alert}
+        <button type="submit" disabled={isSubmitting} className={buttonClass("primary", "mt-4 min-h-12 w-full")}>{submitLabel}</button>
+      </form>
+    );
 
   if (bar)
     return (

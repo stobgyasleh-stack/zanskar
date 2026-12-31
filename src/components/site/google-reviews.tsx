@@ -1,6 +1,10 @@
 import { Star } from "lucide-react";
 import type { Testimonial } from "@/generated/prisma/client";
+import { GOOGLE_RATING } from "@/lib/site";
 import { buttonClass } from "../ui/button";
+import { SmartImage } from "../ui/smart-image";
+import { Carousel } from "./carousel";
+import { ReviewText } from "./review-text";
 
 function GoogleMark({ className = "" }: { className?: string }) {
   return (
@@ -13,39 +17,60 @@ function GoogleMark({ className = "" }: { className?: string }) {
   );
 }
 
+const TINTS = ["bg-royal", "bg-[#9a5a10]", "bg-[#1f6b5c]", "bg-[#7a3b52]", "bg-azure"];
+
 /** Real reviews only: they are copied into the admin panel, and the button always leads to Google. */
 export function GoogleReviews({ reviews, url }: { reviews: Testimonial[]; url: string }) {
   const google = reviews.every((r) => r.fromGoogle);
-  return (
-    <section className="section bg-cream">
-      <div className="wrap">
-        <div className="mb-7 flex flex-col gap-5 md:flex-row md:items-center md:justify-between">
-          <div className="flex items-center gap-4">
-            {google && <span className="grid size-14 shrink-0 place-items-center rounded-full bg-white shadow-card"><GoogleMark className="size-7" /></span>}
-            <h2 className="h-section">{google ? "Google reviews" : "Guest reviews"}</h2>
-          </div>
-          {reviews.length > 0 && <a href={url} target="_blank" rel="noopener" className={buttonClass("secondary", "self-start")}>Read all on Google</a>}
-        </div>
-        {reviews.length > 0 ? (
-          <ul className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-            {reviews.map((r) => (
-              <li key={r.id} className="flex flex-col rounded-card bg-white p-7 shadow-card">
-                <div className="flex min-h-6 items-center justify-between">
-                  {r.rating ? <p className="flex gap-0.5 text-accent"><span className="sr-only">{r.rating} out of 5 stars</span>{Array.from({ length: 5 }, (_, i) => <Star key={i} size={19} aria-hidden="true" fill={i < r.rating! ? "currentColor" : "none"} />)}</p> : <span />}
-                  {r.fromGoogle && <GoogleMark className="size-5" />}
-                </div>
-                <blockquote className="mt-4 leading-relaxed whitespace-pre-line">{r.quote}</blockquote>
-                <p className="mt-auto pt-6 font-semibold text-navy">{r.name}</p>
-                {(r.location || r.trip) && <p className="text-sm text-soft">{[r.location, r.trip].filter(Boolean).join(", ")}</p>}
-              </li>
-            ))}
-          </ul>
-        ) : (
+  if (!reviews.length)
+    return (
+      <section className="section bg-cream">
+        <div className="wrap">
           <div className="flex flex-col gap-7 rounded-panel bg-white px-6 py-8 shadow-card sm:px-9 md:flex-row md:items-center md:justify-between">
-            <p className="max-w-[54ch] text-lg leading-relaxed text-soft">Travelled with us? Your review on Google helps other travellers plan their journey.</p>
+            <div><h2 className="h-section">Google reviews</h2><p className="mt-3 max-w-[54ch] text-lg leading-relaxed text-soft">Travelled with us? Your review on Google helps other travellers plan their journey.</p></div>
             <a href={url} target="_blank" rel="noopener" className={buttonClass("primary", "shrink-0 self-start md:self-auto")}>Find us on Google</a>
           </div>
-        )}
+        </div>
+      </section>
+    );
+  return (
+    <section className="on-dark relative isolate overflow-hidden bg-night py-9 text-white md:py-11">
+      <SmartImage src="/images/hero/home-ladakh.jpg" alt="" sizes="100vw" className="absolute inset-0 -z-10" imageClassName="object-[50%_30%]" dark />
+      <div className="absolute inset-0 -z-10 bg-linear-to-b from-night/85 via-night/80 to-night/95 lg:bg-linear-to-r lg:from-night/95 lg:via-night/80 lg:to-night/60" />
+      <div className="wrap grid gap-6 lg:grid-cols-[19rem_minmax(0,1fr)] lg:items-center lg:gap-14">
+        <div>
+          <h2 className="font-serif text-[2rem] leading-[1.1] font-semibold text-balance text-white sm:text-[2.5rem]">What our travellers say</h2>
+          {google && (
+            <div className="mt-4 flex items-center gap-4">
+              <span className="font-display text-5xl leading-none font-extrabold">{GOOGLE_RATING.score}</span>
+              <div>
+                <p className="flex gap-0.5 text-accent"><span className="sr-only">out of 5 stars</span>{Array.from({ length: 5 }, (_, i) => <Star key={i} size={21} aria-hidden="true" fill="currentColor" />)}</p>
+                <p className="mt-1.5 flex items-center gap-2 text-white/85"><GoogleMark className="size-4.5" />{GOOGLE_RATING.count} Google reviews</p>
+              </div>
+            </div>
+          )}
+          <a href={url} target="_blank" rel="noopener" className={buttonClass("primary", "mt-5 min-h-12 px-6")}>Read all on Google</a>
+        </div>
+        <div className="min-w-0">
+          <Carousel label="Guest reviews" auto two>
+            {reviews.map((r, i) => {
+              // Google cuts long reviews short. Those end in an ellipsis here and link to the full text instead.
+              const cut = /\s…$/.test(r.quote);
+              const note = [r.location, r.trip].filter(Boolean).join(", ");
+              return (
+                <figure key={r.id} className="flex h-full flex-col rounded-card bg-white p-4 text-charcoal shadow-menu sm:px-6 sm:py-5">
+                  <figcaption className="flex items-center gap-3">
+                    <span aria-hidden="true" className={`grid size-11 shrink-0 place-items-center rounded-full font-display font-bold text-white ${TINTS[i % TINTS.length]}`}>{[...r.name][0].toUpperCase()}</span>
+                    <span className="min-w-0 flex-1"><span className="block leading-snug font-semibold text-navy max-sm:truncate">{r.name}</span>{(note || r.fromGoogle) && <span className="block text-sm text-soft max-sm:truncate">{note || "Google review"}</span>}</span>
+                    {r.fromGoogle && <GoogleMark className="size-5.5 shrink-0" />}
+                  </figcaption>
+                  {r.rating && <p className="mt-3 flex gap-0.5 text-accent"><span className="sr-only">{r.rating} out of 5 stars</span>{Array.from({ length: 5 }, (_, n) => <Star key={n} size={17} aria-hidden="true" fill={n < r.rating! ? "currentColor" : "none"} />)}</p>}
+                  <ReviewText name={r.name}>{cut ? r.quote.replace(/\s…$/, "") : r.quote}{cut && <>{" "}<a href={url} target="_blank" rel="noopener" aria-label={`Read the full review by ${r.name} on Google`} className="font-sans text-[0.9375rem] whitespace-nowrap text-link">Read more</a></>}</ReviewText>
+                </figure>
+              );
+            })}
+          </Carousel>
+        </div>
       </div>
     </section>
   );

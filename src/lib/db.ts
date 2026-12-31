@@ -6,7 +6,6 @@ import { snapshotDb } from "./snapshot-db";
 export const hasDatabase = !!process.env.DATABASE_URL;
 
 function createClient() {
-  if (!hasDatabase) return snapshotDb();
   const url = new URL(process.env.DATABASE_URL!);
   const local = ["localhost", "127.0.0.1", "[::1]"].includes(url.hostname);
   return new PrismaClient({
@@ -28,9 +27,10 @@ function createClient() {
 // changes, so a migration does not need a restart of the dev server.
 const store = globalThis as unknown as { prisma?: PrismaClient; prismaSchema?: string };
 const schema = process.env.NODE_ENV === "production" ? "" : JSON.stringify([$Enums, Object.entries(Prisma).filter(([k]) => k.endsWith("ScalarFieldEnum"))]);
-if (store.prisma && store.prismaSchema !== schema) {
+if (hasDatabase && store.prisma && store.prismaSchema !== schema) {
   void store.prisma.$disconnect().catch(() => {});
   store.prisma = undefined;
 }
-export const db = store.prisma ?? createClient();
-if (process.env.NODE_ENV !== "production") Object.assign(store, { prisma: db, prismaSchema: schema });
+// The saved content is never kept, so an edit to it shows up without a restart.
+export const db = hasDatabase ? (store.prisma ?? createClient()) : snapshotDb();
+if (hasDatabase && process.env.NODE_ENV !== "production") Object.assign(store, { prisma: db, prismaSchema: schema });

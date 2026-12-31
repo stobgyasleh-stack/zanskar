@@ -7,7 +7,7 @@ import { JsonLd } from "@/components/ui/json-ld";
 import { Markdown } from "@/components/ui/markdown";
 import { asStrings } from "@/lib/content";
 import { resolveImage } from "@/lib/images";
-import { getPost, getPosts, getRelatedPosts, notFoundOrRedirect } from "@/lib/queries";
+import { getPost, getPosts, getRelatedPosts, getSettings, notFoundOrRedirect } from "@/lib/queries";
 import { buildMetadata, publisherRef } from "@/lib/seo";
 import { absoluteUrl, formatDate } from "@/lib/site";
 
@@ -24,12 +24,12 @@ export default async function PostPage({ params }: PageProps<"/blog/[slug]">) {
   const { slug } = await params;
   const p = await getPost(slug);
   if (!p) return notFoundOrRedirect(`/blog/${slug}`);
-  const related = await getRelatedPosts(p.id, p.categoryId);
+  const [related, s] = await Promise.all([getRelatedPosts(p.id, p.categoryId), getSettings()]);
   const image = resolveImage(p.image, `blog/${slug}`);
   const tags = asStrings(p.tags);
   return (
     <>
-      <JsonLd data={{ "@context": "https://schema.org", "@type": "Article", headline: p.title, description: p.excerpt, datePublished: p.publishedAt?.toISOString(), dateModified: p.updatedAt.toISOString(), author: { "@type": "Person", name: p.author }, publisher: publisherRef, mainEntityOfPage: absoluteUrl(`/blog/${slug}`), ...(image ? { image: absoluteUrl(image) } : {}) }} />
+      <JsonLd data={{ "@context": "https://schema.org", "@type": "Article", headline: p.title, description: p.excerpt, datePublished: p.publishedAt?.toISOString(), dateModified: p.updatedAt.toISOString(), author: p.author === s.companyName ? publisherRef : { "@type": "Person", name: p.author }, publisher: publisherRef, mainEntityOfPage: absoluteUrl(`/blog/${slug}`), ...(image ? { image: absoluteUrl(image) } : {}) }} />
       <article>
         <PageHero title={p.title} image={p.image} alt={p.imageAlt ?? undefined} slot={`blog/${slug}`} tall crumbs={[{ name: "Travel Blog", path: "/blog" }, { name: p.title, path: `/blog/${slug}` }]}>
           <p className="mt-5 text-white/85">By {p.author}{p.publishedAt && <>, <time dateTime={p.publishedAt.toISOString()}>{formatDate(p.publishedAt)}</time></>}{p.category && <> in <Link href={`/blog?category=${p.category.slug}`} className="underline underline-offset-4">{p.category.name}</Link></>}</p>

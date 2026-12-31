@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
-import { CalendarDays, Check, ChevronDown, CircleCheck, CircleHelp, CircleX, FileText, Images, type LucideIcon, MapPin, Moon, Mountain, Route, X } from "lucide-react";
+import { CalendarDays, Check, CircleCheck, CircleHelp, CircleX, FileText, Images, type LucideIcon, MapPin, Mountain, Route, X } from "lucide-react";
 import Link from "next/link";
 import { BookingBar } from "@/components/site/booking-bar";
 import { PackageCard } from "@/components/site/cards";
 import { Carousel } from "@/components/site/carousel";
-import { Block, Heading, Highlights, splitDay, splitTopics } from "@/components/site/destination-sections";
+import { Block, DayList, Heading, Highlights, splitDay, splitTopics } from "@/components/site/destination-sections";
 import { EnquiryCard } from "@/components/site/enquiry-card";
 import { GalleryGrid } from "@/components/site/gallery-grid";
 import { SectionTabs } from "@/components/site/section-tabs";
@@ -127,23 +127,7 @@ export default async function PackagePage({ params }: PageProps<"/packages/[slug
 
           {days.length > 0 && (
             <Block id="itinerary" title="Day-by-Day" end="Itinerary" note={fixed ? undefined : "A suggested plan. We change the days, stops and pace to suit you, the season and the roads."}>
-              <ol className="space-y-3">
-                {days.map((day, i) => {
-                  const { stops, night } = splitDay(day.text);
-                  return (
-                    <li key={i} className="group/day relative not-last:before:absolute not-last:before:top-7 not-last:before:-bottom-9 not-last:before:left-[1.3125rem] not-last:before:w-0.5 not-last:before:bg-[#fbd090] sm:not-last:before:left-[1.4375rem] grid grid-cols-[2.75rem_minmax(0,1fr)] gap-2.5 sm:grid-cols-[3rem_minmax(0,1fr)] sm:gap-4">
-                      <span className="z-10 mt-2 grid size-11 place-content-center rounded-full bg-navy text-center text-white transition-colors group-has-[details[open]]/day:bg-accent group-has-[details[open]]/day:text-navy sm:mt-1.5 sm:size-12"><span className="block text-[0.625rem] leading-none opacity-85">Day</span><span className="mt-0.5 block font-display text-lg leading-none font-bold">{i + 1}</span></span>
-                      <details open={i === 0} className="day-card group overflow-hidden rounded-card border border-line bg-white transition-[border-color,box-shadow] open:border-accent open:shadow-card">
-                        <summary className="flex min-h-15 items-center gap-3 px-4 py-3 transition-colors group-open:bg-cream sm:gap-4 sm:px-5">
-                          <span className="min-w-0 flex-1"><h3 className="font-sans text-base font-semibold sm:text-lg">{day.title}</h3>{night && <span className="mt-1 flex items-center gap-1.5 text-sm text-soft"><Moon size={14} aria-hidden="true" className="shrink-0 text-azure" />{night}</span>}</span>
-                          <span className="grid size-8 shrink-0 place-items-center rounded-full bg-mist text-navy transition-[rotate,background-color] duration-300 group-open:rotate-180 group-open:bg-accent"><ChevronDown size={18} aria-hidden="true" /></span>
-                        </summary>
-                        {stops.length > 0 && <ul className="space-y-2.5 px-4 py-4 sm:px-5">{stops.map((t) => <li key={t} className="flex gap-3 leading-relaxed"><span aria-hidden="true" className="mt-0.5 grid size-5.5 shrink-0 place-items-center rounded-full bg-cream text-accent-deep"><Check size={13} strokeWidth={3} /></span>{t}</li>)}</ul>}
-                      </details>
-                    </li>
-                  );
-                })}
-              </ol>
+              <DayList days={days} />
             </Block>
           )}
 

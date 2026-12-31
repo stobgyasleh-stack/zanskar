@@ -25,7 +25,7 @@ export default async function PackagesPage({ searchParams }: PageProps<"/package
       <section className="section wrap">
         <h2 className="sr-only">Packages</h2>
         {options.length > 1 && (
-          <nav aria-label="Filter by destination" className="mb-9 flex flex-wrap gap-2.5">
+          <nav aria-label="Filter by destination" className="-mx-5 mb-7 flex gap-2.5 overflow-x-auto px-5 py-1 [scrollbar-width:none] sm:mx-0 sm:mb-9 sm:flex-wrap sm:px-0 [&::-webkit-scrollbar]:hidden [&>a]:shrink-0 [&>a]:whitespace-nowrap">
             <Link href="/packages" scroll={false} aria-current={!selected ? "true" : undefined} className={chip(!selected)}>All destinations</Link>
             {options.map(([slug, name]) => <Link key={slug} href={`/packages?destination=${slug}`} scroll={false} aria-current={selected === slug ? "true" : undefined} className={chip(selected === slug)}>{name}</Link>)}
           </nav>

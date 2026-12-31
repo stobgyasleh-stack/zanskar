@@ -116,7 +116,7 @@ export function Header({ logo, logoLight, destinations }: { logo: React.ReactNod
       <header className={`sticky top-0 z-40 border-b transition-[background-color,box-shadow] ${clear ? "on-dark" : "bg-white"} ${scrolled || open ? "border-line shadow-[0_6px_24px_-16px_rgb(20_38_61/0.4)]" : "border-transparent"}`}>
         <div ref={bar} className="wrap flex h-[4.5rem] items-center justify-between gap-5 max-sm:gap-2">
           <Link href="/" className="shrink-0">{clear ? logoLight : logo}</Link>
-          <nav aria-label="Main" className={`hidden items-center gap-4 ${narrow ? "" : "xl:flex"}`}>
+          <nav aria-label="Main" className={`hidden items-center gap-4 max-[85rem]:gap-3 ${narrow ? "" : "xl:flex"}`}>
             {BEFORE.map(link)}
             <div ref={drop} className="relative flex items-center gap-1" onPointerEnter={(e) => e.pointerType === "mouse" && setDropdown(true)} onPointerLeave={(e) => e.pointerType === "mouse" && setDropdown(false)}>
               {link({ href: "/destinations", label: "Destinations" })}

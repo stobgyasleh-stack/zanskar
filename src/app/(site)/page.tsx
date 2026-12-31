@@ -1,7 +1,9 @@
 import { ArrowRight } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
-import { DestinationPanel } from "@/components/site/cards";
+import { DestinationPanel, TrekCard } from "@/components/site/cards";
+import { BlossomBand } from "@/components/site/blossom-band";
+import { Carousel } from "@/components/site/carousel";
 import { DestinationFinder } from "@/components/site/destination-finder";
 import { EnquiryForm } from "@/components/site/enquiry-form";
 import { ExperienceBanner } from "@/components/site/experience-banner";
@@ -16,7 +18,7 @@ import { SmartImage } from "@/components/ui/smart-image";
 import { canReceive } from "@/lib/delivery";
 import { isWildlife } from "@/lib/content";
 import { isLarge, resolveImage } from "@/lib/images";
-import { getActivities, getDestinations, getGeneralFaqs, getOffers, getPackages, getPage, getSection, getSettings, getTestimonials } from "@/lib/queries";
+import { getActivities, getDestinations, getGeneralFaqs, getOffers, getPackages, getPage, getPost, getSection, getSettings, getTestimonials, getTreks } from "@/lib/queries";
 import { buildMetadata } from "@/lib/seo";
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -25,8 +27,8 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export default async function HomePage() {
-  const [s, hero, destinations, packages, offers, reviews, faqs, experiences, activities] = await Promise.all([
-    getSettings(), getPage("home"), getDestinations(), getPackages(), getOffers(), getTestimonials(), getGeneralFaqs(6), getSection("home-experiences"), getActivities(),
+  const [s, hero, destinations, packages, offers, reviews, faqs, experiences, activities, treks, blossom] = await Promise.all([
+    getSettings(), getPage("home"), getDestinations(), getPackages(), getOffers(), getTestimonials(), getGeneralFaqs(6), getSection("home-experiences"), getActivities(), getTreks(), getPost("apricot-blossom-in-ladakh"),
   ]);
   const heroFile = resolveImage(hero.image, "hero/home");
   // A small photo fills only the right side, where it still looks sharp.
@@ -46,7 +48,7 @@ export default async function HomePage() {
       {/* Hero. The header is transparent on top of it. */}
       <section className="on-dark relative isolate -mt-[calc(4.5rem+1px)] overflow-hidden bg-night text-white max-md:bg-cream">
         <div className={`absolute inset-y-0 right-0 -z-10 w-full max-md:bottom-auto max-md:h-[33rem] ${wide ? "" : "lg:w-[66%]"}`}>
-          <SmartImage src={hero.image} slot="hero/home" alt={heroFile ? hero.imageAlt || "Mountain landscape" : ""} sizes={wide ? "100vw" : "(min-width: 1024px) 66vw, 100vw"} className="absolute inset-0" imageClassName={wide ? "object-[70%_100%] lg:object-[50%_12%]" : "object-[60%_62%]"} dark priority />
+          <SmartImage src={hero.image} slot="hero/home" alt={heroFile ? hero.imageAlt || "Mountain landscape" : ""} sizes={wide ? "100vw" : "(min-width: 1024px) 66vw, 100vw"} className="absolute inset-0" imageClassName={wide ? "object-[62%_70%] lg:object-[50%_62%]" : "object-[60%_62%]"} dark priority />
           <div className="absolute inset-0 bg-linear-to-r from-night via-night/30 to-transparent to-60% max-lg:hidden" />
           <div className="absolute inset-0 bg-linear-to-b from-night/75 via-night/45 to-night/95 max-md:from-night/70 max-md:via-night/25 max-md:to-cream lg:from-night/45 lg:via-transparent lg:via-30% lg:to-night/70" />
         </div>
@@ -83,7 +85,17 @@ export default async function HomePage() {
       {/* Packages: Ladakh in full, wildlife and Kashmir in a compact row */}
       {ladakh.length > 0 && <PackageShowcase id="ladakh-packages" region="Ladakh" text="High valleys, monasteries and mountain lakes, planned from our office in Leh." items={ladakh} />}
       {experiences && <ExperienceBanner page={experiences} activities={activities.slice(0, 4)} />}
+      {treks.length > 0 && (
+        <section className="wrap pt-10 md:pt-12">
+          <div className="mb-5 flex flex-wrap items-end justify-between gap-x-8 gap-y-2">
+            <h2 className="font-serif text-2xl font-semibold sm:text-3xl">Treks in <em className="text-azure">Ladakh</em></h2>
+            <Link href="/trekking" className="group inline-flex min-h-11 items-center gap-2 font-medium text-azure hover:text-navy">View all {treks.length} treks <ArrowRight size={18} aria-hidden="true" className="transition-transform group-hover:translate-x-1" /></Link>
+          </div>
+          <Carousel label="Treks in Ladakh">{treks.slice(0, 6).map((t) => <TrekCard key={t.id} t={t} />)}</Carousel>
+        </section>
+      )}
       {more.length > 0 && <MoreTours items={more} />}
+      {blossom && <BlossomBand post={blossom} />}
 
       {/* Shown only while an offer is running */}
       {offers.length > 0 && (

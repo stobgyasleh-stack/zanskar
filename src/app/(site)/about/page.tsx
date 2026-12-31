@@ -20,7 +20,7 @@ export default async function AboutPage() {
       <PageHero title={p.heading} intro={p.intro} crumbs={[{ name: "About Us", path: "/about" }]} slot="hero/about" />
       <section className="section wrap grid gap-12 lg:grid-cols-[1.15fr_0.85fr] lg:gap-20">
         <div>
-          <Emblem size={208} alt="Zanskar Thema Tour logo: a butter lamp inside a ring that reads Reg. Under J&K Tourism" className="mb-8" />
+          <Emblem size={208} alt="Zanskar Thema Tour logo: a butter lamp inside a ring that reads Reg. Under UT Ladakh Tourism" className="mb-8" />
           {p.body && <Markdown text={p.body} />}
           <ButtonLink href="/destinations" variant="secondary" className="mt-9">Explore our destinations</ButtonLink>
         </div>

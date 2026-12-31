@@ -20,7 +20,7 @@ export default async function TrekkingPage() {
       <section className="section wrap">
         {p.body && <Markdown text={p.body} className="mb-12" />}
         {treks.length > 0 ? (
-          <><h2 className="h-section mb-10">Our treks</h2><div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">{treks.map((t) => <TrekCard key={t.id} t={t} />)}</div></>
+          <><h2 className="h-section">Our treks</h2><p className="lede mt-3 mb-8">Our Ladakh routes come with a full day plan. We change it to suit your group and your time.</p><div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">{treks.map((t) => <TrekCard key={t.id} t={t} />)}</div></>
         ) : (
           <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
             <SmartImage slot="trekking/customized-trekking" alt="Trekking in Zanskar" sizes="(min-width: 1024px) 560px, 100vw" className="aspect-[4/3] rounded-card" />

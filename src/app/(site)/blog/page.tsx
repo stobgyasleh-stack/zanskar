@@ -31,7 +31,7 @@ export default async function BlogPage({ searchParams }: PageProps<"/blog">) {
       <PageHero title={p.heading} intro={p.intro} image={p.image} alt={p.imageAlt ?? undefined} crumbs={[{ name: "Travel Blog", path: "/blog" }]} slot="hero/blog" />
       <section className="section wrap">
         {categories.length > 0 && (
-          <nav aria-label="Article categories" className="mb-10 flex flex-wrap gap-2.5">
+          <nav aria-label="Article categories" className="-mx-5 mb-7 flex gap-2.5 overflow-x-auto px-5 py-1 [scrollbar-width:none] sm:mx-0 sm:mb-9 sm:flex-wrap sm:px-0 [&::-webkit-scrollbar]:hidden [&>a]:shrink-0 [&>a]:whitespace-nowrap">
             <Link href="/blog" className={chip(!q.category && !q.tag)}>All articles</Link>
             {categories.map((c) => <Link key={c.id} href={href({ category: c.slug })} className={chip(q.category === c.slug)}>{c.name}</Link>)}
           </nav>

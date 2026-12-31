@@ -40,8 +40,8 @@
    "intro": "Private Ladakh tours to Zanskar, Nubra Valley, Pangong Lake and Hanle, planned by a local travel agency in Leh.",
    "body": null,
    "blocks": [],
-   "image": "/images/hero/home-ladakh.jpg",
-   "imageAlt": "A motorbike beside a lakeside road in Ladakh, with prayer flags, a Ladakh milestone and snowy mountains",
+   "image": "/images/gallery/leh-hilltop-monastery.jpg",
+   "imageAlt": "White monastery buildings stacked on a rocky hill, with chortens in front",
    "status": "PUBLISHED",
    "createdAt": "2026-12-30T05:17:54.899Z",
    "updatedAt": "2026-12-30T06:39:52.923Z"
@@ -91,8 +91,8 @@
    "intro": "Tell us what you want to explore. We will help you plan a personalized Ladakh or Kashmir experience.",
    "body": null,
    "blocks": [],
-   "image": "/images/gallery/kashmir-sonamarg-winter.jpg",
-   "imageAlt": "Snow-covered peaks and forest above a mountain road",
+   "image": "/images/gallery/zanskar-yaks-snowy-range.jpg",
+   "imageAlt": "Yaks grazing on a plain below a long range of snowy mountains",
    "status": "PUBLISHED",
    "createdAt": "2026-12-30T05:17:54.948Z",
    "updatedAt": "2026-12-30T05:58:22.640Z"
@@ -119,8 +119,8 @@
      "title": "Keep it personal"
     }
    ],
-   "image": "/images/gallery/kashmir-horse-on-meadow.jpg",
-   "imageAlt": "A horse grazing beside a lone tree above a misty valley",
+   "image": "/images/gallery/ladakh-chorten-stone-walls.jpg",
+   "imageAlt": "A white and gold chorten seen between old stone walls",
    "status": "PUBLISHED",
    "createdAt": "2026-12-30T05:17:54.959Z",
    "updatedAt": "2026-12-30T05:58:22.649Z"
@@ -179,8 +179,8 @@
    "intro": "Walk through high valleys and between mountain villages on a route planned around your experience, your group and your time.",
    "body": null,
    "blocks": [],
-   "image": null,
-   "imageAlt": null,
+   "image": "/images/gallery/zanskar-gorge-trail.jpg",
+   "imageAlt": "A trail above a river in a steep mountain gorge in autumn",
    "status": "PUBLISHED",
    "createdAt": "2026-12-30T05:17:54.995Z",
    "updatedAt": "2026-12-30T05:43:36.454Z"
@@ -209,8 +209,8 @@
    "intro": "Photographs from Ladakh and Kashmir.",
    "body": null,
    "blocks": [],
-   "image": null,
-   "imageAlt": null,
+   "image": "/images/gallery/zanskar-yaks-snowy-range.jpg",
+   "imageAlt": "Yaks grazing on a plain below a long range of snowy mountains",
    "status": "PUBLISHED",
    "createdAt": "2026-12-30T05:17:55.009Z",
    "updatedAt": "2026-12-30T05:43:36.462Z"
@@ -224,8 +224,8 @@
    "intro": "Notes and practical reading for planning your time in Ladakh and Kashmir.",
    "body": null,
    "blocks": [],
-   "image": null,
-   "imageAlt": null,
+   "image": "/images/gallery/ladakh-autumn-poplars.jpg",
+   "imageAlt": "Golden poplar trees around white chortens below a dark mountain wall",
    "status": "PUBLISHED",
    "createdAt": "2026-12-30T05:17:55.016Z",
    "updatedAt": "2026-12-30T05:43:36.468Z"
@@ -314,8 +314,8 @@
    "intro": "Walk through old villages, follow the light with a camera, or cross high meadows on foot. Add any of these to your tour.",
    "body": null,
    "blocks": [],
-   "image": "/images/gallery/kashmir-alpine-lakes.jpg",
-   "imageAlt": "Two blue mountain lakes below rocky peaks in Kashmir",
+   "image": "/images/gallery/zanskar-turquoise-river.jpg",
+   "imageAlt": "A bright turquoise river winding below brown cliffs",
    "status": "PUBLISHED",
    "createdAt": "2026-12-30T07:13:44.680Z",
    "updatedAt": "2026-12-30T07:13:45.212Z"
@@ -330,9 +330,46 @@
    "tagline": "High villages, monasteries and long walking routes",
    "shortDescription": "A remote high-altitude valley of villages, monasteries and walking routes, and the heart of what we do.",
    "overview": "Zanskar is a high valley behind the main Himalayan range, where whitewashed monasteries sit above barley fields and wide stony rivers. For generations it was closed off by snow for most of the year, and village life still follows the seasons closely.\n\nPadum is the main town and the natural base. From here you can reach Karsha, the largest monastery in the valley, the old palace at Zangla, and the trail to Phugtal, a monastery built around the mouth of a cave. Zanskar rewards time. Distances look short on a map, but the roads are slow and the best moments are often in the villages between.",
-   "image": "/images/destinations/zanskar-valley.jpg",
-   "imageAlt": "A half-frozen river winding between snowy mountains and a cliff-top monastery",
-   "gallery": [],
+   "image": "/images/gallery/zanskar-yaks-snowy-range.jpg",
+   "imageAlt": "Yaks grazing on a plain below a long range of snowy mountains",
+   "gallery": [
+    {
+     "src": "/images/gallery/zanskar-yaks-snowy-range.jpg",
+     "alt": "Yaks grazing on a plain below a long range of snowy mountains"
+    },
+    {
+     "src": "/images/gallery/zanskar-turquoise-river.jpg",
+     "alt": "A bright turquoise river winding below brown cliffs"
+    },
+    {
+     "src": "/images/gallery/zanskar-pibiting-stupa.jpg",
+     "alt": "The hilltop stupa of Pibiting above white houses, near Padum in Zanskar"
+    },
+    {
+     "src": "/images/gallery/zanskar-phugtal-monastery.jpg",
+     "alt": "White chortens in front of the cliff that holds Phugtal cave monastery"
+    },
+    {
+     "src": "/images/gallery/zanskar-village-yaks.jpg",
+     "alt": "Mud-brick houses of a mountain village with yaks in the lanes"
+    },
+    {
+     "src": "/images/gallery/zanskar-winnowing-grain.jpg",
+     "alt": "Grain and straw thrown into the air at harvest time, with yaks behind"
+    },
+    {
+     "src": "/images/gallery/zanskar-gorge-trail.jpg",
+     "alt": "A trail above a river in a steep mountain gorge in autumn"
+    },
+    {
+     "src": "/images/gallery/zanskar-barley-field.jpg",
+     "alt": "A tall barley field below a sunlit mountain"
+    },
+    {
+     "src": "/images/gallery/zanskar-turquoise-gorge.jpg",
+     "alt": "A turquoise river in a deep gorge between brown mountains"
+    }
+   ],
    "highlights": [
     "Karsha, Zanskar's largest monastery",
     "Phugtal cave monastery",
@@ -403,9 +440,14 @@
    "tagline": "Green fields beneath great mountains",
    "shortDescription": "A broad river valley of farming villages and mountain views, on the way between Kargil and Zanskar.",
    "overview": "The Suru valley runs south from Kargil, following the river past some of the greenest farmland in Ladakh. Villages stand among willow, poplar and barley, with the snow peaks of Nun and Kun rising behind them.\n\nFurther up, the fields give way to glaciers and open ground at Rangdum, where a small monastery stands alone on a hill. Most people pass through on the way to Zanskar. Stay a night or two and you will find easy walks, friendly villages and some of the finest mountain views in the region.",
-   "image": "/images/destinations/suru-valley.jpg",
-   "imageAlt": "A turquoise river running past green fields below snow-covered peaks",
-   "gallery": [],
+   "image": "/images/gallery/suru-wetland-road.jpg",
+   "imageAlt": "A road curving past a green wetland below grey cliffs",
+   "gallery": [
+    {
+     "src": "/images/gallery/suru-wetland-road.jpg",
+     "alt": "A road curving past a green wetland below grey cliffs"
+    }
+   ],
    "highlights": [
     "Views of Nun and Kun from Panikhar",
     "Parkachik glacier beside the road",
@@ -472,9 +514,42 @@
    "tagline": "Old town, monasteries and the start of most journeys",
    "shortDescription": "Ladakh's main town, with its old quarter, palace, markets and nearby monasteries. Our office is here.",
    "overview": "Leh is Ladakh's main town and the start of most journeys here. A nine-storey palace stands above the old quarter, with narrow lanes, prayer wheels and small cafes below, and the Stok range fills the view across the Indus.\n\nThe days you spend adjusting to the altitude are a pleasure rather than a wait. Walk through the bazaar, watch the sun go down from Shanti Stupa, and then follow the Indus to the monasteries at Shey, Thiksey and Hemis. Our own office is in Leh, so help is close by throughout your trip.",
-   "image": "/images/destinations/leh-ladakh.jpg",
-   "imageAlt": "A hilltop monastery above snowy houses and bare poplars, with white mountains behind",
-   "gallery": [],
+   "image": "/images/gallery/leh-indus-valley-flags.jpg",
+   "imageAlt": "Prayer flags above the green fields of the Indus valley",
+   "gallery": [
+    {
+     "src": "/images/gallery/leh-hilltop-monastery.jpg",
+     "alt": "White monastery buildings stacked on a rocky hill, with chortens in front"
+    },
+    {
+     "src": "/images/gallery/leh-namgyal-tsemo.jpg",
+     "alt": "Namgyal Tsemo monastery and fort on a rocky ridge above Leh, with a line of prayer flags"
+    },
+    {
+     "src": "/images/gallery/leh-thiksey-monastery.jpg",
+     "alt": "Thiksey monastery covering a hillside in soft winter light"
+    },
+    {
+     "src": "/images/gallery/leh-indus-valley-flags.jpg",
+     "alt": "Prayer flags above the green fields of the Indus valley"
+    },
+    {
+     "src": "/images/gallery/leh-stok-range-sunrise.jpg",
+     "alt": "Sunrise on the snowy Stok range between two bare poplar trees"
+    },
+    {
+     "src": "/images/gallery/ladakh-autumn-poplars.jpg",
+     "alt": "Golden poplar trees around white chortens below a dark mountain wall"
+    },
+    {
+     "src": "/images/gallery/ladakh-apricot-blossom.jpg",
+     "alt": "Close view of a white and pink apricot flower with buds"
+    },
+    {
+     "src": "/images/gallery/leh-stok-range-clouds.jpg",
+     "alt": "Snowy peaks of the Stok range under clouds, above brown hills"
+    }
+   ],
    "highlights": [
     "Leh Palace and the old town",
     "Sunset at Shanti Stupa",
@@ -545,9 +620,14 @@
    "tagline": "Dunes, orchards and wide river plains",
    "shortDescription": "A wide valley north of Leh, known for its sand dunes, orchards and hillside monasteries.",
    "overview": "North of Leh, the road climbs over Khardung La and drops into a broad valley shaped by the Shyok and Nubra rivers. Here, sand dunes lie next to orchards, and monasteries look down on wide grey riverbeds.\n\nDiskit and Hunder are the usual base. From there, one arm of the valley leads to the hot springs of Panamik and the monastery at Sumur, and the other to Turtuk, a Balti village of stone lanes and apricot trees. Nubra is lower than Leh, so nights are more comfortable, but you must still cross a very high pass to reach it.",
-   "image": "/images/destinations/nubra-valley.jpg",
-   "imageAlt": "Two-humped camels crossing sand dunes beside a river, with snowy mountains behind",
-   "gallery": [],
+   "image": "/images/gallery/nubra-diskit-chortens.jpg",
+   "imageAlt": "Blue, white and yellow chortens at Diskit above the wide Nubra valley",
+   "gallery": [
+    {
+     "src": "/images/gallery/nubra-diskit-chortens.jpg",
+     "alt": "Blue, white and yellow chortens at Diskit above the wide Nubra valley"
+    }
+   ],
    "highlights": [
     "Drive over Khardung La",
     "Maitreya statue at Diskit",
@@ -618,9 +698,22 @@
    "tagline": "A long blue lake in a high desert",
    "shortDescription": "A long, high-altitude lake known for water that changes colour with the light.",
    "overview": "Pangong is a long, narrow lake at about 4,350 m, stretching from Ladakh into Tibet. The water is slightly salty and has no outlet, and its colour shifts through the day from pale green to deep blue as the light and clouds move.\n\nSmall villages such as Spangmik, Man and Merak sit along the shore, below bare brown hills. Many people come for a few hours, yet the lake is at its best early and late. If you are well adjusted to the altitude, stay the night and see it at sunrise and under the stars.",
-   "image": "/images/destinations/pangong-lake.jpg",
-   "imageAlt": "A long blue lake below brown hills and snow-covered peaks",
-   "gallery": [],
+   "image": "/images/gallery/pangong-prayer-flags.jpg",
+   "imageAlt": "Blue and yellow prayer flags flying above the blue water of Pangong Lake",
+   "gallery": [
+    {
+     "src": "/images/gallery/pangong-prayer-flags.jpg",
+     "alt": "Blue and yellow prayer flags flying above the blue water of Pangong Lake"
+    },
+    {
+     "src": "/images/gallery/pangong-stone-cairns.jpg",
+     "alt": "Two piles of balanced stones on the shore of Pangong Lake"
+    },
+    {
+     "src": "/images/gallery/pangong-shoreline.jpg",
+     "alt": "Clear blue-green water along the pebble shore of Pangong Lake"
+    }
+   ],
    "highlights": [
     "Sunrise and sunset over the lake",
     "Villages along the shore",
@@ -756,9 +849,18 @@
    "tagline": "Open water, high pasture and few people",
    "shortDescription": "A high lake in Changthang, set among open hills and pastureland, with the village of Korzok on its shore.",
    "overview": "Tso Moriri is a high lake in Changthang, held between rounded hills and snow peaks at about 4,520 m. It is quieter than Pangong, with only one village, Korzok, on its western shore.\n\nThe lake and its marshes have been a protected Ramsar wetland since 2002 and are a breeding place for bar-headed geese and black-necked cranes. Nomadic families graze their animals on the pastures around it. Come here for open space, birds and silence, and give yourself at least one night.",
-   "image": "/images/destinations/tso-moriri-lake.jpg",
-   "imageAlt": "A deep blue lake with a rocky shore, below brown hills and snowy mountains",
-   "gallery": [],
+   "image": "/images/gallery/tso-moriri-korzok.jpg",
+   "imageAlt": "Blue water of Tso Moriri with Korzok village below a brown mountain",
+   "gallery": [
+    {
+     "src": "/images/gallery/tso-moriri-korzok.jpg",
+     "alt": "Blue water of Tso Moriri with Korzok village below a brown mountain"
+    },
+    {
+     "src": "/images/gallery/ladakh-high-wetland.jpg",
+     "alt": "A high wetland with blue pools and golden grass below bare hills"
+    }
+   ],
    "highlights": [
     "Wide, quiet shoreline",
     "Bar-headed geese and black-necked cranes",
@@ -1115,9 +1217,46 @@
    "duration": null,
    "shortDescription": "Villages, monasteries and mountain roads in the valley we are named after.",
    "overview": "Travel through Zanskar by road, on foot, or with a mix of both. Tell us how many days you have, and we will plan the route and the stops with you.",
-   "image": "/images/packages/zanskar-valley-tour.jpg",
-   "imageAlt": "A wooden Zanskar Valley sign with a river and snowy mountains",
-   "gallery": [],
+   "image": "/images/gallery/zanskar-gorge-trail.jpg",
+   "imageAlt": "A trail above a river in a steep mountain gorge in autumn",
+   "gallery": [
+    {
+     "src": "/images/gallery/zanskar-yaks-snowy-range.jpg",
+     "alt": "Yaks grazing on a plain below a long range of snowy mountains"
+    },
+    {
+     "src": "/images/gallery/zanskar-turquoise-river.jpg",
+     "alt": "A bright turquoise river winding below brown cliffs"
+    },
+    {
+     "src": "/images/gallery/zanskar-pibiting-stupa.jpg",
+     "alt": "The hilltop stupa of Pibiting above white houses, near Padum in Zanskar"
+    },
+    {
+     "src": "/images/gallery/zanskar-phugtal-monastery.jpg",
+     "alt": "White chortens in front of the cliff that holds Phugtal cave monastery"
+    },
+    {
+     "src": "/images/gallery/zanskar-village-yaks.jpg",
+     "alt": "Mud-brick houses of a mountain village with yaks in the lanes"
+    },
+    {
+     "src": "/images/gallery/zanskar-winnowing-grain.jpg",
+     "alt": "Grain and straw thrown into the air at harvest time, with yaks behind"
+    },
+    {
+     "src": "/images/gallery/zanskar-gorge-trail.jpg",
+     "alt": "A trail above a river in a steep mountain gorge in autumn"
+    },
+    {
+     "src": "/images/gallery/zanskar-barley-field.jpg",
+     "alt": "A tall barley field below a sunlit mountain"
+    },
+    {
+     "src": "/images/gallery/zanskar-turquoise-gorge.jpg",
+     "alt": "A turquoise river in a deep gorge between brown mountains"
+    }
+   ],
    "highlights": [],
    "itinerary": [
     {
@@ -1201,9 +1340,42 @@
    "duration": null,
    "shortDescription": "The old town, palace, markets and monasteries around Leh.",
    "overview": "Stay in Leh and see the old town and nearby monasteries at an easy pace. Leh is high, so we leave time to get used to the altitude before you travel further.",
-   "image": "/images/packages/leh-ladakh-tour.jpg",
-   "imageAlt": "A wooden Leh Ladakh sign with prayer flags and mountains",
-   "gallery": [],
+   "image": "/images/gallery/leh-hilltop-monastery.jpg",
+   "imageAlt": "White monastery buildings stacked on a rocky hill, with chortens in front",
+   "gallery": [
+    {
+     "src": "/images/gallery/leh-hilltop-monastery.jpg",
+     "alt": "White monastery buildings stacked on a rocky hill, with chortens in front"
+    },
+    {
+     "src": "/images/gallery/leh-namgyal-tsemo.jpg",
+     "alt": "Namgyal Tsemo monastery and fort on a rocky ridge above Leh, with a line of prayer flags"
+    },
+    {
+     "src": "/images/gallery/leh-thiksey-monastery.jpg",
+     "alt": "Thiksey monastery covering a hillside in soft winter light"
+    },
+    {
+     "src": "/images/gallery/leh-indus-valley-flags.jpg",
+     "alt": "Prayer flags above the green fields of the Indus valley"
+    },
+    {
+     "src": "/images/gallery/leh-stok-range-sunrise.jpg",
+     "alt": "Sunrise on the snowy Stok range between two bare poplar trees"
+    },
+    {
+     "src": "/images/gallery/ladakh-autumn-poplars.jpg",
+     "alt": "Golden poplar trees around white chortens below a dark mountain wall"
+    },
+    {
+     "src": "/images/gallery/ladakh-apricot-blossom.jpg",
+     "alt": "Close view of a white and pink apricot flower with buds"
+    },
+    {
+     "src": "/images/gallery/leh-stok-range-clouds.jpg",
+     "alt": "Snowy peaks of the Stok range under clouds, above brown hills"
+    }
+   ],
    "highlights": [],
    "itinerary": [
     {
@@ -1267,9 +1439,14 @@
    "duration": null,
    "shortDescription": "Sand dunes, orchards and hillside monasteries north of Leh.",
    "overview": "Visit Nubra from Leh, on its own or together with other parts of Ladakh. Tell us your dates and interests, and we will plan the days around them.",
-   "image": "/images/packages/nubra-valley-tour.jpg",
-   "imageAlt": "A wooden Nubra Valley sign with prayer flags and mountains",
-   "gallery": [],
+   "image": "/images/gallery/nubra-diskit-chortens.jpg",
+   "imageAlt": "Blue, white and yellow chortens at Diskit above the wide Nubra valley",
+   "gallery": [
+    {
+     "src": "/images/gallery/nubra-diskit-chortens.jpg",
+     "alt": "Blue, white and yellow chortens at Diskit above the wide Nubra valley"
+    }
+   ],
    "highlights": [],
    "itinerary": [
     {
@@ -1337,9 +1514,22 @@
    "duration": null,
    "shortDescription": "A journey to the long, high lake known for its changing colours.",
    "overview": "Travel from Leh to Pangong Lake, and add other places along the way if you have time. Tell us your dates, and we will plan the route with you.",
-   "image": "/images/packages/pangong-lake-tour.jpg",
-   "imageAlt": "A wooden Pangong Lake sign with prayer flags and mountains",
-   "gallery": [],
+   "image": "/images/gallery/pangong-stone-cairns.jpg",
+   "imageAlt": "Two piles of balanced stones on the shore of Pangong Lake",
+   "gallery": [
+    {
+     "src": "/images/gallery/pangong-prayer-flags.jpg",
+     "alt": "Blue and yellow prayer flags flying above the blue water of Pangong Lake"
+    },
+    {
+     "src": "/images/gallery/pangong-stone-cairns.jpg",
+     "alt": "Two piles of balanced stones on the shore of Pangong Lake"
+    },
+    {
+     "src": "/images/gallery/pangong-shoreline.jpg",
+     "alt": "Clear blue-green water along the pebble shore of Pangong Lake"
+    }
+   ],
    "highlights": [],
    "itinerary": [
     {
@@ -1407,9 +1597,14 @@
    "duration": null,
    "shortDescription": "Farming villages, green fields and mountain views between Kargil and Zanskar.",
    "overview": "Travel through the Suru Valley on its own, or on the way to Zanskar. Tell us your dates and how many days you have, and we will plan the route and the stops with you.",
-   "image": "/images/packages/suru-valley-tour.jpg",
-   "imageAlt": "A wooden Suru Valley sign with flowers and mountains",
-   "gallery": [],
+   "image": "/images/gallery/suru-wetland-road.jpg",
+   "imageAlt": "A road curving past a green wetland below grey cliffs",
+   "gallery": [
+    {
+     "src": "/images/gallery/suru-wetland-road.jpg",
+     "alt": "A road curving past a green wetland below grey cliffs"
+    }
+   ],
    "highlights": [],
    "itinerary": [
     {
@@ -1559,9 +1754,18 @@
    "duration": null,
    "shortDescription": "A high lake among open hills and pasture, with Korzok village on its shore.",
    "overview": "Travel to Tso Moriri on its own, or together with other parts of Ladakh. Tell us your dates, and we will plan the route and pace with you.",
-   "image": "/images/packages/tso-moriri-lake-tour.jpg",
-   "imageAlt": "A wooden Tso Moriri Lake sign with prayer flags and mountains",
-   "gallery": [],
+   "image": "/images/gallery/tso-moriri-korzok.jpg",
+   "imageAlt": "Blue water of Tso Moriri with Korzok village below a brown mountain",
+   "gallery": [
+    {
+     "src": "/images/gallery/tso-moriri-korzok.jpg",
+     "alt": "Blue water of Tso Moriri with Korzok village below a brown mountain"
+    },
+    {
+     "src": "/images/gallery/ladakh-high-wetland.jpg",
+     "alt": "A high wetland with blue pools and golden grass below bare hills"
+    }
+   ],
    "highlights": [],
    "itinerary": [
     {
@@ -1633,9 +1837,22 @@
    "duration": null,
    "shortDescription": "Winter days in the valleys of Hemis National Park, looking for the snow leopard.",
    "overview": "Snow leopards live in the high valleys around Leh all year, but winter is the best time to look for them. Snow brings the blue sheep and ibex lower, and the cats follow. This trip gives you several days in and around Hemis National Park, with nights in a village homestay.\n\nSnow leopards are wild, shy and very well hidden. Nobody can promise a sighting. More days in the field give you a better chance, so tell us how much time you have and we will plan around it.",
-   "image": "/images/destinations/zanskar-valley.jpg",
-   "imageAlt": "A half-frozen river winding between snowy mountains and a cliff-top monastery",
-   "gallery": [],
+   "image": "/images/gallery/zanskar-winter-pack-horses.jpg",
+   "imageAlt": "Pack horses and a walker in snow below a pointed rock peak",
+   "gallery": [
+    {
+     "src": "/images/gallery/ladakh-wildlife-autumn-slope.jpg",
+     "alt": "A herd of wild horned animals grazing on a red and gold autumn slope"
+    },
+    {
+     "src": "/images/gallery/leh-stok-range-sunrise.jpg",
+     "alt": "Sunrise on the snowy Stok range between two bare poplar trees"
+    },
+    {
+     "src": "/images/gallery/ladakh-village-in-snow.jpg",
+     "alt": "Fields, trees and chortens of a village under snow"
+    }
+   ],
    "highlights": [
     "Several days of searching in Hemis National Park",
     "Blue sheep, ibex and Ladakh urial on the slopes",
@@ -1717,9 +1934,26 @@
    "duration": null,
    "shortDescription": "Kiang, marmots, black-necked cranes and mountain birds on the high plains of Changthang.",
    "overview": "The high plains and lakes of Changthang are home to animals that few travellers see. Kiang, the Tibetan wild ass, graze on the open ground. Marmots sit by the road, and black-necked cranes and bar-headed geese come to the wetlands in the warmer months.\n\nThis trip joins Tso Moriri and Tso Kar with time in the Indus valley. We travel slowly, stop often and keep a respectful distance. Sightings depend on the season and on luck.",
-   "image": "/images/destinations/tso-moriri-lake.jpg",
-   "imageAlt": "A deep blue lake with a rocky shore, below brown hills and snowy mountains",
-   "gallery": [],
+   "image": "/images/gallery/ladakh-wildlife-autumn-slope.jpg",
+   "imageAlt": "A herd of wild horned animals grazing on a red and gold autumn slope",
+   "gallery": [
+    {
+     "src": "/images/gallery/ladakh-high-wetland.jpg",
+     "alt": "A high wetland with blue pools and golden grass below bare hills"
+    },
+    {
+     "src": "/images/gallery/tso-moriri-korzok.jpg",
+     "alt": "Blue water of Tso Moriri with Korzok village below a brown mountain"
+    },
+    {
+     "src": "/images/gallery/zanskar-yaks-snowy-range.jpg",
+     "alt": "Yaks grazing on a plain below a long range of snowy mountains"
+    },
+    {
+     "src": "/images/gallery/ladakh-wild-rose.jpg",
+     "alt": "Two bright pink wild roses with green leaves"
+    }
+   ],
    "highlights": [
     "Kiang on the plains of Changthang",
     "Black-necked cranes in the warmer months",
@@ -1802,8 +2036,8 @@
    "category": "SIGHTSEEING",
    "shortDescription": "Valleys, lakes, passes and monasteries, at a pace that leaves time to stop and look.",
    "overview": "See Ladakh by road, with a route built around the places that interest you most. Tell us how many days you have, and we will suggest what fits comfortably.",
-   "image": "/images/gallery/kashmir-srinagar-tulip-garden.jpg",
-   "imageAlt": "Rows of tulips below the mountains in Srinagar",
+   "image": "/images/gallery/leh-namgyal-tsemo.jpg",
+   "imageAlt": "Namgyal Tsemo monastery and fort on a rocky ridge above Leh, with a line of prayer flags",
    "gallery": [],
    "highlights": [],
    "travelInfo": null,
@@ -1835,8 +2069,8 @@
    "category": "CULTURAL",
    "shortDescription": "Time in monasteries, old towns and villages, and with the traditions that shape them.",
    "overview": "Cultural tours focus on monasteries, villages and everyday life in Zanskar and Ladakh. We can plan a full journey around culture, or add it to a sightseeing or trekking trip.",
-   "image": "/images/gallery/kashmir-terraced-village.jpg",
-   "imageAlt": "Wooden houses and terraced fields in drifting mist",
+   "image": "/images/gallery/leh-hilltop-monastery.jpg",
+   "imageAlt": "White monastery buildings stacked on a rocky hill, with chortens in front",
    "gallery": [],
    "highlights": [],
    "travelInfo": null,
@@ -1865,8 +2099,8 @@
    "category": "PHOTOGRAPHY",
    "shortDescription": "Journeys planned around light, landscape and unhurried time in one place.",
    "overview": "Photography needs time. We plan these journeys with fewer moves and longer stops, around the subjects you want to photograph, whether landscapes, people or night skies.",
-   "image": "/images/gallery/kashmir-horse-on-meadow.jpg",
-   "imageAlt": "A horse grazing beside a lone tree above a misty valley",
+   "image": "/images/gallery/pangong-stone-cairns.jpg",
+   "imageAlt": "Two piles of balanced stones on the shore of Pangong Lake",
    "gallery": [],
    "highlights": [],
    "travelInfo": null,
@@ -1898,8 +2132,8 @@
    "category": "TREKKING",
    "shortDescription": "Day hikes and longer treks through high valleys and between mountain villages.",
    "overview": "Walking is one of the best ways to understand Zanskar and Ladakh. Tell us about your experience and the time you have, and we will suggest hikes or treks to match.",
-   "image": "/images/gallery/kashmir-alpine-lakes.jpg",
-   "imageAlt": "Two blue mountain lakes below rocky peaks, with a line of pack horses on the trail",
+   "image": "/images/gallery/ladakh-trekkers-autumn.jpg",
+   "imageAlt": "Two trekkers on a mountain trail in autumn colours",
    "gallery": [],
    "highlights": [],
    "travelInfo": null,
@@ -1931,8 +2165,8 @@
    "category": "CUSTOMIZED",
    "shortDescription": "Your own itinerary, planned with you from the first idea.",
    "overview": "Start with a place, a date or just an idea. We plan the route with you and adjust it until it fits your group, your interests and your time.",
-   "image": "/images/gallery/kashmir-winter-window-view.jpg",
-   "imageAlt": "A cup of tea held at a window above a snow-covered meadow",
+   "image": "/images/gallery/leh-indus-valley-flags.jpg",
+   "imageAlt": "Prayer flags above the green fields of the Indus valley",
    "gallery": [],
    "highlights": [],
    "travelInfo": null,
@@ -1964,8 +2198,8 @@
    "category": "CUSTOMIZED",
    "shortDescription": "A trek shaped around your group, your experience and the days you have.",
    "overview": "If a fixed route does not suit you, we can plan a trek around your group. Share your walking experience, preferred season and number of days to begin.",
-   "image": "/images/gallery/kashmir-horses-below-peak.jpg",
-   "imageAlt": "Horses walking across a green meadow in front of a snow-covered mountain",
+   "image": "/images/gallery/zanskar-gorge-trail.jpg",
+   "imageAlt": "A trail above a river in a steep mountain gorge in autumn",
    "gallery": [],
    "highlights": [],
    "travelInfo": null,
@@ -1997,8 +2231,8 @@
    "category": "ADVENTURE",
    "shortDescription": "Active days in the mountains, chosen to suit the season and your group.",
    "overview": "Tell us what you would like to try and when you are travelling. We will suggest activities that suit the season, the place and the people in your group.",
-   "image": "/images/gallery/kashmir-snowy-mountain-road.jpg",
-   "imageAlt": "A snow-covered road curving around a rocky mountainside",
+   "image": "/images/gallery/ladakh-snowy-pass.jpg",
+   "imageAlt": "A traveller waving beside a stone pile and prayer flags on a snowy pass",
    "gallery": [],
    "highlights": [],
    "travelInfo": null,
@@ -2063,8 +2297,8 @@
    "category": "CITY_TOUR",
    "shortDescription": "Old towns, markets, gardens and places of worship, at a walking pace.",
    "overview": "Spend a day or longer in Leh or Srinagar, with time for the old streets, markets and landmarks. We plan the day around what interests you.",
-   "image": "/images/gallery/kashmir-dal-lake-winter.jpg",
-   "imageAlt": "Dal Lake and the snow-covered city of Srinagar, with Hari Parbat fort on its hill",
+   "image": "/images/gallery/leh-thiksey-monastery.jpg",
+   "imageAlt": "Thiksey monastery covering a hillside in soft winter light",
    "gallery": [],
    "highlights": [],
    "travelInfo": null,
@@ -2088,8 +2322,8 @@
    "category": "WATER_SPORTS",
    "shortDescription": "Time on the water, where the season and conditions allow.",
    "overview": "What is possible depends on the place, the season and the water level. Tell us when you are travelling, and we will let you know the options.",
-   "image": "/images/gallery/kashmir-meadow-reflection.jpg",
-   "imageAlt": "A snow-streaked mountain reflected in still water beside a green meadow",
+   "image": "/images/gallery/zanskar-turquoise-gorge.jpg",
+   "imageAlt": "A turquoise river in a deep gorge between brown mountains",
    "gallery": [],
    "highlights": [],
    "travelInfo": null,
@@ -2133,13 +2367,1273 @@
    "gallery": [],
    "highlights": [],
    "itinerary": [],
-   "sortOrder": 1,
+   "sortOrder": 50,
    "status": "PUBLISHED",
    "seoTitle": null,
    "seoDescription": null,
    "canonicalUrl": null,
    "createdAt": "2026-12-30T05:43:39.457Z",
    "updatedAt": "2026-12-30T05:43:39.457Z"
+  },
+  {
+   "id": 10,
+   "name": "Markha Valley Trek",
+   "slug": "markha-valley-trek",
+   "destinationId": 3,
+   "location": "Markha valley, Ladakh",
+   "difficulty": null,
+   "duration": "10 days",
+   "distance": null,
+   "bestSeason": null,
+   "shortDescription": "Ten days through the villages of the Markha valley, over Ganda La and Kongmaru La, starting and ending in Leh.",
+   "overview": "This trek follows the Markha river from village to village, below the snowy peak of Kang Yatse. You cross two high passes, Ganda La and Kongmaru La, and sleep in camps beside small villages and on the high pasture of Nimaling.\n\nThe river is crossed on foot. In September the water is much lower than in July and August.",
+   "image": "/images/gallery/zanskar-yaks-snowy-range.jpg",
+   "imageAlt": "Yaks grazing on a plain below a long range of snowy mountains",
+   "gallery": [
+    {
+     "src": "/images/gallery/ladakh-trekkers-autumn.jpg",
+     "alt": "Two trekkers on a mountain trail in autumn colours"
+    },
+    {
+     "src": "/images/gallery/leh-stok-range-clouds.jpg",
+     "alt": "Snowy peaks of the Stok range under clouds, above brown hills"
+    },
+    {
+     "src": "/images/gallery/ladakh-wildlife-autumn-slope.jpg",
+     "alt": "A herd of wild horned animals grazing on a red and gold autumn slope"
+    },
+    {
+     "src": "/images/gallery/ladakh-mani-stones.jpg",
+     "alt": "Carved prayer stones on a wall, with mountains behind"
+    },
+    {
+     "src": "/images/gallery/ladakh-chorten-stone-walls.jpg",
+     "alt": "A white and gold chorten seen between old stone walls"
+    }
+   ],
+   "highlights": [
+    "Rumbak, known for snow leopards in winter",
+    "View from Ganda La, about 4,800 m",
+    "Markha monastery and its old village",
+    "High pasture of Nimaling",
+    "Kang Yatse peak",
+    "Kongmaru La, more than 5,000 m high"
+   ],
+   "itinerary": [
+    {
+     "title": "Arrive in Leh and rest",
+     "text": "A full day of rest after the flight, so your body can get used to the height.\nIn the evening, a short walk to Leh market if you feel well.\nNight in Leh"
+    },
+    {
+     "title": "Monasteries of lower Ladakh",
+     "text": "See the meeting of the Indus and Zanskar rivers.\nVisit Lamayuru, known for its moon-like land, Alchi for its wall paintings, and Likir for the large statue of the future Buddha.\nReturn to Leh.\nNight in Leh"
+    },
+    {
+     "title": "Drive to Zingchen and walk to Rumbak, about 3,680 m",
+     "text": "About 1 hour by road and 3 hours on foot, following the Indus into a narrow, quiet valley.\nExplore around Rumbak in the evening. The area is known for snow leopards from January to March.\nNight in camp at Rumbak"
+    },
+    {
+     "title": "Over Ganda La to Shingo",
+     "text": "About 5 to 6 hours of walking.\nPass Yurutse, a village with a single house.\nClimb to Ganda La, about 4,800 m, and see the Karakoram and Zanskar ranges on a clear day.\nNight in camp at Shingo"
+    },
+    {
+     "title": "Shingo to Spangchanmo through Sku",
+     "text": "About 5 hours of walking.\nAn easier day, mostly beside the river, with little up and down.\nNight in camp at Spangchanmo"
+    },
+    {
+     "title": "Spangchanmo to Markha",
+     "text": "About 4 to 5 hours of walking beside the Markha river, with a crossing on foot.\nVisit the small monastery on the hill above the old houses of Markha.\nNight in camp at Markha"
+    },
+    {
+     "title": "Markha to Hankar",
+     "text": "About 4 to 5 hours of walking.\nPass many small villages at river level, with a chance to see blue sheep.\nNight in camp at Hankar"
+    },
+    {
+     "title": "Hankar to Nimaling, about 4,700 m",
+     "text": "About 4 hours of walking.\nPass the old palace ruins of Hankar and climb slowly past mountains of many colours.\nSee Kang Yatse peak. Marmots, pikas and woolly hares live here.\nNight in camp at Nimaling"
+    },
+    {
+     "title": "Over Kongmaru La to Chokdo and Leh",
+     "text": "About 5 hours of walking.\nClimb to Kongmaru La, the highest pass of this trek, more than 5,000 m high.\nA long way down between striking rock shapes to Chokdo, where a car takes you to Leh.\nNight in Leh"
+    },
+    {
+     "title": "Fly home from Leh",
+     "text": "Transfer to Leh airport for your flight to Delhi."
+    }
+   ],
+   "sortOrder": 1,
+   "status": "PUBLISHED",
+   "seoTitle": null,
+   "seoDescription": null,
+   "canonicalUrl": null,
+   "createdAt": "2026-12-31T06:00:00.000Z",
+   "updatedAt": "2026-12-31T06:00:00.000Z"
+  },
+  {
+   "id": 11,
+   "name": "Sham Trek to Skindyang",
+   "slug": "sham-trek-skindyang",
+   "destinationId": 3,
+   "location": "Sham, lower Ladakh",
+   "difficulty": "MODERATE",
+   "duration": "9 days",
+   "distance": null,
+   "bestSeason": null,
+   "shortDescription": "A village walk in lower Ladakh with short days, low passes and old monasteries. The gentlest trek on our list.",
+   "overview": "This walk links the villages of lower Ladakh, called Sham. Walking days are three to four hours and the passes stay below 4,000 m, so there is time for monasteries, fields and village life.\n\nThe route passes green fields, shady willows and, near Ang, apricot trees.",
+   "image": "/images/gallery/ladakh-autumn-poplars.jpg",
+   "imageAlt": "Golden poplar trees around white chortens below a dark mountain wall",
+   "gallery": [
+    {
+     "src": "/images/gallery/ladakh-apricot-blossom.jpg",
+     "alt": "Close view of a white and pink apricot flower with buds"
+    },
+    {
+     "src": "/images/gallery/ladakh-wild-rose.jpg",
+     "alt": "Two bright pink wild roses with green leaves"
+    },
+    {
+     "src": "/images/gallery/ladakh-three-chortens.jpg",
+     "alt": "Three old white chortens against a deep blue sky"
+    },
+    {
+     "src": "/images/gallery/zanskar-barley-field.jpg",
+     "alt": "A tall barley field below a sunlit mountain"
+    }
+   ],
+   "highlights": [
+    "Short walking days of 3 to 4 hours",
+    "Passes below 4,000 m",
+    "Likir monastery and its large Buddha statue",
+    "Willows, green fields and apricot trees",
+    "Temisgam monastery on its hill",
+    "Shey, Thiksey, Hemis and Matho"
+   ],
+   "itinerary": [
+    {
+     "title": "Arrive in Leh and rest",
+     "text": "A full day of rest after the flight, so your body can get used to the height.\nIn the evening, a short walk to Leh market if you feel well.\nNight in Leh"
+    },
+    {
+     "title": "Shey, Thiksey, Hemis and Matho",
+     "text": "Visit Shey Palace and the monasteries of Thiksey, Hemis and Matho.\nIn the evening, time for Leh market.\nNight in Leh"
+    },
+    {
+     "title": "Ney to Likir",
+     "text": "About 4 hours of walking to Likir village.\nVisit the monastery and its large statue of the future Buddha.\nNight in Likir"
+    },
+    {
+     "title": "Likir to Yangthang",
+     "text": "About 3 to 4 hours of walking.\nCross Phobe La, about 3,850 m, and Chagatse La, about 3,750 m, with mountains on every side.\nNight in camp at Yangthang"
+    },
+    {
+     "title": "Yangthang to Hemis Shukpachan",
+     "text": "About 3 hours of walking.\nCross Tsermangchan La, about 3,750 m, then walk past willows, green fields and rocky mountains.\nNight in camp at Hemis Shukpachan"
+    },
+    {
+     "title": "Hemis Shukpachan to Ang",
+     "text": "About 4 hours of walking over Mebtak La, about 3,720 m.\nApricot trees grow near the village.\nNight in camp at Ang"
+    },
+    {
+     "title": "Ang to Temisgam",
+     "text": "The shortest day of the trek.\nVisit the village monastery, set on a hill.\nNight in camp at Temisgam"
+    },
+    {
+     "title": "Temisgam to Skindyang, and drive to Leh",
+     "text": "Walk past Temisgam and the wide village of Tia, and over Bongbong La, about 3,630 m.\nDrive back to Leh from Skindyang.\nNight in Leh"
+    },
+    {
+     "title": "Fly home from Leh",
+     "text": "Transfer to Leh airport for your flight to Delhi."
+    }
+   ],
+   "sortOrder": 2,
+   "status": "PUBLISHED",
+   "seoTitle": null,
+   "seoDescription": null,
+   "canonicalUrl": null,
+   "createdAt": "2026-12-31T06:00:00.000Z",
+   "updatedAt": "2026-12-31T06:00:00.000Z"
+  },
+  {
+   "id": 12,
+   "name": "Rumtse to Tso Moriri Trek",
+   "slug": "rumtse-tso-moriri-trek",
+   "destinationId": 7,
+   "location": "Changthang, Ladakh",
+   "difficulty": null,
+   "duration": "10 days",
+   "distance": null,
+   "bestSeason": null,
+   "shortDescription": "Ten days across the high plains of Changthang, past Tso Kar and over high passes to the shore of Tso Moriri.",
+   "overview": "This trek crosses the open country of Changthang, where nomads graze sheep, goats and yaks. It passes Tso Kar, climbs over several high passes and ends at Korzok on the shore of Tso Moriri.\n\nCamps and passes are high throughout, so the days in Leh before the walk matter.",
+   "image": "/images/gallery/tso-moriri-korzok.jpg",
+   "imageAlt": "Blue water of Tso Moriri with Korzok village below a brown mountain",
+   "gallery": [
+    {
+     "src": "/images/gallery/ladakh-high-wetland.jpg",
+     "alt": "A high wetland with blue pools and golden grass below bare hills"
+    },
+    {
+     "src": "/images/gallery/ladakh-mani-stones.jpg",
+     "alt": "Carved prayer stones on a wall, with mountains behind"
+    },
+    {
+     "src": "/images/gallery/leh-hilltop-monastery.jpg",
+     "alt": "White monastery buildings stacked on a rocky hill, with chortens in front"
+    }
+   ],
+   "highlights": [
+    "Tso Kar and its birds",
+    "Nomads and their herds in Changthang",
+    "Kyamayuri La, about 5,410 m",
+    "First view of Tso Moriri from the last pass",
+    "Evening on the lakeshore at Korzok",
+    "Puga hot springs on the drive back"
+   ],
+   "itinerary": [
+    {
+     "title": "Arrive in Leh and rest",
+     "text": "A full day of rest after the flight, so your body can get used to the height.\nIn the evening, a short walk to Leh market if you feel well.\nNight in Leh"
+    },
+    {
+     "title": "Monasteries of lower Ladakh",
+     "text": "Drive to Lamayuru, known for its old monastery and the moon-like land around it.\nOn the way back, stop at Alchi for its old wall paintings and at Likir for the large statue of the future Buddha.\nReturn to Leh.\nNight in Leh"
+    },
+    {
+     "title": "Drive to Rumtse and walk to Mandalchan",
+     "text": "Drive about 2 hours to Rumtse, where the trek starts.\nWalk 4 to 5 hours, climbing gradually over Kyamar La, about 4,800 m.\nNight in camp at Mandalchan"
+    },
+    {
+     "title": "Mandalchan to Shabuk",
+     "text": "About 4 to 5 hours of walking.\nCross Mandalchan La, about 4,805 m, and Shabuk La, about 4,870 m.\nWith luck, meet nomads with their sheep, goats and yaks at Tasaling.\nNight in camp at Shabuk"
+    },
+    {
+     "title": "Shabuk to Nuruchen by Tso Kar",
+     "text": "About 6 hours of walking, long but without a big pass.\nWalk near Tso Kar lake, where black-necked cranes, marmots and pikas may be seen.\nNight in camp at Nuruchen"
+    },
+    {
+     "title": "Nuruchen to Rachungkaru",
+     "text": "About 6 hours of walking over Horlakongka La, about 4,900 m.\nOpen country, with a chance to meet nomad families.\nNight in camp at Rachungkaru"
+    },
+    {
+     "title": "Rachungkaru to Gama Sumdo",
+     "text": "About 5 to 6 hours of walking.\nCross Kyamayuri La, about 5,410 m, with wide views from the top.\nNight in camp at Gama Sumdo"
+    },
+    {
+     "title": "Over the last pass to Korzok on Tso Moriri",
+     "text": "About 5 hours of walking.\nCross Yalung Nyaulung La, about 5,450 m, and see the great blue lake below.\nThe trek ends at Korzok, with the evening free for photographs by the lake.\nNight in camp by Tso Moriri"
+    },
+    {
+     "title": "Drive from Korzok to Leh",
+     "text": "Drive back through Sumdo, the Puga hot springs and Mahe bridge.\nNight in Leh"
+    },
+    {
+     "title": "Fly home from Leh",
+     "text": "Transfer to Leh airport for your flight to Delhi."
+    }
+   ],
+   "sortOrder": 3,
+   "status": "PUBLISHED",
+   "seoTitle": null,
+   "seoDescription": null,
+   "canonicalUrl": null,
+   "createdAt": "2026-12-31T06:00:00.000Z",
+   "updatedAt": "2026-12-31T06:00:00.000Z"
+  },
+  {
+   "id": 13,
+   "name": "Phayang to Hunder Trek",
+   "slug": "phayang-hunder-trek",
+   "destinationId": 4,
+   "location": "Leh to Nubra valley",
+   "difficulty": null,
+   "duration": "9 days",
+   "distance": null,
+   "bestSeason": null,
+   "shortDescription": "Walk from the Indus valley over Lasermo La into Nubra, ending at the sand dunes of Hunder.",
+   "overview": "This trek goes on foot from Phayang, near Leh, to Hunder in the Nubra valley. The key day crosses Lasermo La, about 5,200 m, on a rocky trail. After the pass the path drops through flowers and pastures to the dunes of Hunder.\n\nThe pass day is hard and long. Tell us about your experience at height before you choose this route.",
+   "image": "/images/gallery/nubra-diskit-chortens.jpg",
+   "imageAlt": "Blue, white and yellow chortens at Diskit above the wide Nubra valley",
+   "gallery": [
+    {
+     "src": "/images/gallery/leh-stok-range-sunrise.jpg",
+     "alt": "Sunrise on the snowy Stok range between two bare poplar trees"
+    },
+    {
+     "src": "/images/gallery/ladakh-prayer-flags-snow.jpg",
+     "alt": "Two lines of colourful prayer flags in front of a pale mountain"
+    },
+    {
+     "src": "/images/gallery/leh-indus-valley-flags.jpg",
+     "alt": "Prayer flags above the green fields of the Indus valley"
+    }
+   ],
+   "highlights": [
+    "Phayang monastery on its hill",
+    "Lasermo La, about 5,200 m",
+    "Flowers and pastures on the Nubra side",
+    "Sand dunes and two-humped camels at Hunder",
+    "Diskit monastery and the large Maitreya Buddha",
+    "Drive over Khardung La"
+   ],
+   "itinerary": [
+    {
+     "title": "Arrive in Leh and rest",
+     "text": "A full day of rest after the flight, so your body can get used to the height.\nIn the evening, a short walk to Leh market if you feel well.\nNight in Leh"
+    },
+    {
+     "title": "Shey, Thiksey, Hemis and Matho",
+     "text": "Visit Shey Palace and the monasteries of Thiksey, Hemis and Matho.\nIn the evening, time for Leh market.\nNight in Leh"
+    },
+    {
+     "title": "Phayang to Phayang Phu, about 4,050 m",
+     "text": "Drive to Phayang and visit the monastery on its hill.\nWalk 3 to 4 hours to Phayang Phu, the pasture where village families keep their cattle.\nNight in camp at Phayang Phu"
+    },
+    {
+     "title": "Phayang Phu to Lasermo base camp",
+     "text": "About 3 to 4 hours of walking.\nA short, gradual climb, kept short to save strength for the pass.\nNight in camp"
+    },
+    {
+     "title": "Over Lasermo La, about 5,200 m",
+     "text": "About 6 hours of walking, with an early start.\nA hard, long day on a rocky trail, with flowers on the way and snowy mountains all around from the pass.\nGo down slowly to the camp on the Nubra side.\nNight in camp"
+    },
+    {
+     "title": "Down to Hunder Dok, about 4,200 m",
+     "text": "About 4 to 5 hours of walking.\nPass flowers, the stone huts of herders and perhaps their yaks.\nNight in camp at Hunder Dok"
+    },
+    {
+     "title": "Hunder Dok to Hunder",
+     "text": "About 4 to 5 hours of walking.\nPass two small villages and cross a long bridge.\nReach Hunder, known for its sand dunes and two-humped Bactrian camels.\nNight in camp at Hunder"
+    },
+    {
+     "title": "Drive from Hunder to Leh",
+     "text": "Stop at Diskit, the largest monastery in Nubra, and the large Maitreya Buddha beside it.\nDrive over Khardung La, one of the highest road passes in Ladakh.\nRest in Leh, or visit the market in the evening.\nNight in Leh"
+    },
+    {
+     "title": "Fly home from Leh",
+     "text": "Transfer to Leh airport for your flight to Delhi."
+    }
+   ],
+   "sortOrder": 4,
+   "status": "PUBLISHED",
+   "seoTitle": null,
+   "seoDescription": null,
+   "canonicalUrl": null,
+   "createdAt": "2026-12-31T06:00:00.000Z",
+   "updatedAt": "2026-12-31T06:00:00.000Z"
+  },
+  {
+   "id": 14,
+   "name": "Kanji to Photoksar Trek via Lingshed",
+   "slug": "kanji-photoksar-lingshed-trek",
+   "destinationId": 1,
+   "location": "Zanskar range, Ladakh",
+   "difficulty": null,
+   "duration": "12 days",
+   "distance": null,
+   "bestSeason": null,
+   "shortDescription": "Twelve days over Kanji La and Singge La, through Dibling and Lingshed, on the old paths of the Zanskar range.",
+   "overview": "This route goes deep into the Zanskar range, from Kanji to the remote villages of Dibling and Lingshed and out through Photoksar. It crosses a series of high passes, among them Kanji La and Singge La.\n\nThere are long days, rocky ground and river crossings, so it suits walkers who already know multi-day treks.",
+   "image": "/images/gallery/zanskar-gorge-trail.jpg",
+   "imageAlt": "A trail above a river in a steep mountain gorge in autumn",
+   "gallery": [
+    {
+     "src": "/images/gallery/zanskar-sun-rays.jpg",
+     "alt": "Rays of light behind a dark line of mountain peaks"
+    },
+    {
+     "src": "/images/gallery/zanskar-village-yaks.jpg",
+     "alt": "Mud-brick houses of a mountain village with yaks in the lanes"
+    },
+    {
+     "src": "/images/gallery/zanskar-turquoise-gorge.jpg",
+     "alt": "A turquoise river in a deep gorge between brown mountains"
+    },
+    {
+     "src": "/images/gallery/ladakh-mani-stones.jpg",
+     "alt": "Carved prayer stones on a wall, with mountains behind"
+    }
+   ],
+   "highlights": [
+    "Views of Nun and Kun from Kanji La",
+    "Remote village of Dibling",
+    "Lingshed and its monastery",
+    "Singge La, among the high points of the route",
+    "Villages above the Zanskar river",
+    "Alchi monastery on the way back"
+   ],
+   "itinerary": [
+    {
+     "title": "Arrive in Leh and rest",
+     "text": "A full day of rest after the flight, so your body can get used to the height.\nIn the evening, a short walk to Leh market if you feel well.\nNight in Leh"
+    },
+    {
+     "title": "Drive from Leh to Kanji, about 3,800 m",
+     "text": "About 6 hours by road, 163 km, passing Basgo, Likir and Lamayuru.\nKanji is a small village and the starting point for Kanji La and the Shilakong gorge.\nNight in camp at Kanji"
+    },
+    {
+     "title": "Kanji to Kanji La base, about 4,300 m",
+     "text": "About 6 hours of walking.\nWalk through Kanji village and climb slowly to the camp below the pass.\nNight in camp"
+    },
+    {
+     "title": "Over Kanji La to the Pigdon La side",
+     "text": "About 7 hours of walking.\nClimb to Kanji La, more than 5,100 m high, with wide views of the mountain ranges and the twin peaks of Nun and Kun.\nWalk down along the river on the other side.\nNight in camp"
+    },
+    {
+     "title": "Walk to Pigdon La base, about 4,500 m",
+     "text": "About 4 hours of walking.\nA shorter day, with the afternoon free to rest at camp.\nNight in camp"
+    },
+    {
+     "title": "Over Pigdon La to Dibling",
+     "text": "About 7 hours of walking.\nClimb over rock, and some snow, to Pigdon La at about 5,030 m, with the snowy Zanskar range all around.\nZigzag down past bushes and trees to Dibling, a village of 10 to 15 houses.\nNight in camp at Dibling"
+    },
+    {
+     "title": "Dibling to Barmi La base, about 3,860 m",
+     "text": "About 8 hours of walking, so we start early.\nA long day on rocky ground with river crossings, down to Lingshed Sumdo at about 3,600 m.\nMeet the Oma Chu, which means milk water, and walk on to the camp below Barmi La.\nNight in camp"
+    },
+    {
+     "title": "Over Barmi La to Lingshed, about 3,900 m",
+     "text": "About 6 to 7 hours of walking.\nClimb to Barmi La at about 4,690 m, with a first view of Lingshed and the way towards Zanskar.\nWalk down to the fields and the monastery of Lingshed.\nNight in camp at Lingshed"
+    },
+    {
+     "title": "Lingshed to Gongma or Skiumpata",
+     "text": "About 3 hours of walking over Murgum La, about 4,370 m.\nOpen, almost flat land that can feel like the moon.\nExplore the small village in the evening.\nNight in camp"
+    },
+    {
+     "title": "Over Kupa La and Singge La",
+     "text": "About 6 to 7 hours of walking.\nClimb over Kupa La, about 4,430 m, with a view towards Yulchung and Nerak near the Zanskar river.\nContinue to Singge La, the highest pass on this part of the route, then walk less than an hour down to camp.\nNight in camp below Singge La"
+    },
+    {
+     "title": "Singge La base to Photoksar, about 4,150 m",
+     "text": "About 4 hours of walking.\nAn easier day with one small pass, Bumiktse La, and the last night in the mountains.\nNight in camp at Photoksar"
+    },
+    {
+     "title": "Drive from Photoksar to Leh",
+     "text": "Drive over Sirsir La and through Wanla village.\nStop at Alchi monastery, then rest in Leh.\nNight in Leh"
+    }
+   ],
+   "sortOrder": 5,
+   "status": "PUBLISHED",
+   "seoTitle": null,
+   "seoDescription": null,
+   "canonicalUrl": null,
+   "createdAt": "2026-12-31T06:00:00.000Z",
+   "updatedAt": "2026-12-31T06:00:00.000Z"
+  },
+  {
+   "id": 15,
+   "name": "Kharnak Valley Trek",
+   "slug": "kharnak-valley-trek",
+   "destinationId": 3,
+   "location": "Markha and Kharnak, Ladakh",
+   "difficulty": null,
+   "duration": "12 days",
+   "distance": null,
+   "bestSeason": null,
+   "shortDescription": "Twelve days from the Markha valley into Kharnak, the land of nomads, ending on the plains of Changthang.",
+   "overview": "The trek begins beside the Markha river and then leaves the well-known path for the Kharnak valley. You pass an old palace ruin, the winter village of Dat and the camps of nomad families, and finish on the open land at Zara.",
+   "image": "/images/gallery/ladakh-trekkers-autumn.jpg",
+   "imageAlt": "Two trekkers on a mountain trail in autumn colours",
+   "gallery": [
+    {
+     "src": "/images/gallery/zanskar-yaks-snowy-range.jpg",
+     "alt": "Yaks grazing on a plain below a long range of snowy mountains"
+    },
+    {
+     "src": "/images/gallery/ladakh-high-wetland.jpg",
+     "alt": "A high wetland with blue pools and golden grass below bare hills"
+    },
+    {
+     "src": "/images/gallery/ladakh-wildlife-autumn-slope.jpg",
+     "alt": "A herd of wild horned animals grazing on a red and gold autumn slope"
+    },
+    {
+     "src": "/images/gallery/ladakh-three-chortens.jpg",
+     "alt": "Three old white chortens against a deep blue sky"
+    },
+    {
+     "src": "/images/gallery/zanskar-threshing-chorten.jpg",
+     "alt": "Yaks threshing grain beside a white chorten"
+    }
+   ],
+   "highlights": [
+    "Villages of the Markha valley",
+    "Zalung Karpo La, more than 5,100 m high",
+    "Ruins of the old Kharnak palace",
+    "Dat and its small monastery",
+    "Stone wall on Yar La",
+    "Nomad camps in Changthang"
+   ],
+   "itinerary": [
+    {
+     "title": "Arrive in Leh and rest",
+     "text": "A full day of rest after the flight, so your body can get used to the height.\nIn the evening, a short walk to Leh market if you feel well.\nNight in Leh"
+    },
+    {
+     "title": "Monasteries of lower Ladakh",
+     "text": "Drive to Lamayuru, known for its old monastery and the moon-like land around it.\nOn the way back, stop at Alchi for its old wall paintings and at Likir for the large statue of the future Buddha.\nReturn to Leh.\nNight in Leh"
+    },
+    {
+     "title": "Drive to Chilling and walk to Sku",
+     "text": "Drive 2 to 3 hours along the Indus and Zanskar rivers to the bridge at Chilling.\nWalk 2 to 3 hours to Sku through Kaya. A short first day.\nNight in camp at Sku"
+    },
+    {
+     "title": "Sku to Markha",
+     "text": "About 5 to 6 hours of walking beside the Markha river.\nCross the river on foot. The water is lower before noon.\nVisit the small monastery on the hill above the old houses of Markha.\nNight in camp at Markha"
+    },
+    {
+     "title": "Markha to Hankar",
+     "text": "About 4 to 5 hours of walking.\nPass many small villages at river level, with a chance to see blue sheep.\nNight in camp at Hankar"
+    },
+    {
+     "title": "Hankar to Yakrupal",
+     "text": "About 5 to 6 hours of walking.\nAt the junction, leave the way to Nimaling and turn right towards Kharnak.\nFollow the Langtang river up a narrow valley. It is cooler here.\nNight in camp at Yakrupal"
+    },
+    {
+     "title": "Over Zalung Karpo La to Tsokra, about 4,200 m",
+     "text": "About 6 hours of walking.\nClimb gradually to Zalung Karpo La, more than 5,100 m high.\nWalk down into the Kharnak valley and see the ruins of its old palace.\nNight in camp at Tsokra"
+    },
+    {
+     "title": "Tsokra to Dat",
+     "text": "An easy day beside a stream, past many trees.\nDat is the winter home of the Kharnak people, who move to other pastures in summer.\nVisit the small monastery in the evening.\nNight in camp at Dat"
+    },
+    {
+     "title": "Dat to Lungmoche over Yar La",
+     "text": "Walk across a wide, flat plain to Yar La, about 4,900 m.\nLook for the long stone wall on the pass. Cattle walk along it when the snow lies deep.\nNight in camp at Lungmoche"
+    },
+    {
+     "title": "Lungmoche to Zara, about 4,600 m",
+     "text": "About 5 hours of walking, with no pass to cross.\nSee the black tents of nomad families and the open hills of Changthang.\nPass Yagang, a main place of the Kharnak people. The trek ends at Zara.\nNight in camp at Zara"
+    },
+    {
+     "title": "Drive back to Leh over Tanglang La",
+     "text": "Stop at the top of Tanglang La, more than 5,200 m high, for the view.\nDrive on to Leh.\nNight in Leh"
+    },
+    {
+     "title": "Fly home from Leh",
+     "text": "Transfer to Leh airport for your flight to Delhi."
+    }
+   ],
+   "sortOrder": 6,
+   "status": "PUBLISHED",
+   "seoTitle": null,
+   "seoDescription": null,
+   "canonicalUrl": null,
+   "createdAt": "2026-12-31T06:00:00.000Z",
+   "updatedAt": "2026-12-31T06:00:00.000Z"
+  },
+  {
+   "id": 16,
+   "name": "Shang Sumdo to Sku Trek via Stok La and Ganda La",
+   "slug": "shang-sumdo-sku-trek",
+   "destinationId": 3,
+   "location": "Stok range and Rumbak, Ladakh",
+   "difficulty": null,
+   "duration": "10 days",
+   "distance": null,
+   "bestSeason": null,
+   "shortDescription": "Ten days behind the Stok range, over four passes from Shang Sumdo to Rumbak and Sku.",
+   "overview": "This trek runs along the back of the Stok range, close to Leh but away from the road. It crosses Shang La, Matho La, Stok La and Ganda La, with views of Matho Kangri and Stok Kangri.\n\nThe summit of Stok Kangri is closed to climbers, so the route passes below the peak and does not climb it.",
+   "image": "/images/gallery/leh-stok-range-clouds.jpg",
+   "imageAlt": "Snowy peaks of the Stok range under clouds, above brown hills",
+   "gallery": [
+    {
+     "src": "/images/gallery/leh-stok-range-sunrise.jpg",
+     "alt": "Sunrise on the snowy Stok range between two bare poplar trees"
+    },
+    {
+     "src": "/images/gallery/ladakh-wildlife-autumn-slope.jpg",
+     "alt": "A herd of wild horned animals grazing on a red and gold autumn slope"
+    },
+    {
+     "src": "/images/gallery/leh-thiksey-monastery.jpg",
+     "alt": "Thiksey monastery covering a hillside in soft winter light"
+    }
+   ],
+   "highlights": [
+    "Four high passes, one after another",
+    "Views of Stok Kangri and Matho Kangri",
+    "Meadows with yaks and herders",
+    "Rumbak, known for snow leopards",
+    "Yurutse, a village with a single house",
+    "Drive back beside the Zanskar river"
+   ],
+   "itinerary": [
+    {
+     "title": "Arrive in Leh and rest",
+     "text": "A full day of rest after the flight, so your body can get used to the height.\nIn the evening, a short walk to Leh market if you feel well.\nNight in Leh"
+    },
+    {
+     "title": "Lamayuru and Alchi",
+     "text": "Visit Lamayuru monastery and the unusual land around it.\nSee the old art of Alchi monastery, then return to Leh.\nNight in Leh"
+    },
+    {
+     "title": "Drive to Shang Sumdo",
+     "text": "Stop at Shey Palace and Thiksey monastery, both on hilltops with wide views of the valley.\nVisit Hemis, the largest monastery in Ladakh, and drive on to Shang Sumdo.\nNight in camp at Shang Sumdo"
+    },
+    {
+     "title": "Shang Sumdo to Shang Phu, about 4,250 m",
+     "text": "About 5 to 6 hours of walking, with ponies to carry the bags.\nClimb gradually past wheat and barley fields, following the Shang river to the herders’ pastures.\nNight in camp at Shang Phu"
+    },
+    {
+     "title": "Over Shang La to Gangpoche, about 4,150 m",
+     "text": "About 5 to 6 hours of walking.\nZigzag up to Shang La, about 4,940 m, with the wall of Matho Kangri behind it.\nThis is the home of marmots, golden eagles and snow leopards.\nNight in camp at Gangpoche"
+    },
+    {
+     "title": "Over Matho La to Mankarmo, about 4,380 m",
+     "text": "About 5 to 6 hours of walking.\nCross meadows and grassy slopes to Matho La, about 4,900 m, with Stok Kangri close by.\nWalk about 3 km down to Mankarmo.\nNight in camp at Mankarmo"
+    },
+    {
+     "title": "Over Stok La to Rumbak",
+     "text": "About 5 to 6 hours of walking.\nFollow a beautiful valley below Stok Kangri and cross Stok La, about 4,800 m.\nThe path then goes down to Rumbak.\nNight in camp at Rumbak"
+    },
+    {
+     "title": "Over Ganda La",
+     "text": "About 6 hours of walking.\nPass Yurutse and climb slowly to Ganda La, about 4,800 m. Marmots, hares and ibex may be seen.\nWalk about an hour down to the last camp.\nNight in camp"
+    },
+    {
+     "title": "Down to Sku and drive to Leh",
+     "text": "About 3 to 4 hours of easy walking through Shingo and a narrow valley.\nThe trek ends at Sku. Drive back through Chilling, beside the Zanskar river.\nNight in Leh"
+    },
+    {
+     "title": "Fly home from Leh",
+     "text": "Transfer to Leh airport for your flight to Delhi."
+    }
+   ],
+   "sortOrder": 7,
+   "status": "PUBLISHED",
+   "seoTitle": null,
+   "seoDescription": null,
+   "canonicalUrl": null,
+   "createdAt": "2026-12-31T06:00:00.000Z",
+   "updatedAt": "2026-12-31T06:00:00.000Z"
+  },
+  {
+   "id": 17,
+   "name": "Markha Valley and Stok Kangri Base Camp Trek",
+   "slug": "markha-valley-stok-kangri-base-camp-trek",
+   "destinationId": 3,
+   "location": "Markha valley and Stok range, Ladakh",
+   "difficulty": null,
+   "duration": "12 days",
+   "distance": null,
+   "bestSeason": null,
+   "shortDescription": "Twelve days joining the Markha valley with the passes behind Stok Kangri, down to Stok village.",
+   "overview": "This longer walk joins two routes. It first follows the Markha valley and crosses Kongmaru La, then turns west over Shang La and Matho La to Mankarmo, the first base camp of Stok Kangri, and ends at Stok village.\n\nThe summit of Stok Kangri is closed to climbers at present, so this trek goes only as far as the base camp.",
+   "image": "/images/gallery/leh-stok-range-sunrise.jpg",
+   "imageAlt": "Sunrise on the snowy Stok range between two bare poplar trees",
+   "gallery": [
+    {
+     "src": "/images/gallery/ladakh-trekkers-autumn.jpg",
+     "alt": "Two trekkers on a mountain trail in autumn colours"
+    },
+    {
+     "src": "/images/gallery/leh-stok-range-clouds.jpg",
+     "alt": "Snowy peaks of the Stok range under clouds, above brown hills"
+    },
+    {
+     "src": "/images/gallery/ladakh-prayer-flags-snow.jpg",
+     "alt": "Two lines of colourful prayer flags in front of a pale mountain"
+    },
+    {
+     "src": "/images/gallery/ladakh-chorten-stone-walls.jpg",
+     "alt": "A white and gold chorten seen between old stone walls"
+    }
+   ],
+   "highlights": [
+    "Markha village and monastery",
+    "High pasture of Nimaling",
+    "Kongmaru La, more than 5,000 m high",
+    "Full view of Stok Kangri from Matho La",
+    "Mankarmo, first base camp of Stok Kangri",
+    "Finish at Stok village, close to Leh"
+   ],
+   "itinerary": [
+    {
+     "title": "Arrive in Leh and rest",
+     "text": "A full day of rest after the flight, so your body can get used to the height.\nIn the evening, a short walk to Leh market if you feel well.\nNight in Leh"
+    },
+    {
+     "title": "Shey, Thiksey and Hemis",
+     "text": "See the large Buddha at Shey Palace and the statue of the future Buddha at Thiksey.\nVisit Hemis, the largest monastery in Ladakh, and return to Leh.\nNight in Leh"
+    },
+    {
+     "title": "Drive to Chilling and walk to Sku",
+     "text": "Drive 2 to 3 hours along the Indus and Zanskar rivers to the bridge at Chilling.\nWalk 2 to 3 hours to Sku through Kaya. A short first day.\nNight in camp at Sku"
+    },
+    {
+     "title": "Sku to Markha",
+     "text": "About 5 to 6 hours of walking beside the Markha river.\nCross the river on foot. The water is lower before noon.\nVisit the small monastery on the hill above the old houses of Markha.\nNight in camp at Markha"
+    },
+    {
+     "title": "Markha to Hankar",
+     "text": "About 4 to 5 hours of walking.\nPass many small villages at river level, with a chance to see blue sheep.\nNight in camp at Hankar"
+    },
+    {
+     "title": "Hankar to Nimaling, about 4,700 m",
+     "text": "About 4 hours of walking.\nPass the old palace ruins of Hankar and climb slowly past mountains of many colours.\nSee Kang Yatse peak. Marmots, pikas and woolly hares live here.\nNight in camp at Nimaling"
+    },
+    {
+     "title": "Over Kongmaru La to Chokdo",
+     "text": "About 5 hours of walking.\nClimb to Kongmaru La, the highest pass of this trek, more than 5,000 m high.\nA long way down past Lartse and Chuskurmo to Chokdo.\nNight in camp at Chokdo"
+    },
+    {
+     "title": "Chokdo to Shang Phu",
+     "text": "About 5 hours of walking.\nTurn west towards Stok Kangri, beside small rivers for most of the day.\nCross Gyuncho La, about 3,980 m.\nNight in camp at Shang Phu"
+    },
+    {
+     "title": "Over Shang La to Gangpoche",
+     "text": "About 5 hours of walking.\nCross the small rivers of the valley and climb to Shang La.\nWalk gradually down to Gangpoche.\nNight in camp at Gangpoche"
+    },
+    {
+     "title": "Over Matho La to Mankarmo",
+     "text": "About 4 to 5 hours of walking.\nClimb to Matho La, about 4,900 m, for a full view of Stok Kangri.\nWalk down to Mankarmo, the first base camp of the peak.\nNight in camp at Mankarmo"
+    },
+    {
+     "title": "Down to Stok village and Leh",
+     "text": "Follow the river down a rocky path to Stok village, where the car waits.\nDrive to Leh, with time for the market in the evening.\nNight in Leh"
+    },
+    {
+     "title": "Fly home from Leh",
+     "text": "Transfer to Leh airport for your flight to Delhi."
+    }
+   ],
+   "sortOrder": 8,
+   "status": "PUBLISHED",
+   "seoTitle": null,
+   "seoDescription": null,
+   "canonicalUrl": null,
+   "createdAt": "2026-12-31T06:00:00.000Z",
+   "updatedAt": "2026-12-31T06:00:00.000Z"
+  },
+  {
+   "id": 18,
+   "name": "Saboo to Khalsar Trek",
+   "slug": "saboo-khalsar-trek",
+   "destinationId": 4,
+   "location": "Leh to Nubra valley",
+   "difficulty": null,
+   "duration": "7 days",
+   "distance": null,
+   "bestSeason": null,
+   "shortDescription": "A shorter trek from Saboo, near Leh, over Digar La to the Shyok river and Nubra.",
+   "overview": "In seven days this trek goes from Saboo over Digar La, about 5,250 m, to the Shyok river and the Nubra valley. The hardest day is the pass. After it, the route goes down to lower and warmer villages.\n\nThe walk starts on the first day of this plan. Rest in Leh for at least two days before it begins. We can add those days for you.",
+   "image": "/images/gallery/leh-indus-valley-flags.jpg",
+   "imageAlt": "Prayer flags above the green fields of the Indus valley",
+   "gallery": [
+    {
+     "src": "/images/gallery/nubra-diskit-chortens.jpg",
+     "alt": "Blue, white and yellow chortens at Diskit above the wide Nubra valley"
+    },
+    {
+     "src": "/images/gallery/ladakh-snowy-pass.jpg",
+     "alt": "A traveller waving beside a stone pile and prayer flags on a snowy pass"
+    }
+   ],
+   "highlights": [
+    "Digar La, about 5,250 m",
+    "Prayer flags on the pass",
+    "Digar village",
+    "Walk beside the Shyok river",
+    "Diskit monastery and the large Maitreya Buddha",
+    "Drive over Khardung La"
+   ],
+   "itinerary": [
+    {
+     "title": "Leh to Saboo and Digar La base",
+     "text": "Drive to Saboo and walk 4 to 5 hours.\nPass Saboo Phu, where the village grazes its cattle, and climb gradually to camp.\nNight in camp"
+    },
+    {
+     "title": "Over Digar La to Chumik Yogma, about 4,620 m",
+     "text": "About 7 hours of walking, with an early start.\nCross Digar La, about 5,250 m, with views of many high ranges, and add your prayer flags at the top.\nThe path down is rough, so we take it slowly.\nNight in camp at Chumik Yogma"
+    },
+    {
+     "title": "Down to Digar village",
+     "text": "About 3 to 4 hours of walking.\nAn easier day, going down to a lower height.\nNight in camp at Digar"
+    },
+    {
+     "title": "Digar to Rongjuk, about 3,105 m",
+     "text": "About 5 to 6 hours of walking towards Nubra.\nNo pass today, and little up and down.\nNight in camp at Rongjuk"
+    },
+    {
+     "title": "Rongjuk to Khalsar and Diskit",
+     "text": "About 4 hours of walking beside the Shyok river, past Khalsar village.\nThe trek ends at the road junction for Diskit and Sumur.\nDrive to Diskit to see the monastery and the large Maitreya Buddha.\nNight in Diskit"
+    },
+    {
+     "title": "Drive from Diskit to Leh",
+     "text": "Drive over Khardung La, one of the highest road passes in Ladakh.\nRest in Leh, or visit the market in the evening.\nNight in Leh"
+    },
+    {
+     "title": "Fly home from Leh",
+     "text": "Transfer to Leh airport for your flight to Delhi."
+    }
+   ],
+   "sortOrder": 9,
+   "status": "PUBLISHED",
+   "seoTitle": null,
+   "seoDescription": null,
+   "canonicalUrl": null,
+   "createdAt": "2026-12-31T06:00:00.000Z",
+   "updatedAt": "2026-12-31T06:00:00.000Z"
+  },
+  {
+   "id": 19,
+   "name": "Rumtse to Tso Moriri Trek via Langyar La",
+   "slug": "rumtse-tso-moriri-langyar-la-trek",
+   "destinationId": 7,
+   "location": "Changthang, Ladakh",
+   "difficulty": null,
+   "duration": "15 days",
+   "distance": null,
+   "bestSeason": null,
+   "shortDescription": "The longer way to Tso Moriri: fifteen days through quiet valleys west of the lake, then along its shore.",
+   "overview": "This route begins like our shorter trek to Tso Moriri and then turns away over Langyar La, into quiet valleys west of the lake. It reaches the water near Kyagdam and follows the shore for a full day to Korzok.",
+   "image": "/images/gallery/ladakh-high-wetland.jpg",
+   "imageAlt": "A high wetland with blue pools and golden grass below bare hills",
+   "gallery": [
+    {
+     "src": "/images/gallery/tso-moriri-korzok.jpg",
+     "alt": "Blue water of Tso Moriri with Korzok village below a brown mountain"
+    },
+    {
+     "src": "/images/gallery/zanskar-yaks-snowy-range.jpg",
+     "alt": "Yaks grazing on a plain below a long range of snowy mountains"
+    }
+   ],
+   "highlights": [
+    "Tso Kar and its birds",
+    "Kyamayuri La, about 5,410 m",
+    "Quiet valleys beyond Langyar La",
+    "A full day beside Tso Moriri",
+    "Nomads and their herds",
+    "Rest day in Leh at the end"
+   ],
+   "itinerary": [
+    {
+     "title": "Arrive in Leh and rest",
+     "text": "A full day of rest after the flight, so your body can get used to the height.\nIn the evening, a short walk to Leh market if you feel well.\nNight in Leh"
+    },
+    {
+     "title": "Monasteries of lower Ladakh",
+     "text": "Drive to Lamayuru, known for its old monastery and the moon-like land around it.\nOn the way back, stop at Alchi for its old wall paintings and at Likir for the large statue of the future Buddha.\nReturn to Leh.\nNight in Leh"
+    },
+    {
+     "title": "Drive to Rumtse and walk to Mandalchan",
+     "text": "Drive about 2 hours to Rumtse, where the trek starts.\nWalk 4 to 5 hours, climbing gradually over Kyamar La, about 4,800 m.\nNight in camp at Mandalchan"
+    },
+    {
+     "title": "Mandalchan to Shabuk",
+     "text": "About 4 to 5 hours of walking.\nCross Mandalchan La, about 4,805 m, and Shabuk La, about 4,870 m.\nWith luck, meet nomads with their sheep, goats and yaks at Tasaling.\nNight in camp at Shabuk"
+    },
+    {
+     "title": "Shabuk to Nuruchen by Tso Kar",
+     "text": "About 6 hours of walking, long but without a big pass.\nWalk near Tso Kar lake, where black-necked cranes, marmots and pikas may be seen.\nNight in camp at Nuruchen"
+    },
+    {
+     "title": "Nuruchen to Rachungkaru",
+     "text": "About 6 hours of walking over Horlakongka La, about 4,900 m.\nOpen country, with a chance to meet nomad families.\nNight in camp at Rachungkaru"
+    },
+    {
+     "title": "Rachungkaru to Gama Sumdo",
+     "text": "About 5 to 6 hours of walking.\nCross Kyamayuri La, about 5,410 m, with wide views from the top.\nNight in camp at Gama Sumdo"
+    },
+    {
+     "title": "Over Langyar La to Langyar",
+     "text": "About 6 hours of walking, towards the west side of Tso Moriri.\nAt Langyar, see the river that flows to Pang on the road between Leh and Manali.\nNight in camp at Langyar"
+    },
+    {
+     "title": "Langyar to Thargang",
+     "text": "About 4 to 5 hours of easy walking.\nFlat ground with short ups and downs, in the quiet of a high valley.\nNight in camp at Thargang"
+    },
+    {
+     "title": "Thargang to Lato Gongma",
+     "text": "About 4 to 5 hours of walking over Manechan La, about 4,780 m.\nFollow the river that flows into Tso Moriri.\nNight in camp at Lato Gongma"
+    },
+    {
+     "title": "Lato Gongma to Kyagdam",
+     "text": "The first view of Tso Moriri. The lake is bluest under a clear sky.\nNight in camp at Kyagdam"
+    },
+    {
+     "title": "Along the lake to Korzok",
+     "text": "About 4 to 5 hours of walking beside Tso Moriri.\nYou may meet nomads on the way. The trek ends at Korzok.\nNight in camp at Korzok"
+    },
+    {
+     "title": "Drive from Korzok to Leh",
+     "text": "Drive back through Sumdo, the Puga hot springs and Mahe bridge.\nNight in Leh"
+    },
+    {
+     "title": "Rest day in Leh",
+     "text": "A free day to rest or visit places near Leh.\nNight in Leh"
+    },
+    {
+     "title": "Fly home from Leh",
+     "text": "Transfer to Leh airport for your flight to Delhi."
+    }
+   ],
+   "sortOrder": 10,
+   "status": "PUBLISHED",
+   "seoTitle": null,
+   "seoDescription": null,
+   "canonicalUrl": null,
+   "createdAt": "2026-12-31T06:00:00.000Z",
+   "updatedAt": "2026-12-31T06:00:00.000Z"
+  },
+  {
+   "id": 20,
+   "name": "Junglam to Padum Trek via Kharnak",
+   "slug": "junglam-padum-kharnak-trek",
+   "destinationId": 1,
+   "location": "Kharnak and Zanskar",
+   "difficulty": null,
+   "duration": "14 days",
+   "distance": null,
+   "bestSeason": null,
+   "shortDescription": "Fourteen days by the Junglam route through Kharnak and narrow gorges into Zanskar, returning by road past Rangdum.",
+   "overview": "This route enters Zanskar on foot. It crosses Kongmaru La, Zalung Karpo La and Charchar La, follows narrow gorges with many river crossings, and comes out in the Zanskar valley at Tsazar.\n\nThe return is by road over Penzi La, past the Drang Drung glacier, Rangdum and Lamayuru.",
+   "image": "/images/gallery/zanskar-turquoise-gorge.jpg",
+   "imageAlt": "A turquoise river in a deep gorge between brown mountains",
+   "gallery": [
+    {
+     "src": "/images/gallery/zanskar-pibiting-stupa.jpg",
+     "alt": "The hilltop stupa of Pibiting above white houses, near Padum in Zanskar"
+    },
+    {
+     "src": "/images/gallery/zanskar-harvested-field.jpg",
+     "alt": "Bundles of cut grain on a field at the end of the day, below dark mountains"
+    },
+    {
+     "src": "/images/gallery/suru-wetland-road.jpg",
+     "alt": "A road curving past a green wetland below grey cliffs"
+    },
+    {
+     "src": "/images/gallery/zanskar-winnowing-grain.jpg",
+     "alt": "Grain and straw thrown into the air at harvest time, with yaks behind"
+    }
+   ],
+   "highlights": [
+    "Three passes above 5,000 m",
+    "Narrow gorges and river crossings",
+    "First view of the Zanskar valley above Tsazar",
+    "Stongdey and Karsha monasteries",
+    "Drang Drung glacier beside Penzi La",
+    "Rangdum and Lamayuru on the way back"
+   ],
+   "itinerary": [
+    {
+     "title": "Arrive in Leh and rest",
+     "text": "A full day of rest after the flight, so your body can get used to the height.\nIn the evening, a short walk to Leh market if you feel well.\nNight in Leh"
+    },
+    {
+     "title": "Monasteries of lower Ladakh",
+     "text": "Drive to Lamayuru, known for its old monastery and the moon-like land around it.\nOn the way back, stop at Alchi for its old wall paintings and at Likir for the large statue of the future Buddha.\nReturn to Leh.\nNight in Leh"
+    },
+    {
+     "title": "Drive to Shang Sumdo",
+     "text": "Stop at Shey Palace and Thiksey monastery, both on hilltops with wide views of the valley.\nVisit Hemis, the largest monastery in Ladakh, and drive on to Shang Sumdo.\nNight in camp at Shang Sumdo"
+    },
+    {
+     "title": "Shang Sumdo to Lartse, about 3,980 m",
+     "text": "About 5 to 6 hours of walking.\nPass Chokdo village and Chuskurmo and enter a new valley.\nA gentle first day, with a few small streams to cross.\nNight in camp at Lartse"
+    },
+    {
+     "title": "Over Kongmaru La to Thochungtse, about 4,120 m",
+     "text": "About 6 hours of walking, with an early start for the pass.\nClimb between coloured mountains to Kongmaru La, more than 5,000 m high. You may see blue sheep on the way.\nSee Kang Yatse peak from the top, then walk down past the pasture of Nimaling to camp.\nNight in camp at Thochungtse"
+    },
+    {
+     "title": "Thochungtse to Yakrupal",
+     "text": "About 5 to 6 hours of walking.\nAt the junction, leave the Markha valley and take the way to Kharnak.\nFollow the Langtang river up a narrow valley. It is cooler here.\nNight in camp at Yakrupal"
+    },
+    {
+     "title": "Over Zalung Karpo La to Tilat Sumdo",
+     "text": "About 7 hours of walking.\nClimb to Zalung Karpo La, more than 5,100 m high, and look over the Kharnak valley.\nFollow the Chang Chu river down, crossing it often.\nNight in camp at Tilat Sumdo"
+    },
+    {
+     "title": "Tilat Sumdo to Charchar La base",
+     "text": "About 6 to 7 hours of walking.\nCross the Chang Chu and enter a narrower valley that leads towards Zanskar, with several river crossings.\nNight in camp"
+    },
+    {
+     "title": "Over Charchar La to Zangla Sumdo, about 3,850 m",
+     "text": "About 7 hours of walking. A tough, long day.\nCross Charchar La, about 5,200 m, with a wide view of the Zanskar range.\nA steep way down to a camp under trees.\nNight in camp at Zangla Sumdo"
+    },
+    {
+     "title": "Zangla Sumdo to Tsazar",
+     "text": "About 4 hours of walking, with several river crossings.\nClimb a small pass for a wide view of the Zanskar valley and walk down to Tsazar.\nNight in camp or homestay at Tsazar"
+    },
+    {
+     "title": "Rest day and the monasteries of Zanskar",
+     "text": "Drive to Stongdey monastery and to Karsha, the largest monastery in Zanskar.\nA short stop in Padum, the main town of the valley.\nReturn to Tsazar.\nNight in camp or homestay at Tsazar"
+    },
+    {
+     "title": "Drive over Penzi La to Sankoo or Kargil",
+     "text": "Stop beside Penzi La, about 4,700 m, to see the Drang Drung glacier. Marmots live here too.\nPass Rangdum village and its monastery.\nNight in Sankoo or Kargil"
+    },
+    {
+     "title": "Drive to Leh",
+     "text": "Cross Namika La and Fotu La and pass Lamayuru.\nNight in Leh"
+    },
+    {
+     "title": "Fly home from Leh",
+     "text": "Transfer to Leh airport for your flight to Delhi."
+    }
+   ],
+   "sortOrder": 11,
+   "status": "PUBLISHED",
+   "seoTitle": null,
+   "seoDescription": null,
+   "canonicalUrl": null,
+   "createdAt": "2026-12-31T06:00:00.000Z",
+   "updatedAt": "2026-12-31T06:00:00.000Z"
+  },
+  {
+   "id": 21,
+   "name": "Shang Sumdo to Zara Trek via Kharnak Valley",
+   "slug": "shang-sumdo-zara-kharnak-trek",
+   "destinationId": 3,
+   "location": "Kharnak and Changthang, Ladakh",
+   "difficulty": null,
+   "duration": "12 days",
+   "distance": null,
+   "bestSeason": null,
+   "shortDescription": "Twelve days over Kongmaru La into the Kharnak valley, ending among the nomad camps of Zara.",
+   "overview": "Starting near Hemis, this trek crosses Kongmaru La early on and turns into the quiet Kharnak valley. It passes the ruins of an old palace, the winter village of Dat and nomad camps on the way to Zara.",
+   "image": "/images/gallery/ladakh-mani-stones.jpg",
+   "imageAlt": "Carved prayer stones on a wall, with mountains behind",
+   "gallery": [
+    {
+     "src": "/images/gallery/zanskar-yaks-snowy-range.jpg",
+     "alt": "Yaks grazing on a plain below a long range of snowy mountains"
+    },
+    {
+     "src": "/images/gallery/ladakh-high-wetland.jpg",
+     "alt": "A high wetland with blue pools and golden grass below bare hills"
+    },
+    {
+     "src": "/images/gallery/leh-thiksey-monastery.jpg",
+     "alt": "Thiksey monastery covering a hillside in soft winter light"
+    },
+    {
+     "src": "/images/gallery/ladakh-trekkers-autumn.jpg",
+     "alt": "Two trekkers on a mountain trail in autumn colours"
+    }
+   ],
+   "highlights": [
+    "Kongmaru La, more than 5,000 m high",
+    "Kang Yatse peak",
+    "Ruins of the old Kharnak palace",
+    "Dat and its small monastery",
+    "Nomad camps in Changthang",
+    "Drive back over Tanglang La"
+   ],
+   "itinerary": [
+    {
+     "title": "Arrive in Leh and rest",
+     "text": "A full day of rest after the flight, so your body can get used to the height.\nIn the evening, a short walk to Leh market if you feel well.\nNight in Leh"
+    },
+    {
+     "title": "Monasteries of lower Ladakh",
+     "text": "Drive to Lamayuru, known for its old monastery and the moon-like land around it.\nOn the way back, stop at Alchi for its old wall paintings and at Likir for the large statue of the future Buddha.\nReturn to Leh.\nNight in Leh"
+    },
+    {
+     "title": "Drive to Shang Sumdo",
+     "text": "Stop at Shey Palace and Thiksey monastery, both on hilltops with wide views of the valley.\nVisit Hemis, the largest monastery in Ladakh, and drive on to Shang Sumdo.\nNight in camp at Shang Sumdo"
+    },
+    {
+     "title": "Shang Sumdo to Lartse, about 3,980 m",
+     "text": "About 5 to 6 hours of walking.\nPass Chokdo village and Chuskurmo and enter a new valley.\nA gentle first day, with a few small streams to cross.\nNight in camp at Lartse"
+    },
+    {
+     "title": "Over Kongmaru La to Thochungtse, about 4,120 m",
+     "text": "About 6 hours of walking, with an early start for the pass.\nClimb between coloured mountains to Kongmaru La, more than 5,000 m high. You may see blue sheep on the way.\nSee Kang Yatse peak from the top, then walk down past the pasture of Nimaling to camp.\nNight in camp at Thochungtse"
+    },
+    {
+     "title": "Thochungtse to Yakrupal",
+     "text": "About 5 to 6 hours of walking.\nAt the junction, leave the Markha valley and take the way to Kharnak.\nFollow the Langtang river up a narrow valley. It is cooler here.\nNight in camp at Yakrupal"
+    },
+    {
+     "title": "Over Zalung Karpo La to Tsokra, about 4,200 m",
+     "text": "About 6 hours of walking.\nClimb gradually to Zalung Karpo La, more than 5,100 m high.\nWalk down into the Kharnak valley and see the ruins of its old palace.\nNight in camp at Tsokra"
+    },
+    {
+     "title": "Tsokra to Dat",
+     "text": "An easy day beside a stream, past many trees.\nDat is the winter home of the Kharnak people, who move to other pastures in summer.\nVisit the small monastery in the evening.\nNight in camp at Dat"
+    },
+    {
+     "title": "Dat to Lungmoche over Yar La",
+     "text": "Walk across a wide, flat plain to Yar La, about 4,900 m.\nLook for the long stone wall on the pass. Cattle walk along it when the snow lies deep.\nNight in camp at Lungmoche"
+    },
+    {
+     "title": "Lungmoche to Zara, about 4,600 m",
+     "text": "About 5 hours of walking, with no pass to cross.\nSee the black tents of nomad families and the open hills of Changthang.\nPass Yagang, a main place of the Kharnak people. The trek ends at Zara.\nNight in camp at Zara"
+    },
+    {
+     "title": "Drive back to Leh over Tanglang La",
+     "text": "Stop at the top of Tanglang La, more than 5,200 m high, for the view.\nDrive on to Leh.\nNight in Leh"
+    },
+    {
+     "title": "Fly home from Leh",
+     "text": "Transfer to Leh airport for your flight to Delhi."
+    }
+   ],
+   "sortOrder": 12,
+   "status": "PUBLISHED",
+   "seoTitle": null,
+   "seoDescription": null,
+   "canonicalUrl": null,
+   "createdAt": "2026-12-31T06:00:00.000Z",
+   "updatedAt": "2026-12-31T06:00:00.000Z"
+  },
+  {
+   "id": 22,
+   "name": "Kanji to Sarchu Trek via Zangla",
+   "slug": "kanji-sarchu-zangla-trek",
+   "destinationId": 1,
+   "location": "Zanskar, Ladakh",
+   "difficulty": null,
+   "duration": "24 days",
+   "distance": null,
+   "bestSeason": null,
+   "shortDescription": "Our longest trek: twenty-four days across Zanskar, from Kanji to Lingshed, Zangla, Shade and the road at Sarchu.",
+   "overview": "This is a full crossing of Zanskar on foot. It goes from Kanji to Lingshed, enters the Zanskar valley near Zangla, and continues through the remote village of Shade and along the Tsarap river to the road at Sarchu.\n\nIt has many passes and river crossings, and long stretches far from any road. Please talk to us early about your experience and dates.",
+   "image": "/images/gallery/zanskar-turquoise-river.jpg",
+   "imageAlt": "A bright turquoise river winding below brown cliffs",
+   "gallery": [
+    {
+     "src": "/images/gallery/zanskar-phugtal-monastery.jpg",
+     "alt": "White chortens in front of the cliff that holds Phugtal cave monastery"
+    },
+    {
+     "src": "/images/gallery/zanskar-village-yaks.jpg",
+     "alt": "Mud-brick houses of a mountain village with yaks in the lanes"
+    },
+    {
+     "src": "/images/gallery/zanskar-pibiting-hill.jpg",
+     "alt": "A long mountain ridge above houses and a hilltop stupa near Padum"
+    },
+    {
+     "src": "/images/gallery/zanskar-threshing-chorten.jpg",
+     "alt": "Yaks threshing grain beside a white chorten"
+    },
+    {
+     "src": "/images/gallery/zanskar-sun-rays.jpg",
+     "alt": "Rays of light behind a dark line of mountain peaks"
+    }
+   ],
+   "highlights": [
+    "A full crossing of Zanskar on foot",
+    "Views of Nun and Kun from Kanji La",
+    "Lingshed and its monastery",
+    "Rest day with Karsha and Stongdey",
+    "Niri La, about 5,150 m",
+    "Remote village of Shade",
+    "Small blue lake near Gotumtala",
+    "Walk beside the Tsarap river"
+   ],
+   "itinerary": [
+    {
+     "title": "Arrive in Leh and rest",
+     "text": "A full day of rest after the flight, so your body can get used to the height.\nIn the evening, a short walk to Leh market if you feel well.\nNight in Leh"
+    },
+    {
+     "title": "Drive from Leh to Kanji, about 3,800 m",
+     "text": "About 6 hours by road, 163 km, passing Basgo, Likir and Lamayuru.\nKanji is a small village and the starting point for Kanji La and the Shilakong gorge.\nNight in camp at Kanji"
+    },
+    {
+     "title": "Kanji to Kanji La base, about 4,300 m",
+     "text": "About 6 hours of walking.\nWalk through Kanji village and climb slowly to the camp below the pass.\nNight in camp"
+    },
+    {
+     "title": "Over Kanji La to the Pigdon La side",
+     "text": "About 7 hours of walking.\nClimb to Kanji La, more than 5,100 m high, with wide views of the mountain ranges and the twin peaks of Nun and Kun.\nWalk down along the river on the other side.\nNight in camp"
+    },
+    {
+     "title": "Walk to Pigdon La base, about 4,500 m",
+     "text": "About 4 hours of walking.\nA shorter day, with the afternoon free to rest at camp.\nNight in camp"
+    },
+    {
+     "title": "Over Pigdon La to Dibling",
+     "text": "About 7 hours of walking.\nClimb over rock, and some snow, to Pigdon La at about 5,030 m, with the snowy Zanskar range all around.\nZigzag down past bushes and trees to Dibling, a village of 10 to 15 houses.\nNight in camp at Dibling"
+    },
+    {
+     "title": "Dibling to Barmi La base, about 3,860 m",
+     "text": "About 8 hours of walking, so we start early.\nA long day on rocky ground with river crossings, down to Lingshed Sumdo at about 3,600 m.\nMeet the Oma Chu, which means milk water, and walk on to the camp below Barmi La.\nNight in camp"
+    },
+    {
+     "title": "Over Barmi La to Lingshed, about 3,900 m",
+     "text": "About 6 to 7 hours of walking.\nClimb to Barmi La at about 4,690 m, with a first view of Lingshed and the way towards Zanskar.\nWalk down to the fields and the monastery of Lingshed.\nNight in camp at Lingshed"
+    },
+    {
+     "title": "Lingshed to Neytse over Hanuma La",
+     "text": "About 6 hours of walking.\nClimb a small pass and then Hanuma La, about 4,800 m. The last part takes about two hours, mostly in shade until noon.\nFollow a stream down to camp.\nNight in camp at Neytse"
+    },
+    {
+     "title": "Neytse to Hanamur over Parfi La",
+     "text": "About 5 to 6 hours of walking.\nWalk down to the Zingchen river and climb Parfi La, the last pass before the Zanskar valley.\nHanamur is the first village of Zanskar on this path, with only a few houses.\nNight in camp at Hanamur"
+    },
+    {
+     "title": "Hanamur to Tsazar through Zangla",
+     "text": "About 5 hours of walking beside the Zanskar river, with no pass.\nPass the villages of Pidmo, Pishu and Zangla.\nNight in camp at Tsazar"
+    },
+    {
+     "title": "Rest day and the monasteries of Zanskar",
+     "text": "Drive to Stongdey monastery and to Karsha, the largest monastery in Zanskar.\nA short stop in Padum, the main town of the valley.\nReturn to Tsazar.\nNight in camp at Tsazar"
+    },
+    {
+     "title": "Tsazar to Tonza over Tsazar La",
+     "text": "About 4 hours of walking.\nStart on flat land and climb to Tsazar La, about 4,120 m, with the Zanskar river winding below.\nOne hour down to camp.\nNight in camp at Tonza"
+    },
+    {
+     "title": "Tonza to Sumdo, about 3,850 m",
+     "text": "About 4 to 5 hours of walking.\nGo down to the stream and follow it to the meeting of the valleys, crossing the water several times. Many willows grow here.\nNight in camp at Sumdo"
+    },
+    {
+     "title": "Sumdo to Kulumtse, about 4,250 m",
+     "text": "About 4 to 5 hours of walking.\nMore river crossings, but with less water, and willows for a midday rest.\nWalk through a gorge and down to camp.\nNight in camp at Kulumtse"
+    },
+    {
+     "title": "Over Niri La to Niri, about 4,355 m",
+     "text": "About 6 hours of walking.\nA long, gradual climb to Niri La, about 5,150 m, with mountain ranges on all sides.\nNight in camp at Niri"
+    },
+    {
+     "title": "Niri to Lar, about 4,328 m",
+     "text": "About 4 to 5 hours of walking.\nFollow the stream for three hours, then climb a small pass for about an hour and a half.\nCamp is 20 minutes below the top.\nNight in camp at Lar"
+    },
+    {
+     "title": "Lar to Shade over two passes",
+     "text": "About 5 to 6 hours of walking.\nCross Lar La, about 4,670 m, and Othang La, about 4,880 m, with herders’ huts and a big stream in between.\nReach Shade, a village of 12 to 15 houses.\nNight in camp at Shade"
+    },
+    {
+     "title": "Shade to Nalakontse base",
+     "text": "About 4 to 5 hours of walking.\nSee the small monastery of Shade on its hill and the barley fields of the village.\nClimb past Thangtak to camp.\nNight in camp"
+    },
+    {
+     "title": "Over Gotumtala to Yarshun",
+     "text": "About 5 to 6 hours of walking.\nPass a small, very blue lake and cross Gotumtala, about 5,000 m.\nEasier walking down to camp.\nNight in camp at Yarshun"
+    },
+    {
+     "title": "Yarshun to Satak",
+     "text": "About 5 to 6 hours of walking.\nWalk mostly beside the Tsarap river, through the pastures of the Shun people.\nNight in camp at Satak"
+    },
+    {
+     "title": "Satak to Tsokmitsik",
+     "text": "An easy day, with no more passes on this trek.\nCross the Tichip Chu, which flows from the Kharnak valley.\nNight in camp at Tsokmitsik"
+    },
+    {
+     "title": "Tsokmitsik to the road near Sarchu",
+     "text": "About 4 to 5 hours of walking.\nThe trek ends at Barandi Nala, near Sarchu, and the car arrives in the evening.\nNight in camp"
+    },
+    {
+     "title": "Drive to Leh over Tanglang La",
+     "text": "Drive by way of Pang and over Tanglang La, more than 5,200 m high.\nNight in Leh"
+    }
+   ],
+   "sortOrder": 13,
+   "status": "PUBLISHED",
+   "seoTitle": null,
+   "seoDescription": null,
+   "canonicalUrl": null,
+   "createdAt": "2026-12-31T06:00:00.000Z",
+   "updatedAt": "2026-12-31T06:00:00.000Z"
   }
  ],
  "transfer": [
@@ -2236,7 +3730,30 @@
   }
  ],
  "blogCategory": [],
- "blog": [],
+ "blog": [
+  {
+   "id": 1,
+   "title": "Apricot Blossom in Ladakh",
+   "slug": "apricot-blossom-in-ladakh",
+   "excerpt": "The best time to see apricot blossom in Ladakh is from 10 to 25 April every year, when the lower villages turn soft pink.",
+   "content": "## A short and beautiful season\n\nSpring is a perfect time to explore Ladakh. The lower part of the region comes alive with soft, delicate pink apricot blossom, which adds to the beauty of the mountains around it. It is a sight for the mind, the soul and the eyes.\n\nThe flowers last only for a short time, so plan your visit well and enjoy them while they are open.\n\n## Best time to visit\n\n**10 April to 25 April, every year.** The weather in April is comfortable and pleasant, which makes it a good time to be outdoors among the trees.\n\n## Where to see the blossom\n\nYou can see the blossom in many villages, in both districts.\n\n### Leh district\n\n- Saspol\n- Alchi\n- Domkhar Dho\n- Achinathang\n- Dha and Beema\n\n### Kargil district\n\n- Garkone\n- Sanjak\n- Many villages near Kargil town\n\n## Keep your camera ready\n\nThe blossom is made for photographs, and a must-see for anyone who loves nature. If you are fascinated by the cherry blossom of Japan, Shillong or Nainital, the apricot blossom of Ladakh will win you over too.\n\nTell us your dates in April and we will plan the villages, the drive and your stay. [Plan your spring trip](/contact).",
+   "image": "/images/gallery/ladakh-apricot-blossom.jpg",
+   "imageAlt": "Close view of a white and pink apricot flower with buds",
+   "author": "Zanskar Thema Tour",
+   "tags": [
+    "Apricot blossom",
+    "Spring"
+   ],
+   "seoTitle": "Apricot Blossom in Ladakh: Best Time and Places to See It",
+   "seoDescription": "See apricot blossom in Ladakh from 10 to 25 April. Best villages in Leh and Kargil districts, from Alchi and Saspol to Dha, Garkone and Sanjak.",
+   "categoryId": null,
+   "publishedAt": "2026-12-31T06:00:00.000Z",
+   "status": "PUBLISHED",
+   "canonicalUrl": null,
+   "createdAt": "2026-12-31T06:00:00.000Z",
+   "updatedAt": "2026-12-31T06:00:00.000Z"
+  }
+ ],
  "galleryImage": [
   {
    "id": 2,
@@ -2246,7 +3763,7 @@
    "alt": "Dal Lake and the snow-covered city of Srinagar, with Hari Parbat fort on its hill",
    "category": "Kashmir",
    "featured": true,
-   "sortOrder": 1,
+   "sortOrder": 100,
    "status": "PUBLISHED",
    "createdAt": "2026-12-30T05:43:39.476Z",
    "updatedAt": "2026-12-30T05:43:39.476Z"
@@ -2259,7 +3776,7 @@
    "alt": "Rows of pink, yellow and white tulips below the mountains in Srinagar",
    "category": "Kashmir",
    "featured": true,
-   "sortOrder": 2,
+   "sortOrder": 101,
    "status": "PUBLISHED",
    "createdAt": "2026-12-30T05:43:39.476Z",
    "updatedAt": "2026-12-30T05:43:39.476Z"
@@ -2272,7 +3789,7 @@
    "alt": "Two blue mountain lakes below rocky peaks, with a line of pack horses on the trail",
    "category": "Kashmir",
    "featured": true,
-   "sortOrder": 3,
+   "sortOrder": 102,
    "status": "PUBLISHED",
    "createdAt": "2026-12-30T05:43:39.476Z",
    "updatedAt": "2026-12-30T05:43:39.476Z"
@@ -2285,7 +3802,7 @@
    "alt": "A horse grazing beside a lone tree above a misty valley",
    "category": "Kashmir",
    "featured": true,
-   "sortOrder": 4,
+   "sortOrder": 103,
    "status": "PUBLISHED",
    "createdAt": "2026-12-30T05:43:39.476Z",
    "updatedAt": "2026-12-30T05:43:39.476Z"
@@ -2298,7 +3815,7 @@
    "alt": "Houses among spring blossom below snow-covered mountains",
    "category": "Kashmir",
    "featured": true,
-   "sortOrder": 5,
+   "sortOrder": 104,
    "status": "PUBLISHED",
    "createdAt": "2026-12-30T05:43:39.476Z",
    "updatedAt": "2026-12-30T05:43:39.476Z"
@@ -2311,7 +3828,7 @@
    "alt": "The white dome and minaret of Hazratbal beside Dal Lake in snow",
    "category": "Kashmir",
    "featured": true,
-   "sortOrder": 6,
+   "sortOrder": 105,
    "status": "PUBLISHED",
    "createdAt": "2026-12-30T05:43:39.476Z",
    "updatedAt": "2026-12-30T05:43:39.476Z"
@@ -2324,7 +3841,7 @@
    "alt": "Wooden houses and terraced fields in drifting mist",
    "category": "Kashmir",
    "featured": true,
-   "sortOrder": 7,
+   "sortOrder": 106,
    "status": "PUBLISHED",
    "createdAt": "2026-12-30T05:43:39.476Z",
    "updatedAt": "2026-12-30T05:43:39.476Z"
@@ -2337,7 +3854,7 @@
    "alt": "A snow-streaked mountain reflected in still water beside a green meadow",
    "category": "Kashmir",
    "featured": true,
-   "sortOrder": 8,
+   "sortOrder": 107,
    "status": "PUBLISHED",
    "createdAt": "2026-12-30T05:43:39.476Z",
    "updatedAt": "2026-12-30T05:43:39.476Z"
@@ -2350,7 +3867,7 @@
    "alt": "Colourful tents on a green riverbank",
    "category": "Kashmir",
    "featured": true,
-   "sortOrder": 9,
+   "sortOrder": 108,
    "status": "PUBLISHED",
    "createdAt": "2026-12-30T05:43:39.476Z",
    "updatedAt": "2026-12-30T05:43:39.476Z"
@@ -2363,7 +3880,7 @@
    "alt": "Snow-covered peaks and forest above a mountain road",
    "category": "Kashmir",
    "featured": false,
-   "sortOrder": 10,
+   "sortOrder": 109,
    "status": "PUBLISHED",
    "createdAt": "2026-12-30T05:43:39.476Z",
    "updatedAt": "2026-12-30T05:43:39.476Z"
@@ -2376,7 +3893,7 @@
    "alt": "Green-roofed cottages among snow-covered conifers",
    "category": "Kashmir",
    "featured": false,
-   "sortOrder": 11,
+   "sortOrder": 110,
    "status": "PUBLISHED",
    "createdAt": "2026-12-30T05:43:39.476Z",
    "updatedAt": "2026-12-30T05:43:39.476Z"
@@ -2389,7 +3906,7 @@
    "alt": "Horses walking across a green meadow in front of a snow-covered mountain",
    "category": "Kashmir",
    "featured": false,
-   "sortOrder": 12,
+   "sortOrder": 111,
    "status": "PUBLISHED",
    "createdAt": "2026-12-30T05:43:39.476Z",
    "updatedAt": "2026-12-30T05:43:39.476Z"
@@ -2402,7 +3919,7 @@
    "alt": "A cup of tea held at a window above a snow-covered meadow",
    "category": "Kashmir",
    "featured": false,
-   "sortOrder": 13,
+   "sortOrder": 112,
    "status": "PUBLISHED",
    "createdAt": "2026-12-30T05:43:39.476Z",
    "updatedAt": "2026-12-30T05:43:39.476Z"
@@ -2415,7 +3932,7 @@
    "alt": "A snow-covered road curving around a rocky mountainside",
    "category": "Kashmir",
    "featured": false,
-   "sortOrder": 14,
+   "sortOrder": 113,
    "status": "PUBLISHED",
    "createdAt": "2026-12-30T05:43:39.476Z",
    "updatedAt": "2026-12-30T05:43:39.476Z"
@@ -2428,7 +3945,7 @@
    "alt": "A cleared path through a snow-covered park below a forested hill",
    "category": "Kashmir",
    "featured": false,
-   "sortOrder": 15,
+   "sortOrder": 114,
    "status": "PUBLISHED",
    "createdAt": "2026-12-30T05:43:39.476Z",
    "updatedAt": "2026-12-30T05:43:39.476Z"
@@ -2441,7 +3958,7 @@
    "alt": "A cleared road between banks of snow below forested peaks",
    "category": "Kashmir",
    "featured": false,
-   "sortOrder": 16,
+   "sortOrder": 115,
    "status": "PUBLISHED",
    "createdAt": "2026-12-30T05:43:39.476Z",
    "updatedAt": "2026-12-30T05:43:39.476Z"
@@ -2454,10 +3971,530 @@
    "alt": "Tulip fields under a wide blue sky",
    "category": "Kashmir",
    "featured": false,
-   "sortOrder": 17,
+   "sortOrder": 116,
    "status": "PUBLISHED",
    "createdAt": "2026-12-30T05:43:39.476Z",
    "updatedAt": "2026-12-30T05:43:39.476Z"
+  },
+  {
+   "id": 101,
+   "title": "Yaks below the snowy range",
+   "image": "/images/gallery/zanskar-yaks-snowy-range.jpg",
+   "video": null,
+   "alt": "Yaks grazing on a plain below a long range of snowy mountains",
+   "category": "Zanskar",
+   "featured": true,
+   "sortOrder": 1,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T06:00:00.000Z",
+   "updatedAt": "2026-12-31T06:00:00.000Z"
+  },
+  {
+   "id": 102,
+   "title": "Hilltop monastery",
+   "image": "/images/gallery/leh-hilltop-monastery.jpg",
+   "video": null,
+   "alt": "White monastery buildings stacked on a rocky hill, with chortens in front",
+   "category": "Leh and around",
+   "featured": true,
+   "sortOrder": 2,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T06:00:00.000Z",
+   "updatedAt": "2026-12-31T06:00:00.000Z"
+  },
+  {
+   "id": 103,
+   "title": "Turquoise river",
+   "image": "/images/gallery/zanskar-turquoise-river.jpg",
+   "video": null,
+   "alt": "A bright turquoise river winding below brown cliffs",
+   "category": "Zanskar",
+   "featured": true,
+   "sortOrder": 3,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T06:00:00.000Z",
+   "updatedAt": "2026-12-31T06:00:00.000Z"
+  },
+  {
+   "id": 104,
+   "title": "Prayer flags at Pangong",
+   "image": "/images/gallery/pangong-prayer-flags.jpg",
+   "video": null,
+   "alt": "Blue and yellow prayer flags flying above the blue water of Pangong Lake",
+   "category": "Lakes",
+   "featured": true,
+   "sortOrder": 4,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T06:00:00.000Z",
+   "updatedAt": "2026-12-31T06:00:00.000Z"
+  },
+  {
+   "id": 105,
+   "title": "Autumn poplars",
+   "image": "/images/gallery/ladakh-autumn-poplars.jpg",
+   "video": null,
+   "alt": "Golden poplar trees around white chortens below a dark mountain wall",
+   "category": "Villages and nature",
+   "featured": true,
+   "sortOrder": 5,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T06:00:00.000Z",
+   "updatedAt": "2026-12-31T06:00:00.000Z"
+  },
+  {
+   "id": 106,
+   "title": "Namgyal Tsemo above Leh",
+   "image": "/images/gallery/leh-namgyal-tsemo.jpg",
+   "video": null,
+   "alt": "Namgyal Tsemo monastery and fort on a rocky ridge above Leh, with a line of prayer flags",
+   "category": "Leh and around",
+   "featured": true,
+   "sortOrder": 6,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T06:00:00.000Z",
+   "updatedAt": "2026-12-31T06:00:00.000Z"
+  },
+  {
+   "id": 107,
+   "title": "Apricot blossom",
+   "image": "/images/gallery/ladakh-apricot-blossom.jpg",
+   "video": null,
+   "alt": "Close view of a white and pink apricot flower with buds",
+   "category": "Villages and nature",
+   "featured": true,
+   "sortOrder": 7,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T06:00:00.000Z",
+   "updatedAt": "2026-12-31T06:00:00.000Z"
+  },
+  {
+   "id": 108,
+   "title": "Chortens at Diskit",
+   "image": "/images/gallery/nubra-diskit-chortens.jpg",
+   "video": null,
+   "alt": "Blue, white and yellow chortens at Diskit above the wide Nubra valley",
+   "category": "Nubra and Suru",
+   "featured": true,
+   "sortOrder": 8,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T06:00:00.000Z",
+   "updatedAt": "2026-12-31T06:00:00.000Z"
+  },
+  {
+   "id": 109,
+   "title": "Winter on the trail",
+   "image": "/images/gallery/zanskar-winter-pack-horses.jpg",
+   "video": null,
+   "alt": "Pack horses and a walker in snow below a pointed rock peak",
+   "category": "Zanskar",
+   "featured": true,
+   "sortOrder": 9,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T06:00:00.000Z",
+   "updatedAt": "2026-12-31T06:00:00.000Z"
+  },
+  {
+   "id": 110,
+   "title": "Tso Moriri and Korzok",
+   "image": "/images/gallery/tso-moriri-korzok.jpg",
+   "video": null,
+   "alt": "Blue water of Tso Moriri with Korzok village below a brown mountain",
+   "category": "Lakes",
+   "featured": true,
+   "sortOrder": 10,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T06:00:00.000Z",
+   "updatedAt": "2026-12-31T06:00:00.000Z"
+  },
+  {
+   "id": 111,
+   "title": "Wild herd in autumn",
+   "image": "/images/gallery/ladakh-wildlife-autumn-slope.jpg",
+   "video": null,
+   "alt": "A herd of wild horned animals grazing on a red and gold autumn slope",
+   "category": "Villages and nature",
+   "featured": true,
+   "sortOrder": 11,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T06:00:00.000Z",
+   "updatedAt": "2026-12-31T06:00:00.000Z"
+  },
+  {
+   "id": 112,
+   "title": "Phugtal monastery",
+   "image": "/images/gallery/zanskar-phugtal-monastery.jpg",
+   "video": null,
+   "alt": "White chortens in front of the cliff that holds Phugtal cave monastery",
+   "category": "Zanskar",
+   "featured": false,
+   "sortOrder": 12,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T06:00:00.000Z",
+   "updatedAt": "2026-12-31T06:00:00.000Z"
+  },
+  {
+   "id": 113,
+   "title": "Stone piles at Pangong",
+   "image": "/images/gallery/pangong-stone-cairns.jpg",
+   "video": null,
+   "alt": "Two piles of balanced stones on the shore of Pangong Lake",
+   "category": "Lakes",
+   "featured": false,
+   "sortOrder": 13,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T06:00:00.000Z",
+   "updatedAt": "2026-12-31T06:00:00.000Z"
+  },
+  {
+   "id": 114,
+   "title": "Thiksey monastery",
+   "image": "/images/gallery/leh-thiksey-monastery.jpg",
+   "video": null,
+   "alt": "Thiksey monastery covering a hillside in soft winter light",
+   "category": "Leh and around",
+   "featured": false,
+   "sortOrder": 14,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T06:00:00.000Z",
+   "updatedAt": "2026-12-31T06:00:00.000Z"
+  },
+  {
+   "id": 115,
+   "title": "Trail above the gorge",
+   "image": "/images/gallery/zanskar-gorge-trail.jpg",
+   "video": null,
+   "alt": "A trail above a river in a steep mountain gorge in autumn",
+   "category": "Zanskar",
+   "featured": false,
+   "sortOrder": 15,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T06:00:00.000Z",
+   "updatedAt": "2026-12-31T06:00:00.000Z"
+  },
+  {
+   "id": 116,
+   "title": "Trekkers in autumn",
+   "image": "/images/gallery/ladakh-trekkers-autumn.jpg",
+   "video": null,
+   "alt": "Two trekkers on a mountain trail in autumn colours",
+   "category": "Villages and nature",
+   "featured": false,
+   "sortOrder": 16,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T06:00:00.000Z",
+   "updatedAt": "2026-12-31T06:00:00.000Z"
+  },
+  {
+   "id": 117,
+   "title": "Sunrise on the Stok range",
+   "image": "/images/gallery/leh-stok-range-sunrise.jpg",
+   "video": null,
+   "alt": "Sunrise on the snowy Stok range between two bare poplar trees",
+   "category": "Leh and around",
+   "featured": false,
+   "sortOrder": 17,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T06:00:00.000Z",
+   "updatedAt": "2026-12-31T06:00:00.000Z"
+  },
+  {
+   "id": 118,
+   "title": "River gorge",
+   "image": "/images/gallery/zanskar-turquoise-gorge.jpg",
+   "video": null,
+   "alt": "A turquoise river in a deep gorge between brown mountains",
+   "category": "Zanskar",
+   "featured": false,
+   "sortOrder": 18,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T06:00:00.000Z",
+   "updatedAt": "2026-12-31T06:00:00.000Z"
+  },
+  {
+   "id": 119,
+   "title": "Wetland below the cliffs",
+   "image": "/images/gallery/suru-wetland-road.jpg",
+   "video": null,
+   "alt": "A road curving past a green wetland below grey cliffs",
+   "category": "Nubra and Suru",
+   "featured": false,
+   "sortOrder": 19,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T06:00:00.000Z",
+   "updatedAt": "2026-12-31T06:00:00.000Z"
+  },
+  {
+   "id": 120,
+   "title": "Pangong shoreline",
+   "image": "/images/gallery/pangong-shoreline.jpg",
+   "video": null,
+   "alt": "Clear blue-green water along the pebble shore of Pangong Lake",
+   "category": "Lakes",
+   "featured": false,
+   "sortOrder": 20,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T06:00:00.000Z",
+   "updatedAt": "2026-12-31T06:00:00.000Z"
+  },
+  {
+   "id": 121,
+   "title": "Mountain village",
+   "image": "/images/gallery/zanskar-village-yaks.jpg",
+   "video": null,
+   "alt": "Mud-brick houses of a mountain village with yaks in the lanes",
+   "category": "Zanskar",
+   "featured": false,
+   "sortOrder": 21,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T06:00:00.000Z",
+   "updatedAt": "2026-12-31T06:00:00.000Z"
+  },
+  {
+   "id": 122,
+   "title": "Indus valley",
+   "image": "/images/gallery/leh-indus-valley-flags.jpg",
+   "video": null,
+   "alt": "Prayer flags above the green fields of the Indus valley",
+   "category": "Leh and around",
+   "featured": false,
+   "sortOrder": 22,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T06:00:00.000Z",
+   "updatedAt": "2026-12-31T06:00:00.000Z"
+  },
+  {
+   "id": 123,
+   "title": "Pibiting, near Padum",
+   "image": "/images/gallery/zanskar-pibiting-stupa.jpg",
+   "video": null,
+   "alt": "The hilltop stupa of Pibiting above white houses, near Padum in Zanskar",
+   "category": "Zanskar",
+   "featured": false,
+   "sortOrder": 23,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T06:00:00.000Z",
+   "updatedAt": "2026-12-31T06:00:00.000Z"
+  },
+  {
+   "id": 124,
+   "title": "High wetland",
+   "image": "/images/gallery/ladakh-high-wetland.jpg",
+   "video": null,
+   "alt": "A high wetland with blue pools and golden grass below bare hills",
+   "category": "Lakes",
+   "featured": false,
+   "sortOrder": 24,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T06:00:00.000Z",
+   "updatedAt": "2026-12-31T06:00:00.000Z"
+  },
+  {
+   "id": 125,
+   "title": "Winnowing the harvest",
+   "image": "/images/gallery/zanskar-winnowing-grain.jpg",
+   "video": null,
+   "alt": "Grain and straw thrown into the air at harvest time, with yaks behind",
+   "category": "Zanskar",
+   "featured": false,
+   "sortOrder": 25,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T06:00:00.000Z",
+   "updatedAt": "2026-12-31T06:00:00.000Z"
+  },
+  {
+   "id": 126,
+   "title": "Three chortens",
+   "image": "/images/gallery/ladakh-three-chortens.jpg",
+   "video": null,
+   "alt": "Three old white chortens against a deep blue sky",
+   "category": "Villages and nature",
+   "featured": false,
+   "sortOrder": 26,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T06:00:00.000Z",
+   "updatedAt": "2026-12-31T06:00:00.000Z"
+  },
+  {
+   "id": 127,
+   "title": "Stok range in the clouds",
+   "image": "/images/gallery/leh-stok-range-clouds.jpg",
+   "video": null,
+   "alt": "Snowy peaks of the Stok range under clouds, above brown hills",
+   "category": "Leh and around",
+   "featured": false,
+   "sortOrder": 27,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T06:00:00.000Z",
+   "updatedAt": "2026-12-31T06:00:00.000Z"
+  },
+  {
+   "id": 128,
+   "title": "Threshing beside a chorten",
+   "image": "/images/gallery/zanskar-threshing-chorten.jpg",
+   "video": null,
+   "alt": "Yaks threshing grain beside a white chorten",
+   "category": "Zanskar",
+   "featured": false,
+   "sortOrder": 28,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T06:00:00.000Z",
+   "updatedAt": "2026-12-31T06:00:00.000Z"
+  },
+  {
+   "id": 129,
+   "title": "Mani stones",
+   "image": "/images/gallery/ladakh-mani-stones.jpg",
+   "video": null,
+   "alt": "Carved prayer stones on a wall, with mountains behind",
+   "category": "Villages and nature",
+   "featured": false,
+   "sortOrder": 29,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T06:00:00.000Z",
+   "updatedAt": "2026-12-31T06:00:00.000Z"
+  },
+  {
+   "id": 130,
+   "title": "Barley field",
+   "image": "/images/gallery/zanskar-barley-field.jpg",
+   "video": null,
+   "alt": "A tall barley field below a sunlit mountain",
+   "category": "Zanskar",
+   "featured": false,
+   "sortOrder": 30,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T06:00:00.000Z",
+   "updatedAt": "2026-12-31T06:00:00.000Z"
+  },
+  {
+   "id": 131,
+   "title": "Chorten between stone walls",
+   "image": "/images/gallery/ladakh-chorten-stone-walls.jpg",
+   "video": null,
+   "alt": "A white and gold chorten seen between old stone walls",
+   "category": "Villages and nature",
+   "featured": false,
+   "sortOrder": 31,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T06:00:00.000Z",
+   "updatedAt": "2026-12-31T06:00:00.000Z"
+  },
+  {
+   "id": 132,
+   "title": "Village in snow",
+   "image": "/images/gallery/ladakh-village-in-snow.jpg",
+   "video": null,
+   "alt": "Fields, trees and chortens of a village under snow",
+   "category": "Villages and nature",
+   "featured": false,
+   "sortOrder": 32,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T06:00:00.000Z",
+   "updatedAt": "2026-12-31T06:00:00.000Z"
+  },
+  {
+   "id": 133,
+   "title": "After the harvest",
+   "image": "/images/gallery/zanskar-harvested-field.jpg",
+   "video": null,
+   "alt": "Bundles of cut grain on a field at the end of the day, below dark mountains",
+   "category": "Zanskar",
+   "featured": false,
+   "sortOrder": 33,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T06:00:00.000Z",
+   "updatedAt": "2026-12-31T06:00:00.000Z"
+  },
+  {
+   "id": 134,
+   "title": "Prayer flags",
+   "image": "/images/gallery/ladakh-prayer-flags-snow.jpg",
+   "video": null,
+   "alt": "Two lines of colourful prayer flags in front of a pale mountain",
+   "category": "Villages and nature",
+   "featured": false,
+   "sortOrder": 34,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T06:00:00.000Z",
+   "updatedAt": "2026-12-31T06:00:00.000Z"
+  },
+  {
+   "id": 135,
+   "title": "Mountains above Padum",
+   "image": "/images/gallery/zanskar-pibiting-hill.jpg",
+   "video": null,
+   "alt": "A long mountain ridge above houses and a hilltop stupa near Padum",
+   "category": "Zanskar",
+   "featured": false,
+   "sortOrder": 35,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T06:00:00.000Z",
+   "updatedAt": "2026-12-31T06:00:00.000Z"
+  },
+  {
+   "id": 136,
+   "title": "Wild rose",
+   "image": "/images/gallery/ladakh-wild-rose.jpg",
+   "video": null,
+   "alt": "Two bright pink wild roses with green leaves",
+   "category": "Villages and nature",
+   "featured": false,
+   "sortOrder": 36,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T06:00:00.000Z",
+   "updatedAt": "2026-12-31T06:00:00.000Z"
+  },
+  {
+   "id": 137,
+   "title": "On a snowy pass",
+   "image": "/images/gallery/ladakh-snowy-pass.jpg",
+   "video": null,
+   "alt": "A traveller waving beside a stone pile and prayer flags on a snowy pass",
+   "category": "Villages and nature",
+   "featured": false,
+   "sortOrder": 37,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T06:00:00.000Z",
+   "updatedAt": "2026-12-31T06:00:00.000Z"
+  },
+  {
+   "id": 138,
+   "title": "Last light in Zanskar",
+   "image": "/images/gallery/zanskar-sun-rays.jpg",
+   "video": null,
+   "alt": "Rays of light behind a dark line of mountain peaks",
+   "category": "Zanskar",
+   "featured": false,
+   "sortOrder": 38,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T06:00:00.000Z",
+   "updatedAt": "2026-12-31T06:00:00.000Z"
+  },
+  {
+   "id": 139,
+   "title": "Key monastery, Spiti",
+   "image": "/images/gallery/spiti-key-monastery.jpg",
+   "video": null,
+   "alt": "Key monastery on its hill above a village in Spiti, Himachal Pradesh",
+   "category": "Spiti",
+   "featured": false,
+   "sortOrder": 39,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T06:00:00.000Z",
+   "updatedAt": "2026-12-31T06:00:00.000Z"
+  },
+  {
+   "id": 140,
+   "title": "Dhankar, Spiti",
+   "image": "/images/gallery/spiti-dhankar.jpg",
+   "video": null,
+   "alt": "The old monastery and village of Dhankar on eroded cliffs in Spiti, Himachal Pradesh",
+   "category": "Spiti",
+   "featured": false,
+   "sortOrder": 40,
+   "status": "PUBLISHED",
+   "createdAt": "2026-12-31T06:00:00.000Z",
+   "updatedAt": "2026-12-31T06:00:00.000Z"
   }
  ],
  "offer": [],

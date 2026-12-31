@@ -23,7 +23,7 @@ export default async function GalleryPage({ searchParams }: PageProps<"/gallery"
       <PageHero title={p.heading} intro={p.intro} image={p.image} alt={p.imageAlt ?? undefined} crumbs={[{ name: "Gallery", path: "/gallery" }]} slot="hero/gallery" />
       <section className="section wrap">
         {categories.length > 1 && (
-          <nav aria-label="Filter photos" className="mb-9 flex flex-wrap gap-2.5">
+          <nav aria-label="Filter photos" className="-mx-5 mb-7 flex gap-2.5 overflow-x-auto px-5 py-1 [scrollbar-width:none] sm:mx-0 sm:mb-9 sm:flex-wrap sm:px-0 [&::-webkit-scrollbar]:hidden [&>a]:shrink-0 [&>a]:whitespace-nowrap">
             <Link href="/gallery" scroll={false} className={chip(!category)}>All photos</Link>
             {categories.map((c) => <Link key={c} href={`/gallery?category=${encodeURIComponent(c)}`} scroll={false} className={chip(category === c)}>{c}</Link>)}
           </nav>

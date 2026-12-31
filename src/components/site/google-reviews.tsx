@@ -35,7 +35,7 @@ export function GoogleReviews({ reviews, url }: { reviews: Testimonial[]; url: s
     );
   return (
     <section className="on-dark relative isolate overflow-hidden bg-night py-9 text-white md:py-11">
-      <SmartImage src="/images/hero/home-ladakh.jpg" alt="" sizes="100vw" className="absolute inset-0 -z-10" imageClassName="object-[50%_30%]" dark />
+      <SmartImage src="/images/gallery/zanskar-yaks-snowy-range.jpg" alt="" sizes="100vw" className="absolute inset-0 -z-10" imageClassName="object-[50%_30%]" dark />
       <div className="absolute inset-0 -z-10 bg-linear-to-b from-night/85 via-night/80 to-night/95 lg:bg-linear-to-r lg:from-night/95 lg:via-night/80 lg:to-night/60" />
       <div className="wrap grid gap-6 lg:grid-cols-[19rem_minmax(0,1fr)] lg:items-center lg:gap-14">
         <div>

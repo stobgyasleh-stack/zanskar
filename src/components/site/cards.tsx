@@ -1,6 +1,7 @@
 import { ArrowUpRight, CalendarDays, MapPin, MessageCircle, Phone } from "lucide-react";
 import Link from "next/link";
 import type { Activity, Destination, Trek } from "@/generated/prisma/client";
+import { asPairs } from "@/lib/content";
 import { getSettings, type PackageCardData, type PostCardData } from "@/lib/queries";
 import { DIFFICULTIES, formatDate, REGIONS, telHref, whatsappHref } from "@/lib/site";
 import { SmartImage } from "../ui/smart-image";
@@ -98,15 +99,17 @@ export function ActivityCard({ a, level = "h3", ratio = "aspect-[3/2] sm:aspect-
 
 export function TrekCard({ t, level = "h3" }: { t: Trek; level?: "h2" | "h3" }) {
   const Tag = level;
-  const facts = [t.location, t.duration, t.difficulty && DIFFICULTIES[t.difficulty]].filter(Boolean);
   return (
-    <article className={card}>
-      <SmartImage src={t.image} slot={`trekking/${t.slug}`} alt={t.imageAlt || t.name} sizes="(min-width: 1024px) 400px, (min-width: 640px) 50vw, 100vw" className="aspect-[4/3]" imageClassName={zoom} />
-      <div className="flex flex-1 flex-col p-6">
-        <Tag className="h-item"><Link href={`/trekking/${t.slug}`} className="hover:text-mountain">{t.name}</Link></Tag>
-        {facts.length > 0 && <p className="mt-2 text-sm font-medium text-mountain">{facts.join(", ")}</p>}
-        <p className="mt-3 leading-relaxed text-soft">{t.shortDescription}</p>
-        <div className="mt-auto pt-5"><Link href={`/trekking/${t.slug}`} className="text-link py-1" aria-label={`View details of ${t.name}`}>View Details</Link></div>
+    <article className={`${card} relative transition-shadow hover:shadow-menu`}>
+      <div className="relative overflow-hidden">
+        <SmartImage src={t.image} slot={`trekking/${t.slug}`} alt={t.imageAlt || t.name} sizes="(min-width: 1024px) 400px, (min-width: 640px) 50vw, 100vw" className="aspect-[3/2]" imageClassName={zoom} dark />
+        {t.duration && <p className="absolute bottom-3 left-3 flex min-h-9 items-center gap-1.5 rounded-full bg-accent px-3.5 text-sm font-semibold text-navy"><CalendarDays size={16} aria-hidden="true" />{t.duration}</p>}
+      </div>
+      <div className="flex flex-1 flex-col p-5">
+        <Tag className="h-item"><Link href={`/trekking/${t.slug}`} className="transition-colors group-hover:text-azure after:absolute after:inset-0">{t.name}</Link></Tag>
+        {t.location && <p className="mt-2 flex items-center gap-1.5 text-sm font-medium text-mountain"><MapPin size={15} aria-hidden="true" className="shrink-0" />{t.location}{t.difficulty && `, ${DIFFICULTIES[t.difficulty].toLowerCase()}`}</p>}
+        <p className="mt-2.5 line-clamp-3 text-[0.9375rem] leading-relaxed text-soft">{t.shortDescription}</p>
+        <span aria-hidden="true" className="mt-auto flex items-center gap-1.5 pt-4 text-[0.9375rem] font-semibold text-azure">{asPairs(t.itinerary).length > 0 ? "View day plan" : "View details"} <ArrowUpRight size={17} /></span>
       </div>
     </article>
   );

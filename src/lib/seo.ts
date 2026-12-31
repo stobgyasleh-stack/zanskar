@@ -42,7 +42,7 @@ export async function buildMetadata({ path, title, description, image, canonical
 const ORG_ID = `${SITE_URL}/#organization`;
 
 export function organizationLd(s: Settings) {
-  const logo = resolveImage(s.logo) ?? resolveImage("/images/logo.png");
+  const logo = resolveImage(s.logo) ?? resolveImage("/images/logo-ladakh.png");
   const sameAs = [s.facebookUrl, s.instagramUrl, s.youtubeUrl, s.tripadvisorUrl].filter(Boolean);
   return {
     "@context": "https://schema.org",

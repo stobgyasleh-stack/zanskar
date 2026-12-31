@@ -1,5 +1,4 @@
 import { Check, Minus, Plus } from "lucide-react";
-import type { Pair } from "@/lib/content";
 import { getPage } from "@/lib/queries";
 import { ButtonLink } from "../ui/button";
 import { Markdown } from "../ui/markdown";
@@ -53,23 +52,6 @@ export function ListPart({ title, items, excluded = false }: { title: string; it
       <ul className="grid gap-x-8 gap-y-3.5 sm:grid-cols-2">
         {items.map((t, i) => <li key={i} className="flex gap-3 leading-relaxed"><Icon aria-hidden="true" size={20} className={`mt-1 shrink-0 ${excluded ? "text-stone" : "text-mountain"}`} />{t}</li>)}
       </ul>
-    </Part>
-  );
-}
-
-export function Itinerary({ days }: { days: Pair[] }) {
-  if (!days.length) return null;
-  return (
-    <Part title="Day-wise itinerary">
-      <ol className="ml-1.5 border-l border-mountain/40">
-        {days.map((d, i) => (
-          <li key={i} className="relative pb-8 pl-7 last:pb-0">
-            <span aria-hidden="true" className="absolute top-2 -left-[5.5px] size-2.5 rounded-full bg-mountain" />
-            <h3 className="font-sans text-lg font-semibold">Day {i + 1}{d.title && `: ${d.title}`}</h3>
-            {d.text && <p className="mt-2 max-w-[66ch] leading-relaxed whitespace-pre-line text-soft">{d.text}</p>}
-          </li>
-        ))}
-      </ol>
     </Part>
   );
 }

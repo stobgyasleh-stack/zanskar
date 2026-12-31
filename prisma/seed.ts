@@ -3,6 +3,7 @@ import "dotenv/config";
 import { db } from "../src/lib/db";
 import { PAGE_DEFAULTS } from "../src/lib/page-defaults";
 import { fillDestinations } from "./destination-content";
+import ladakh from "./ladakh-content.json";
 import googleReviews from "./google-reviews.json";
 import packagePlans from "./package-plans.json";
 
@@ -251,19 +252,33 @@ async function main() {
     for (const [i, [name, slug, place, file, imageAlt, shortDescription, overview]] of packages.entries())
       await db.package.create({ data: { name, slug, destinationId: await idOf(place), image: `${G}${file}.jpg`, imageAlt, shortDescription, overview, gallery: [], highlights: [], itinerary: [], inclusions: [], exclusions: [], sortOrder: 10 + i, status: "PUBLISHED" } });
     await db.trek.create({ data: { name: "Kashmir Great Lakes Trek", slug: "kashmir-great-lakes-trek", destinationId: await idOf("sonamarg"), location: "Kashmir", image: `${G}alpine-lakes.jpg`, imageAlt: "Two blue mountain lakes below rocky peaks, with a line of pack horses on the trail",
-      shortDescription: "A trek between the high mountain lakes of Kashmir.", overview: "Walk between high lakes, meadows and mountain passes in Kashmir. Tell us about your walking experience, your group and your dates, and we will plan the trek with you.", gallery: [], highlights: [], itinerary: [], sortOrder: 1, status: "PUBLISHED" } });
-    await db.galleryImage.createMany({ data: gallery.map(([file, title, alt, live], i) => ({ image: `${G}${file}.jpg`, title, alt, category: "Kashmir", featured: i < 9, sortOrder: i + 1, status: live ? "PUBLISHED" as const : "DRAFT" as const })) });
+      shortDescription: "A trek between the high mountain lakes of Kashmir.", overview: "Walk between high lakes, meadows and mountain passes in Kashmir. Tell us about your walking experience, your group and your dates, and we will plan the trek with you.", gallery: [], highlights: [], itinerary: [], sortOrder: 50, status: "PUBLISHED" } });
+    await db.galleryImage.createMany({ data: gallery.map(([file, title, alt, live], i) => ({ image: `${G}${file}.jpg`, title, alt, category: "Kashmir", featured: i < 9, sortOrder: 100 + i, status: live ? "PUBLISHED" as const : "DRAFT" as const })) });
   }
   if (!(await db.package.count({ where: { destination: { region: "LADAKH" } } })))
     for (const [i, [name, slug, place, shortDescription, overview]] of ladakhPackages.entries())
       await db.package.create({ data: { name, slug, destination: { connect: { slug: place } }, shortDescription, overview, gallery: [], highlights: [], itinerary: [], inclusions: [], exclusions: [], featured: i < 7, sortOrder: i + 1, status: "PUBLISHED" } });
   const everywhere = await db.destination.findMany({ select: { id: true } });
   for (const [i, [name, slug, category, shortDescription, overview, file, imageAlt]] of moreActivities.entries())
-    await db.activity.upsert({ where: { slug }, update: {}, create: { name, slug, category, shortDescription, overview, image: `${G}${file}.jpg`, imageAlt, gallery: [], highlights: [], sortOrder: 10 + i, status: "PUBLISHED", destinations: { connect: category === "CITY_TOUR" ? await db.destination.findMany({ where: { slug: { in: ["leh-ladakh", "srinagar"] } }, select: { id: true } }) : everywhere } } });
+    await db.activity.upsert({ where: { slug }, update: {}, create: { name, slug, category, shortDescription, overview, image: `${G}${file}.jpg`, imageAlt, ...(ladakh.activityPhotos as Record<string, { image: string; imageAlt: string } | undefined>)[slug], gallery: [], highlights: [], sortOrder: 10 + i, status: "PUBLISHED", destinations: { connect: category === "CITY_TOUR" ? await db.destination.findMany({ where: { slug: { in: ["leh-ladakh", "srinagar"] } }, select: { id: true } }) : everywhere } } });
   // Suggested plans. A package that was already edited in the admin panel is left alone.
   for (const [slug, plan] of Object.entries(packagePlans)) {
     const row = await db.package.findUnique({ where: { slug }, select: { itinerary: true } });
     if (row && Array.isArray(row.itinerary) && row.itinerary.length === 0) await db.package.update({ where: { slug }, data: plan });
+  }
+  // The photos, treks and first article supplied in December 2026. Rows edited in the admin panel are left alone.
+  for (const [i, { destination, ...t }] of ladakh.treks.entries())
+    await db.trek.upsert({ where: { slug: t.slug }, update: {}, create: { ...t, difficulty: t.difficulty as "MODERATE" | null, sortOrder: i + 1, status: "PUBLISHED", destination: { connect: { slug: destination } } } });
+  if ((await db.galleryImage.count({ where: { category: { not: "Kashmir" } } })) === 0)
+    await db.galleryImage.createMany({ data: ladakh.gallery.map((g, i) => ({ ...g, sortOrder: i + 1, status: "PUBLISHED" as const })) });
+  for (const p of ladakh.posts) await db.blog.upsert({ where: { slug: p.slug }, update: {}, create: { ...p, publishedAt: new Date(), status: "PUBLISHED" } });
+  for (const [slug, photo] of Object.entries(ladakh.destinationPhotos)) await db.destination.updateMany({ where: { slug, image: null }, data: photo });
+  for (const [slug, photo] of Object.entries(ladakh.packagePhotos)) await db.package.updateMany({ where: { slug, image: null }, data: photo });
+  for (const [slug, photo] of Object.entries(ladakh.activityPhotos)) await db.activity.updateMany({ where: { slug, image: null }, data: photo });
+  for (const [slug, photo] of Object.entries(ladakh.pagePhotos)) await db.websitePage.updateMany({ where: { slug, image: null }, data: photo });
+  for (const [slug, gallery] of Object.entries(ladakh.destinationGalleries)) {
+    await db.destination.updateMany({ where: { slug, gallery: { equals: [] } }, data: { gallery } });
+    await db.package.updateMany({ where: { destination: { slug }, gallery: { equals: [] } }, data: { gallery } });
   }
   for (const [slug, imageAlt] of Object.entries(ladakhPhotos)) {
     await db.destination.updateMany({ where: { slug, image: null }, data: { image: `/images/destinations/${slug}.jpg`, imageAlt } });
